@@ -1,0 +1,890 @@
+subcategory,structure_type,material,length_m,width_m,region,county,operation_status,owner,current_bci,rehab_soon,span_total_m,span_count,span_max_m,span_mean_m,span_std_m,age,years_since_last_rehab_major,years_since_last_rehab_minor
+Beam/Girder,Other Beam,Reinforced Cast-In-Place Concrete,47.4,13.14,Northeastern,,Open to traffic,Provincial,86.59,0,45.0,1.0,45.0,45.0,0.0,11.0,11.0,11.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,23.39,9.96,West,DUFFERIN,Open to traffic,Provincial,72.47,0,20.6,2.0,10.3,10.3,0.0,78.0,6.0,78.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,40.4,12.8,Central,YORK,Open to traffic,Provincial,77.26,0,39.8,3.0,18.0,13.266666666666666,3.3469720976163244,22.0,22.0,22.0
+Temporary Modular,Plate I Girder,Steel,36.6,4.2,Northwestern,KENORA,Open to traffic,Provincial,94.8,0,36.6,1.0,36.6,36.6,0.0,4.0,4.0,4.0
+Beam/Girder,,Reinforced Cast-In-Place Concrete,153.0,14.05,Central,DURHAM,Open to traffic,Provincial,99.24,0,152.0,4.0,38.0,38.0,0.0,7.0,7.0,7.0
+Beam/Girder,Plate I Girder,Steel,29.26,15.39,Central,,Open to traffic,Provincial,73.15,0,25.5,1.0,25.5,25.5,0.0,65.0,37.0,65.0
+Frame,"Rigid Frame, T Beam",Prestressed Precast Concrete,122.5,21.5,Eastern,CARLETON,Open to traffic,Provincial,69.29,1,121.8,3.0,40.8,40.6,0.14142135623730817,57.0,35.0,2.0
+Truss,Deck Truss,Steel,274.9,13.5,Northeastern,COCHRANE,Open to traffic,Provincial,74.77,0,274.3,7.0,45.7,39.185714285714276,6.330747771546327,59.0,16.0,23.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,21.4,49.07,West,ESSEX,Open to traffic,Provincial,89.43,0,19.7,1.0,19.7,19.7,0.0,11.0,11.0,31.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,23.5,12.9,West,WELLINGTON,Open to traffic,Provincial,70.81,0,22.6,1.0,22.6,22.6,0.0,56.0,12.0,56.0
+Frame,"Rigid Frame, Inclined Leg",Reinforced Cast-In-Place Concrete,24.2,14.1,Northeastern,,Open to traffic,Provincial,74.31,0,21.5,1.0,21.5,21.5,0.0,27.0,27.0,27.0
+Beam/Girder,Plate I Girder,Weathering Steel,102.96,11.23,Northeastern,SUDBURY,Open to traffic,Provincial,77.42,0,100.5,3.0,45.7,33.5,8.626702730475882,40.0,1.0,25.0
+Beam/Girder,Plate I Girder,Weathering Steel,101.2,11.8,Northeastern,TIMISKAMING,Open to traffic,Provincial,79.24,0,100.0,4.0,27.0,25.0,2.0,23.0,23.0,23.0
+Beam/Girder,Rolled I Beam,Steel,62.6,10.4,Northeastern,,Open to traffic,Provincial,63.41,1,60.0,3.0,24.0,20.0,2.8284271247461903,60.0,26.0,60.0
+Slab,Solid Slab,Post-Tensioned Cast-In-Place Concrete,52.7,20.42,Central,HALTON,Open to traffic,Provincial,76.54,0,52.0,2.0,26.0,26.0,0.0,40.0,8.0,40.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,37.19,8.395,West,ESSEX,Open to traffic,Provincial,76.09,0,17.6,1.0,17.6,17.6,0.0,59.0,3.0,10.0
+Frame,"Rigid Frame, T Beam",Post-Tensioned Cast-In-Place Concrete,59.0,11.0,Eastern,CARLETON,Open to traffic,Provincial,73.73,0,59.0,1.0,59.0,59.0,0.0,27.0,27.0,27.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,44.81,27.0,West,WATERLOO,Open to traffic,Provincial,82.5,0,42.0,2.0,24.0,21.0,3.0,33.0,9.0,33.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,71.0,25.95,Eastern,CARLETON,Open to traffic,Provincial,74.52,0,71.0,2.0,35.5,35.5,0.0,26.0,26.0,10.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,37.0,14.4,Central,,Open to traffic,Provincial,95.78,0,33.8,2.0,16.9,16.9,0.0,12.0,12.0,12.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,67.0,33.1,West,WATERLOO,Open to traffic,Provincial,75.82,0,66.0,2.0,33.0,33.0,0.0,30.0,6.0,9.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,13.3,13.55,Central,,Open to traffic,Provincial,70.97,0,12.0,1.0,12.0,12.0,0.0,65.0,6.0,28.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,15.3,10.6,Eastern,HASTINGS,Open to traffic,Provincial,76.65,0,15.0,1.0,15.0,15.0,0.0,45.0,8.0,11.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,10.3,15.24,Eastern,HASTINGS,Open to traffic,Provincial,74.96,0,10.0,2.0,5.0,5.0,0.0,61.0,12.0,61.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,48.96,11.9,West,BRANT,Open to traffic,Provincial,72.91,0,48.0,3.0,22.0,16.0,4.242640687119285,37.0,36.0,37.0
+Slab,Solid Slab,Post-Tensioned Cast-In-Place Concrete,36.4,32.6,Central,YORK,Open to traffic,Provincial,71.41,0,38.0,2.0,19.0,19.0,0.0,47.0,12.0,47.0
+Beam/Girder,Plate I Girder,Weathering Steel,454.7,22.95,Central,YORK,Open to traffic,Provincial,76.61,0,456.0,12.0,43.0,38.0,5.916079783099616,56.0,13.0,56.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,60.0,10.1,West,ESSEX,Open to traffic,Provincial,80.43,0,60.0,4.0,19.0,15.0,4.0,12.0,12.0,12.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,78.0,11.96,Eastern,LEEDS AND GRENVILLE,Open to traffic,Provincial,80.83,0,78.0,2.0,39.0,39.0,0.0,23.0,23.0,23.0
+Slab,Solid Slab,Reinforced Cast-In-Place Concrete,24.5,10.45,Northeastern,,Open to traffic,Provincial,75.05,0,23.0,3.0,9.0,7.666666666666667,0.9428090415820634,50.0,6.0,50.0
+Beam/Girder,Plate I Girder,Weathering Steel,63.3,14.0,Northeastern,MUSKOKA,Open to traffic,Provincial,85.59,0,61.0,3.0,27.0,20.333333333333332,4.714045207910316,12.0,12.0,12.0
+Beam/Girder,Other Bridge,Reinforced Precast Concrete,78.3,12.6,Northwestern,KENORA,Open to traffic,Provincial,92.33,0,66.0,4.0,19.5,16.5,3.0,5.0,41.0,5.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,65.7,9.334,Eastern,LEEDS AND GRENVILLE,Open to traffic,Provincial,77.42,0,64.0,4.0,20.0,16.0,4.0,55.0,6.0,9.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,109.0,15.67,Northeastern,,Open to traffic,Provincial,82.43,0,106.0,2.0,54.0,53.0,1.0,14.0,14.0,14.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,22.6,14.0,Eastern,CARLETON,Open to traffic,Provincial,87.54,0,22.7,1.0,22.7,22.7,0.0,6.0,6.0,6.0
+Beam/Girder,,Reinforced Cast-In-Place Concrete,72.7,35.3,Central,,Open to traffic,Provincial,99.05,0,71.7,2.0,36.2,35.85,0.3500000000000014,5.0,5.0,5.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,9.14,11.786,Eastern,NORTHUMBERLAND,Open to traffic,Provincial,68.5,1,9.14,1.0,9.14,9.14,0.0,70.0,3.0,70.0
+Temporary Modular,Mabey Panel,Steel,42.672,4.2,Northwestern,KENORA,Open to traffic,Provincial,88.54,0,42.672,1.0,42.672,42.672,0.0,11.0,11.0,11.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,71.2,9.75,Eastern,,Open to traffic,Provincial,74.49,0,70.0,2.0,35.0,35.0,0.0,47.0,9.0,47.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,22.56,33.4,West,WATERLOO,Open to traffic,Provincial,78.57,0,20.1,1.0,20.1,20.1,0.0,53.0,3.0,34.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,68.17,15.15,Central,PEEL,Open to traffic,Provincial,77.07,0,67.0,2.0,33.5,33.5,0.0,38.0,2.0,38.0
+Slab,Solid Slab,Reinforced Cast-In-Place Concrete,52.5,9.26,Central,YORK,Open to traffic,Provincial,72.4,0,55.0,4.0,16.8,13.75,2.919332115399,56.0,26.0,22.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,46.31,13.194,Central,WENTWORTH,Open to traffic,Provincial,84.32,0,45.03,1.0,45.03,45.03,0.0,13.0,13.0,13.0
+Frame,"Rigid Frame, Slab",Prestressed Precast Concrete,36.5,11.0,Eastern,FRONTENAC,Open to traffic,Provincial,57.9,1,24.0,2.0,12.0,12.0,0.0,4.0,43.0,4.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,72.74,19.07,Central,PEEL,Open to traffic,Provincial,73.74,0,71.0,2.0,39.0,35.5,3.5,37.0,37.0,37.0
+Frame,"Rigid Frame, Inclined Leg",Reinforced Cast-In-Place Concrete,13.6,14.0,Northeastern,,Open to traffic,Provincial,74.85,0,12.0,1.0,12.0,12.0,0.0,19.0,19.0,19.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,118.7,18.42,Central,YORK,Open to traffic,Provincial,72.55,0,117.0,3.0,45.0,39.0,4.242640687119285,50.0,27.0,50.0
+Frame,"Rigid Frame, Inclined Leg",Reinforced Cast-In-Place Concrete,17.65,10.97,Northeastern,,Open to traffic,Provincial,73.55,0,16.0,1.0,16.0,16.0,0.0,55.0,33.0,9.0
+Beam/Girder,Plate I Girder,Steel,21.2,12.8,Northwestern,KENORA,Open to traffic,Provincial,77.19,0,21.1,1.0,21.1,21.1,0.0,19.0,19.0,19.0
+Frame,"Rigid Frame, Other",Reinforced Cast-In-Place Concrete,36.25,16.05,Central,,Open to traffic,Provincial,65.91,1,33.2,1.0,33.2,33.2,0.0,70.0,37.0,70.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,141.7,10.36,Eastern,,Open to traffic,Provincial,66.4,1,142.0,4.0,46.0,35.5,9.069178573608527,48.0,26.0,6.0
+Beam/Girder,Box Beam,Prestressed Precast Concrete,70.5,22.5,Central,,Open to traffic,Provincial,93.8,0,70.0,3.0,29.0,23.333333333333332,4.0276819911981905,5.0,5.0,5.0
+Beam/Girder,Rolled I Beam,Steel,19.7,31.5,Eastern,LEEDS AND GRENVILLE,Open to traffic,Provincial,76.6,0,18.0,1.0,18.0,18.0,0.0,63.0,12.0,8.0
+Slab,Solid Slab,Post-Tensioned Cast-In-Place Concrete,102.73,14.7,West,WELLINGTON,Open to traffic,Provincial,77.76,0,101.0,4.0,31.0,25.25,3.9884207400924994,19.0,22.0,13.0
+Beam/Girder,Rolled I Beam,Weathering Steel,11.1,10.4,Northwestern,THUNDER BAY,Open to traffic,Provincial,70.22,0,10.6,1.0,10.6,10.6,0.0,46.0,5.0,46.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,166.52,10.32,Central,YORK,Open to traffic,Provincial,76.08,0,166.0,4.0,43.0,41.5,1.5,55.0,5.0,55.0
+Beam/Girder,Plate I Girder,Weathering Steel,21.0,15.2,Northeastern,COCHRANE,Open to traffic,Provincial,77.29,0,18.8,1.0,18.8,18.8,0.0,21.0,21.0,21.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,115.94,12.8,Central,WENTWORTH,Open to traffic,Provincial,70.52,0,112.9,4.0,41.9,28.224999999999998,11.63171848868429,52.0,7.0,52.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,74.27,15.9,Central,YORK,Open to traffic,Provincial,71.21,0,74.0,2.0,37.0,37.0,0.0,38.0,6.0,37.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,85.9,17.2,Northeastern,,Open to traffic,Provincial,78.72,0,84.5,2.0,44.5,42.25,2.25,19.0,19.0,19.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,16.7,20.34,Eastern,RENFREW,Open to traffic,Provincial,86.38,0,15.1,1.0,15.1,15.1,0.0,8.0,8.0,8.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,18.9,13.1,West,CHATHAM-KENT,Open to traffic,Provincial,70.39,0,17.0,1.0,17.0,17.0,0.0,59.0,4.0,42.0
+Beam/Girder,T Beam,Reinforced Cast-In-Place Concrete,59.1,10.9,Eastern,,Open to traffic,Provincial,59.92,1,59.0,3.0,25.0,19.666666666666668,3.7712361663282534,58.0,21.0,9.0
+Beam/Girder,T Beam,Reinforced Cast-In-Place Concrete,64.0,11.0,Eastern,,Open to traffic,Provincial,96.24,0,64.0,2.0,32.0,32.0,0.0,2.0,4.0,8.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,14.18,11.845,Central,WENTWORTH,Open to traffic,Provincial,76.13,0,12.2,1.0,12.2,12.2,0.0,14.0,14.0,14.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,71.7,10.46,Central,WENTWORTH,Open to traffic,Provincial,73.84,0,70.0,2.0,35.0,35.0,0.0,25.0,25.0,25.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,68.6,15.0,Central,YORK,Open to traffic,Provincial,79.69,0,65.2,2.0,32.6,32.6,0.0,30.0,30.0,30.0
+Beam/Girder,Trapezoidal Girders,Weathering Steel,174.2,12.44,Eastern,,Open to traffic,Provincial,75.33,0,174.0,3.0,66.0,58.0,5.715476066494082,48.0,14.0,48.0
+Beam/Girder,AASHTO Girder,Reinforced Precast Concrete,26.3,10.0,Northeastern,PARRY SOUND,Open to traffic,Provincial,76.05,0,24.4,1.0,24.4,24.4,0.0,42.0,6.0,42.0
+Beam/Girder,Plate I Girder,Weathering Steel,27.43,11.13,Northwestern,THUNDER BAY,Open to traffic,Provincial,70.43,0,27.0,1.0,27.0,27.0,0.0,44.0,5.0,44.0
+Beam/Girder,Plate I Girder,Prestressed Precast Concrete,37.1,10.32,Northwestern,THUNDER BAY,Open to traffic,Provincial,98.21,0,37.1,1.0,37.1,37.1,0.0,2.0,18.0,4.0
+Beam/Girder,Trapezoidal Girders,Steel,38.0,9.46,Eastern,LEEDS AND GRENVILLE,Open to traffic,Provincial,71.93,0,38.0,1.0,38.0,38.0,0.0,22.0,22.0,22.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,18.0,13.6,Central,ONTARIO,Open to traffic,Provincial,91.38,0,17.2,1.0,17.2,17.2,0.0,15.0,13.0,14.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,20.4,12.8,West,CHATHAM-KENT,Open to traffic,Provincial,73.04,0,17.0,1.0,17.0,17.0,0.0,59.0,3.0,59.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,67.0,11.38,West,ELGIN,Open to traffic,Provincial,71.24,0,66.4,4.0,21.0,16.6,4.4,58.0,20.0,58.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,18.3,11.3,Northwestern,THUNDER BAY,Open to traffic,Provincial,73.2,0,18.0,1.0,18.0,18.0,0.0,42.0,6.0,42.0
+Beam/Girder,NU Girder,Prestressed Precast Concrete,30.4,14.05,Central,DURHAM,Open to traffic,Provincial,99.81,0,30.7,1.0,30.7,30.7,0.0,4.0,4.0,4.0
+Beam/Girder,Rectangular Beam,Reinforced Cast-In-Place Concrete,62.1,10.36,Central,PEEL,Open to traffic,Provincial,62.29,1,62.0,4.0,19.0,15.5,3.5,62.0,16.0,62.0
+Arch,Suspension,Steel,111.6,11.6,Northeastern,TIMISKAMING,Open to traffic,Provincial,75.45,0,109.6,1.0,109.6,109.6,0.0,60.0,15.0,1.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,32.0,21.0,Central,PEEL,Open to traffic,Provincial,80.78,0,22.2,1.0,22.2,22.2,0.0,35.0,6.0,35.0
+Beam/Girder,Rolled I Beam,Steel,43.6,12.8,Northeastern,,Open to traffic,Provincial,77.66,0,43.0,5.0,9.0,8.6,0.4898979485566356,57.0,7.0,11.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,75.6,11.46,Northeastern,MUSKOKA,Open to traffic,Provincial,79.33,0,75.0,2.0,37.5,37.5,0.0,19.0,19.0,19.0
+Beam/Girder,Rolled I Beam,Steel,26.0,14.46,West,WELLINGTON,Open to traffic,Provincial,77.54,0,25.5,3.0,8.5,8.5,0.0,59.0,17.0,59.0
+Beam/Girder,Plate I Girder,Weathering Steel,83.2,28.0,Central,YORK,Open to traffic,Provincial,74.78,0,82.0,2.0,42.0,41.0,1.0,38.0,23.0,38.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,85.2,28.2,Central,YORK,Open to traffic,Provincial,90.27,0,84.0,2.0,42.0,42.0,0.0,8.0,8.0,8.0
+Slab,Circular Voided Slab,Reinforced Cast-In-Place Concrete,87.2,19.9,Northeastern,SUDBURY,Open to traffic,Provincial,65.86,1,85.4,2.0,42.7,42.7,0.0,41.0,8.0,41.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,101.3,11.0,Central,LINCOLN,Open to traffic,Provincial,95.44,0,101.255,4.0,32.03,25.31375,5.010682806514499,4.0,4.0,4.0
+Beam/Girder,Rectangular Beam,Reinforced Precast Concrete,26.8,14.0,Central,,Open to traffic,Provincial,96.27,0,7.6,1.0,7.6,7.6,0.0,4.0,4.0,4.0
+Beam/Girder,Plate I Girder,Weathering Steel,91.0,12.25,Northeastern,,Open to traffic,Provincial,78.68,0,90.0,3.0,40.0,30.0,7.0710678118654755,20.0,20.0,20.0
+Beam/Girder,,Reinforced Cast-In-Place Concrete,34.5,9.3,Central,,Open to traffic,Provincial,99.5,0,,1.0,,,0.0,5.0,5.0,5.0
+Beam/Girder,Rolled I Beam,Steel,37.5,16.91,Northeastern,,Open to traffic,Provincial,70.32,0,34.7,1.0,34.7,34.7,0.0,63.0,19.0,10.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,17.108,12.5,West,HALDIMAND,Open to traffic,Provincial,72.99,0,15.0,1.0,15.0,15.0,0.0,36.0,36.0,14.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,103.6,17.96,Eastern,CARLETON,Open to traffic,Provincial,74.71,0,102.0,2.0,51.0,51.0,0.0,21.0,21.0,10.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,21.9,17.2,Central,DURHAM,Open to traffic,Provincial,75.07,0,19.5,1.0,19.5,19.5,0.0,65.0,9.0,65.0
+Beam/Girder,T Beam,Reinforced Cast-In-Place Concrete,13.03,31.29,Eastern,HASTINGS,Open to traffic,Provincial,78.82,0,12.0,1.0,12.0,12.0,0.0,64.0,5.0,64.0
+Beam/Girder,Plate I Girder,Weathering Steel,47.0,9.96,Northwestern,,Open to traffic,Provincial,73.06,0,46.0,1.0,46.0,46.0,0.0,27.0,27.0,27.0
+Beam/Girder,AASHTO Girder,Reinforced Cast-In-Place Concrete,40.62,12.8,Central,WELLAND,Open to traffic,Provincial,81.56,0,39.0,3.0,15.0,13.0,1.4142135623730951,49.0,4.0,49.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,77.524,14.63,Central,YORK,Open to traffic,Provincial,74.21,0,76.8,3.0,37.8,25.599999999999998,8.626702730475879,52.0,11.0,52.0
+Beam/Girder,Rolled I Beam,Steel,29.4,23.47,Central,YORK,Open to traffic,Provincial,77.48,0,25.0,1.0,25.0,25.0,0.0,52.0,8.0,52.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,63.0,20.1,Northeastern,,Open to traffic,Provincial,77.19,0,61.0,3.0,24.4,20.333333333333332,2.875567576825292,39.0,2.0,39.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,10.1,13.1,West,CHATHAM-KENT,Open to traffic,Provincial,70.88,0,9.0,1.0,9.0,9.0,0.0,59.0,25.0,5.0
+Beam/Girder,Rolled I Beam,Steel,147.0,10.97,Eastern,,Open to traffic,Provincial,73.4,0,146.4,4.0,42.7,36.6,6.100000000000001,56.0,21.0,7.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,18.67,14.41,West,WELLINGTON,Open to traffic,Provincial,77.83,0,17.0,1.0,17.0,17.0,0.0,23.0,24.0,23.0
+Beam/Girder,NU Girder,Reinforced Cast-In-Place Concrete,273.8,17.8,Central,,Open to traffic,Provincial,99.66,0,272.8,6.0,46.5,45.46666666666667,0.5343739847293805,5.0,5.0,5.0
+Beam/Girder,NU Girder,Prestressed Precast Concrete,33.4,14.05,Central,DURHAM,Open to traffic,Provincial,99.84,0,,1.0,,,0.0,3.0,3.0,3.0
+Slab,Rectangular Voided Slab,Prestressed Precast Concrete,15.7,12.75,Northeastern,PARRY SOUND,Open to traffic,Provincial,85.15,0,14.7,1.0,14.7,14.7,0.0,10.0,10.0,10.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,9.6,11.84,West,HALDIMAND,Open to traffic,Provincial,69.8,1,9.0,1.0,9.0,9.0,0.0,39.0,39.0,15.0
+Beam/Girder,Trapezoidal Girders,Weathering Steel,94.0,16.7,Central,YORK,Open to traffic,Provincial,80.96,0,93.0,3.0,37.0,31.0,5.354126134736337,26.0,26.0,26.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,79.15,26.25,Central,YORK,Open to traffic,Provincial,78.73,0,78.0,2.0,40.2,39.0,1.2000000000000028,43.0,6.0,43.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,27.05,21.15,Central,YORK,Open to traffic,Provincial,79.75,0,24.784,1.0,24.784,24.784,0.0,47.0,12.0,46.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,13.94,15.24,West,CHATHAM-KENT,Open to traffic,Provincial,76.47,0,13.9,1.0,13.9,13.9,0.0,61.0,8.0,61.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,91.2,9.75,Northwestern,THUNDER BAY,Open to traffic,Provincial,69.97,1,92.0,4.0,23.0,23.0,0.0,49.0,25.0,15.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,39.5,11.96,Central,YORK,Open to traffic,Provincial,85.65,0,36.8,1.0,36.8,36.8,0.0,19.0,19.0,19.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,146.914,27.88,Central,WENTWORTH,Open to traffic,Provincial,80.46,0,146.0,4.0,40.0,36.5,2.692582403567252,45.0,3.0,45.0
+Beam/Girder,T Beam,Reinforced Cast-In-Place Concrete,70.1,18.14,Eastern,,Open to traffic,Provincial,56.31,1,70.0,4.0,23.0,17.5,5.5,55.0,28.0,8.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,77.19,15.5,Central,WELLAND,Open to traffic,Provincial,79.0,0,72.047,3.0,36.386,24.01566666666667,8.85360613284528,49.0,4.0,49.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,28.77,9.6,Central,YORK,Open to traffic,Provincial,66.59,1,26.0,2.0,13.0,13.0,0.0,53.0,25.0,53.0
+Beam/Girder,Plate I Girder,Weathering Steel,129.0,10.91,Northeastern,SUDBURY,Open to traffic,Provincial,73.78,0,128.0,4.0,37.0,32.0,5.0,31.0,7.0,31.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,55.7,10.9,Northeastern,SUDBURY,Open to traffic,Provincial,69.92,1,54.9,3.0,21.3,18.3,2.1213203435596424,47.0,34.0,47.0
+Frame,"Rigid Frame, Slab",Reinforced Precast Concrete,18.6,18.535,Central,HALTON,Open to traffic,Provincial,96.84,0,11.0,1.0,11.0,11.0,0.0,2.0,28.0,2.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,55.5,13.1,Eastern,,Open to traffic,Provincial,75.62,0,76.1,3.0,32.0,25.366666666666664,6.409541498595841,41.0,5.0,41.0
+Beam/Girder,Plate I Girder,Weathering Steel,45.8,12.46,Northeastern,COCHRANE,Open to traffic,Provincial,73.47,0,45.0,1.0,45.0,45.0,0.0,29.0,29.0,29.0
+Beam/Girder,Plate I Girder,Weathering Steel,54.0,8.6,Northeastern,,Open to traffic,Provincial,76.06,0,49.0,1.0,49.0,49.0,0.0,20.0,20.0,20.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,52.1,22.12,Central,YORK,Open to traffic,Provincial,79.36,0,50.1,3.0,25.7,16.7,6.368673331236263,57.0,4.0,15.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,20.7,11.09,Central,,Open to traffic,Provincial,70.48,0,16.0,1.0,16.0,16.0,0.0,60.0,24.0,7.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,105.0,18.29,Central,WELLAND,Open to traffic,Provincial,72.01,0,103.4,4.0,35.0,25.85,9.15,50.0,16.0,3.0
+Beam/Girder,Trapezoidal Girders,Weathering Steel,174.2,12.44,Eastern,,Open to traffic,Provincial,75.66,0,174.0,3.0,66.0,58.0,5.715476066494082,48.0,13.0,48.0
+Beam/Girder,Hollow Slab/Adjacent Box Beams,Reinforced Cast-In-Place Concrete,31.2,18.9,Central,YORK,Open to traffic,Provincial,86.12,0,30.0,2.0,15.0,15.0,0.0,54.0,29.0,54.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,77.4,23.0,Central,WELLAND,Open to traffic,Provincial,77.25,0,76.0,2.0,38.0,38.0,0.0,43.0,6.0,43.0
+Temporary Modular,Mabey Panel,Steel,42.7,4.57,Northeastern,COCHRANE,Open to traffic,Provincial,73.76,0,42.0,3.0,18.0,14.0,2.8284271247461903,36.0,36.0,10.0
+Beam/Girder,Plate I Girder,Weathering Steel,30.0,13.5,Northwestern,KENORA,Open to traffic,Provincial,72.53,0,30.0,1.0,30.0,30.0,0.0,33.0,33.0,33.0
+Beam/Girder,Box Beam,Weathering Steel,48.0,11.4,Northeastern,,Open to traffic,Provincial,74.21,0,45.0,1.0,45.0,45.0,0.0,36.0,36.0,10.0
+Beam/Girder,,Reinforced Precast Concrete,81.9,31.7,Central,,Open to traffic,Provincial,99.73,0,80.0,2.0,40.0,40.0,0.0,5.0,5.0,5.0
+Beam/Girder,Plate I Girder,Weathering Steel,22.9,11.9,Northeastern,,Open to traffic,Provincial,75.78,0,21.0,1.0,21.0,21.0,0.0,22.0,22.0,22.0
+Temporary Modular,Bailey Panel,Steel,33.6,4.7,Northwestern,THUNDER BAY,Open to traffic,Provincial,71.79,0,33.5,1.0,33.5,33.5,0.0,24.0,23.0,24.0
+Frame,"Rigid Frame, Other",Reinforced Cast-In-Place Concrete,12.2,24.6,Central,YORK,Open to traffic,Provincial,73.03,0,12.0,1.0,12.0,12.0,0.0,57.0,15.0,25.0
+Other,Other Bridge,Timber-Concrete Composite,20.882,10.774,Northwestern,RAINY RIVER,Open to traffic,Provincial,83.46,0,20.8,1.0,20.8,20.8,0.0,9.0,12.0,9.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,59.33,10.36,West,ELGIN,Open to traffic,Provincial,73.28,0,58.8,4.0,18.7,14.7,4.0,51.0,20.0,8.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,11.5,34.1,Central,,Open to traffic,Provincial,95.0,0,,1.0,,,0.0,10.0,10.0,10.0
+Frame,"Rigid Frame, T Beam",Reinforced Cast-In-Place Concrete,80.2,10.1,Northeastern,COCHRANE,Open to traffic,Provincial,72.77,0,79.3,5.0,18.3,15.86,2.9883774861954775,78.0,33.0,78.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,68.0,31.2,Central,PEEL,Open to traffic,Provincial,89.02,0,67.0,2.0,33.5,33.5,0.0,16.0,16.0,16.0
+Beam/Girder,Rolled I Beam,Wood,27.4,9.75,Northeastern,SUDBURY,Open to traffic,Provincial,68.97,1,24.0,1.0,24.0,24.0,0.0,62.0,37.0,62.0
+Beam/Girder,Plate I Girder,Weathering Steel,74.2,32.0,Central,PEEL,Open to traffic,Provincial,85.99,0,73.2,3.0,33.2,24.400000000000002,6.222539674441619,35.0,35.0,35.0
+Beam/Girder,Plate I Girder,Weathering Steel,53.6,13.41,Northeastern,PARRY SOUND,Open to traffic,Provincial,73.05,0,53.0,3.0,23.0,17.666666666666668,3.7712361663282534,30.0,30.0,14.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,45.48,12.2,West,BRUCE,Open to traffic,Provincial,92.37,0,43.3,3.0,18.9,14.433333333333332,3.1584102892999115,51.0,2.0,8.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,99.4,11.0,Eastern,CARLETON,Open to traffic,Provincial,75.13,0,100.0,2.0,52.0,50.0,2.0,46.0,4.0,43.0
+Frame,"Rigid Frame, Inclined Leg",Reinforced Cast-In-Place Concrete,13.4,10.9,Northeastern,,Open to traffic,Provincial,47.28,1,12.0,1.0,12.0,12.0,0.0,82.0,22.0,82.0
+Truss,Through Truss,Steel,92.5,4.9,Northeastern,TIMISKAMING,Open to traffic,Provincial,72.7,0,92.5,3.0,64.3,30.83333333333333,23.66450694370979,1.0,28.0,1.0
+Temporary Modular,Acrow Panel,Steel,25.0,4.2,Northwestern,KENORA,Open to traffic,Provincial,85.39,0,18.0,1.0,18.0,18.0,0.0,6.0,6.0,6.0
+Arch,Spandrel Arch,Reinforced Cast-In-Place Concrete,208.87,20.8,Central,LINCOLN,Open to traffic,Provincial,76.42,0,208.9,6.0,45.7,34.81666666666667,13.087960965032797,80.0,3.0,80.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,14.5,20.8,Central,ONTARIO,Open to traffic,Provincial,71.77,0,12.8,1.0,12.8,12.8,0.0,79.0,18.0,79.0
+Slab,Solid Slab,Post-Tensioned Cast-In-Place Concrete,40.32,13.1,Central,YORK,Open to traffic,Provincial,75.75,0,38.1,2.0,19.05,19.05,0.0,46.0,12.0,46.0
+Beam/Girder,Plate I Girder,Steel,93.36,15.456,West,BRANT,Open to traffic,Provincial,75.95,0,92.0,4.0,28.0,23.0,3.3166247903554,56.0,7.0,0.0
+Slab,Solid Slab,Post-Tensioned Cast-In-Place Concrete,139.198,12.04,Central,YORK,Open to traffic,Provincial,79.56,0,140.0,6.0,30.0,23.333333333333332,4.268749491621898,56.0,3.0,22.0
+Slab,Solid Slab,Reinforced Cast-In-Place Concrete,8.0,12.19,Eastern,NORTHUMBERLAND,Open to traffic,Provincial,73.42,0,7.0,2.0,6.0,3.5,2.5,59.0,12.0,59.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,22.56,15.14,Central,HALTON,Open to traffic,Provincial,75.12,0,20.0,1.0,20.0,20.0,0.0,37.0,37.0,37.0
+Beam/Girder,Plate I Girder,Weathering Steel,73.0,12.0,Northeastern,NIPISSING,Open to traffic,Provincial,79.0,0,72.0,3.0,28.0,24.0,2.8284271247461903,16.0,16.0,16.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,37.57,18.77,Central,YORK,Open to traffic,Provincial,71.91,0,37.6,2.0,18.8,18.8,0.0,48.0,24.0,48.0
+Beam/Girder,Plate I Girder,Weathering Steel,46.17,10.92,Northwestern,RAINY RIVER,Open to traffic,Provincial,70.14,0,45.7,3.0,21.3,15.233333333333334,4.289781139198388,40.0,18.0,40.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,92.4,13.72,Eastern,,Open to traffic,Provincial,69.69,1,92.0,4.0,30.0,23.0,5.196152422706632,51.0,23.0,4.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,20.8,19.1,Eastern,CARLETON,Open to traffic,Provincial,68.09,1,18.0,1.0,18.0,18.0,0.0,58.0,36.0,6.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,61.0,10.4,Eastern,HASTINGS,Open to traffic,Provincial,76.98,0,61.0,4.0,19.8,15.25,4.550000000000001,51.0,4.0,51.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,45.4,12.8,Central,WELLAND,Open to traffic,Provincial,77.07,0,45.0,3.0,21.0,15.0,4.242640687119285,52.0,3.0,52.0
+Beam/Girder,Plate I Girder,Weathering Steel,478.7,18.3,Central,YORK,Open to traffic,Provincial,75.5,0,480.0,12.0,43.0,40.0,5.196152422706632,56.0,16.0,5.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,78.0,14.95,Central,PEEL,Open to traffic,Provincial,76.48,0,77.0,2.0,38.5,38.5,0.0,35.0,35.0,4.0
+Slab,Solid Slab,Reinforced Cast-In-Place Concrete,31.7,11.96,Northeastern,SUDBURY,Open to traffic,Provincial,68.89,1,31.3,3.0,10.7,10.433333333333334,0.188561808316412,60.0,13.0,13.0
+Frame,"Rigid Frame, Other",Reinforced Cast-In-Place Concrete,15.9,12.0,Eastern,,Open to traffic,Provincial,73.51,0,16.0,1.0,16.0,16.0,0.0,36.0,36.0,36.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,10.6,12.4,Eastern,LEEDS AND GRENVILLE,Open to traffic,Provincial,73.91,0,11.0,1.0,11.0,11.0,0.0,54.0,30.0,6.0
+Beam/Girder,Plate I Girder,Weathering Steel,37.0,19.0,Northwestern,THUNDER BAY,Open to traffic,Provincial,74.18,0,39.0,3.0,15.0,13.0,1.4142135623730951,25.0,25.0,25.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,16.1,12.0,Eastern,,Open to traffic,Provincial,74.13,0,15.0,1.0,15.0,15.0,0.0,36.0,1.0,36.0
+Frame,"Rigid Frame, Inclined Leg",Reinforced Cast-In-Place Concrete,6.0,16.2,Northeastern,,Open to traffic,Provincial,70.71,0,5.5,1.0,5.5,5.5,0.0,44.0,44.0,5.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,76.2,12.62,Central,HALTON,Open to traffic,Provincial,74.8,0,76.0,2.0,38.0,38.0,0.0,38.0,6.0,38.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,71.0,9.46,Eastern,NORTHUMBERLAND,Open to traffic,Provincial,76.83,0,70.0,4.0,24.0,17.5,6.5,55.0,5.0,55.0
+Beam/Girder,Plate I Girder,Steel,25.2,15.2,West,LAMBTON,Open to traffic,Provincial,91.4,0,24.0,1.0,24.0,24.0,0.0,9.0,9.0,9.0
+Beam/Girder,Box Beam,Prestressed Precast Concrete,18.8,28.6,Central,PEEL,Open to traffic,Provincial,96.92,0,18.8,1.0,18.8,18.8,0.0,12.0,12.0,12.0
+Slab,Solid Slab,Post-Tensioned Cast-In-Place Concrete,54.235,11.837,Central,HALTON,Open to traffic,Provincial,78.32,0,51.5,3.0,23.5,17.166666666666668,4.4783429475148,41.0,5.0,41.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,36.0,19.5,Central,LINCOLN,Open to traffic,Provincial,73.46,0,35.0,3.0,15.0,11.666666666666666,2.357022603955158,55.0,5.0,55.0
+Temporary Modular,Acrow Panel,Steel,37.4,7.0,Northeastern,,Open to traffic,Provincial,72.09,0,36.6,1.0,36.6,36.6,0.0,25.0,25.0,25.0
+Beam/Girder,Box Beam,Weathering Steel,146.0,40.0,Central,PEEL,Open to traffic,Provincial,74.1,0,146.0,4.0,40.0,36.5,2.958039891549808,33.0,33.0,33.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,59.4,11.96,Central,WENTWORTH,Open to traffic,Provincial,75.6,0,58.0,3.0,28.0,19.333333333333332,6.128258770283412,20.0,20.0,20.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,59.66,35.05,Central,YORK,Open to traffic,Provincial,82.88,0,57.0,3.0,20.0,19.0,0.816496580927726,32.0,32.0,31.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,80.72,14.98,Central,PEEL,Open to traffic,Provincial,76.69,0,80.0,2.0,40.0,40.0,0.0,34.0,2.0,34.0
+Beam/Girder,Box Beam,Prestressed Precast Concrete,45.1,35.36,Central,WENTWORTH,Open to traffic,Provincial,72.91,0,44.2,2.0,22.1,22.1,0.0,53.0,53.0,53.0
+Truss,Through Truss,Weathering Steel,72.3,5.9,Central,,Open to traffic,Provincial,85.44,0,71.4,2.0,35.7,35.7,0.0,13.0,13.0,13.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,36.2,10.36,Northeastern,,Open to traffic,Provincial,72.84,0,36.0,3.0,12.0,12.0,0.0,52.0,52.0,52.0
+Beam/Girder,Plate I Girder,Steel,43.5,12.75,Northwestern,THUNDER BAY,Open to traffic,Provincial,90.16,0,43.5,1.0,43.5,43.5,0.0,6.0,6.0,6.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,74.2,14.5,Northeastern,COCHRANE,Open to traffic,Provincial,90.12,0,73.0,3.0,30.0,24.333333333333332,4.006938426723769,8.0,8.0,8.0
+Frame,"Rigid Frame, Other",Reinforced Cast-In-Place Concrete,15.9,12.0,Eastern,,Open to traffic,Provincial,73.03,0,16.0,1.0,16.0,16.0,0.0,36.0,36.0,36.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,37.2,14.15,Northeastern,,Open to traffic,Provincial,85.91,0,36.0,1.0,36.0,36.0,0.0,12.0,12.0,12.0
+Beam/Girder,Box Beam,Prestressed Precast Concrete,35.0,18.3,Central,YORK,Open to traffic,Provincial,76.81,0,34.4,2.0,17.2,17.2,0.0,55.0,18.0,55.0
+Temporary Modular,Mabey Panel,Steel,59.1,7.45,Northeastern,COCHRANE,Open to traffic,Provincial,100.0,0,58.5,1.0,58.5,58.5,0.0,1.0,1.0,1.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,51.4,13.14,Eastern,,Open to traffic,Provincial,80.53,0,51.0,3.0,27.0,17.0,7.0710678118654755,53.0,14.0,53.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,32.14,11.84,Northeastern,SUDBURY,Open to traffic,Provincial,78.48,0,29.9,1.0,29.9,29.9,0.0,43.0,1.0,43.0
+Beam/Girder,Plate I Girder,Weathering Steel,260.0,12.35,Northeastern,,Open to traffic,Provincial,75.95,0,258.2,7.0,43.4,36.885714285714286,6.62709343128183,43.0,8.0,43.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,21.2,16.73,Central,PEEL,Open to traffic,Provincial,77.71,0,20.3,1.0,20.3,20.3,0.0,43.0,2.0,43.0
+Beam/Girder,Trapezoidal Girders,Post-Tensioned Precast Concrete,69.57,9.75,West,MIDDLESEX,Open to traffic,Provincial,78.71,0,68.0,2.0,34.0,34.0,0.0,41.0,5.0,8.0
+Beam/Girder,NU Girder,Prestressed Precast Concrete,75.3,17.5,Central,,Open to traffic,Provincial,99.92,0,75.0,1.0,75.0,75.0,0.0,3.0,3.0,3.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,84.92,23.88,West,LAMBTON,Open to traffic,Provincial,84.87,0,84.0,5.0,24.0,16.8,5.075431016179809,56.0,4.0,56.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,80.0,16.14,Northeastern,SUDBURY,Open to traffic,Provincial,95.55,0,80.0,2.0,40.0,40.0,0.0,3.0,3.0,3.0
+Beam/Girder,Rectangular Beam,Reinforced Cast-In-Place Concrete,38.3,20.7,Eastern,LEEDS AND GRENVILLE,Open to traffic,Provincial,75.93,0,37.548,1.0,37.548,37.548,0.0,59.0,17.0,4.0
+Temporary Modular,Mabey Panel,Steel,18.3,5.9,Northwestern,THUNDER BAY,Open to traffic,Provincial,72.15,0,18.3,1.0,18.3,18.3,0.0,22.0,22.0,22.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,12.8,21.9,Eastern,,Open to traffic,Provincial,68.29,1,11.0,1.0,11.0,11.0,0.0,59.0,13.0,3.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,21.15,19.208,Eastern,CARLETON,Open to traffic,Provincial,69.99,1,21.1,1.0,21.1,21.1,0.0,61.0,35.0,61.0
+Frame,"Rigid Frame, Other",Reinforced Cast-In-Place Concrete,19.88,26.3,Central,YORK,Open to traffic,Provincial,71.87,0,17.4,1.0,17.4,17.4,0.0,55.0,15.0,25.0
+Beam/Girder,Rolled I Beam,Steel,93.3,11.6,Northeastern,,Open to traffic,Provincial,66.78,1,91.2,4.0,25.6,22.8,2.8000000000000007,71.0,22.0,71.0
+Temporary Modular,Mabey Panel,Steel,36.6,9.14,Northwestern,RAINY RIVER,Open to traffic,Provincial,79.26,0,36.57,1.0,36.57,36.57,0.0,6.0,6.0,6.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,14.5,19.5,West,WATERLOO,Open to traffic,Provincial,69.96,1,12.2,1.0,12.2,12.2,0.0,63.0,16.0,63.0
+Temporary Modular,Bailey Panel,Steel,12.2,3.76,Northeastern,,Open to traffic,Provincial,63.52,1,12.2,1.0,12.2,12.2,0.0,47.0,47.0,12.0
+Frame,"Rigid Frame, Other",Reinforced Cast-In-Place Concrete,18.3,9.53,Eastern,,Open to traffic,Provincial,76.82,0,18.0,1.0,18.0,18.0,0.0,67.0,7.0,67.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,385.7,12.46,Eastern,CARLETON,Open to traffic,Provincial,74.84,0,385.7,15.0,26.0,25.713333333333335,0.8693803668258341,28.0,28.0,7.0
+Truss,Deck Truss,Steel,61.2,11.68,West,HURON,Open to traffic,Provincial,61.77,1,62.0,2.0,31.0,31.0,0.0,71.0,20.0,10.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,125.0,9.53,Central,WELLAND,Open to traffic,Provincial,76.96,0,125.0,5.0,32.0,25.0,7.429670248402684,52.0,3.0,52.0
+Beam/Girder,Plate I Girder,Weathering Steel,31.77,12.19,Northeastern,SUDBURY,Open to traffic,Provincial,74.18,0,30.5,1.0,30.5,30.5,0.0,49.0,7.0,29.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,64.99,12.29,West,BRANT,Open to traffic,Provincial,76.7,0,62.0,4.0,19.0,15.5,3.5,55.0,6.0,11.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,20.7,20.6,Central,DURHAM,Open to traffic,Provincial,69.32,1,18.3,1.0,18.3,18.3,0.0,69.0,38.0,69.0
+Beam/Girder,Plate I Girder,Steel,28.2,10.37,Northeastern,PARRY SOUND,Open to traffic,Provincial,71.45,0,27.4,1.0,27.4,27.4,0.0,55.0,24.0,55.0
+Frame,"Rigid Frame, Inclined Leg",Reinforced Cast-In-Place Concrete,16.8,17.0,Northeastern,,Open to traffic,Provincial,74.38,0,15.0,1.0,15.0,15.0,0.0,23.0,23.0,23.0
+Beam/Girder,Plate I Girder,Steel,70.1,15.1,Eastern,CARLETON,Open to traffic,Provincial,72.72,0,70.0,2.0,35.0,35.0,0.0,53.0,31.0,4.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,557.0,13.96,Central,PEEL,Open to traffic,Provincial,75.65,0,555.0,11.0,70.0,50.45454545454545,11.372723639269822,31.0,3.0,31.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,21.0,17.4,Central,DURHAM,Open to traffic,Provincial,71.52,0,18.3,1.0,18.3,18.3,0.0,62.0,22.0,62.0
+Beam/Girder,Hollow Slab/Adjacent Box Beams,Prestressed Precast Concrete,41.58,21.05,Central,,Open to traffic,Provincial,94.51,0,39.497,2.0,21.856,19.7485,2.1075000000000017,6.0,7.0,6.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,133.3,11.8,West,MIDDLESEX,Open to traffic,Provincial,76.96,0,132.0,4.0,33.0,33.0,0.0,41.0,3.0,7.0
+Frame,"Rigid Frame, T Beam",Reinforced Cast-In-Place Concrete,25.6,11.89,Central,YORK,Open to traffic,Provincial,70.12,0,24.4,1.0,24.4,24.4,0.0,61.0,22.0,61.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,74.5,34.6,West,WATERLOO,Open to traffic,Provincial,95.71,0,74.5,2.0,37.5,37.25,0.25,14.0,14.0,14.0
+Frame,"Rigid Frame, Inclined Leg",Reinforced Cast-In-Place Concrete,22.08,27.84,Central,WENTWORTH,Open to traffic,Provincial,73.9,0,19.4,1.0,19.4,19.4,0.0,64.0,13.0,64.0
+Frame,"Rigid Frame, Inclined Leg",Reinforced Cast-In-Place Concrete,6.9,14.0,Northeastern,,Open to traffic,Provincial,74.01,0,6.1,1.0,6.1,6.1,0.0,58.0,31.0,3.0
+Temporary Modular,Bailey Panel,Steel,60.0,7.4,Northeastern,,Open to traffic,Provincial,71.8,0,54.8,1.0,54.8,54.8,0.0,27.0,2.0,27.0
+Beam/Girder,Plate I Girder,Weathering Steel,89.51,11.5,Northwestern,THUNDER BAY,Open to traffic,Provincial,73.86,0,41.1,3.0,13.7,13.699999999999998,1.7763568394002505e-15,63.0,15.0,2.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,105.8,13.1,Central,YORK,Open to traffic,Provincial,74.67,0,103.0,3.0,49.0,34.333333333333336,10.370899457402697,56.0,20.0,56.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,57.1,10.36,Eastern,HASTINGS,Open to traffic,Provincial,74.56,0,57.0,3.0,34.0,19.0,10.801234497346433,52.0,15.0,15.0
+Beam/Girder,Plate I Girder,Weathering Steel,19.1,10.6,Northeastern,SUDBURY,Open to traffic,Provincial,78.3,0,18.72,1.0,18.72,18.72,0.0,46.0,7.0,29.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,73.5,5.8,Northeastern,,Open to traffic,Provincial,81.79,0,73.0,2.0,36.5,36.5,0.0,18.0,18.0,18.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,93.88,11.279,Central,WENTWORTH,Open to traffic,Provincial,78.81,0,93.88,4.0,23.47,23.47,0.0,52.0,8.0,52.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,43.4,11.4,Northeastern,SUDBURY,Open to traffic,Provincial,72.97,0,41.1,3.0,13.9,13.700000000000001,0.14142135623730984,50.0,11.0,50.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,87.0,14.96,Northeastern,,Open to traffic,Provincial,77.8,0,86.0,2.0,43.5,43.0,0.5,19.0,19.0,19.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,109.78,10.36,Northwestern,KENORA,Open to traffic,Provincial,70.9,0,108.0,6.0,18.0,18.0,0.0,51.0,30.0,51.0
+Beam/Girder,Plate I Girder,Steel,20.9,10.6,Northeastern,,Open to traffic,Provincial,94.74,0,20.0,1.0,20.0,20.0,0.0,3.0,3.0,3.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,73.2,24.4,Eastern,CARLETON,Open to traffic,Provincial,74.15,0,72.0,2.0,36.0,36.0,0.0,27.0,27.0,27.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,127.5,21.3,Eastern,CARLETON,Open to traffic,Provincial,74.88,0,127.5,3.0,49.5,42.5,6.416125518306719,26.0,3.0,26.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,13.3,11.5,Central,,Open to traffic,Provincial,96.0,0,13.3,1.0,13.3,13.3,0.0,4.0,4.0,4.0
+Beam/Girder,Plate I Girder,Weathering Steel,40.2,24.49,Central,PEEL,Open to traffic,Provincial,74.39,0,39.6,1.0,39.6,39.6,0.0,38.0,7.0,38.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,21.0,31.1,Eastern,CARLETON,Open to traffic,Provincial,69.78,1,21.0,1.0,21.0,21.0,0.0,55.0,35.0,35.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,79.4,11.5,Northwestern,RAINY RIVER,Open to traffic,Provincial,71.71,0,79.0,3.0,29.6,26.333333333333332,2.3098821518760566,57.0,16.0,57.0
+Beam/Girder,Rolled I Beam,Steel,22.806,29.795,Eastern,CARLETON,Open to traffic,Provincial,91.29,0,20.0,1.0,20.0,20.0,0.0,9.0,10.0,11.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,166.6,10.97,Eastern,CARLETON,Open to traffic,Provincial,79.21,0,163.0,7.0,27.0,23.285714285714285,5.256676997992599,50.0,5.0,9.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,61.1,11.2,Central,,Open to traffic,Provincial,76.77,0,59.0,2.0,32.0,29.5,2.5,40.0,3.0,10.0
+Beam/Girder,Rolled I Beam,Prestressed Precast Concrete,19.35,13.5,Eastern,,Open to traffic,Provincial,92.6,0,13.514,1.0,13.514,13.514,0.0,4.0,36.0,12.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,90.06,25.89,West,ESSEX,Open to traffic,Provincial,99.91,0,88.0,2.0,45.0,44.0,1.0,8.0,8.0,8.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,70.7,13.72,Eastern,,Open to traffic,Provincial,75.05,0,72.0,4.0,24.0,18.0,6.0,53.0,5.0,9.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,17.4,10.36,Northeastern,PARRY SOUND,Open to traffic,Provincial,69.87,1,16.7,1.0,16.7,16.7,0.0,45.0,18.0,45.0
+Beam/Girder,Plate I Girder,Weathering Steel,158.5,10.36,Northwestern,THUNDER BAY,Open to traffic,Provincial,67.28,1,158.5,3.0,79.3,52.833333333333336,18.714759475403955,45.0,22.0,8.0
+Beam/Girder,Box Beam,Weathering Steel,52.0,13.96,Northeastern,,Open to traffic,Provincial,77.03,0,51.0,1.0,51.0,51.0,0.0,20.0,20.0,20.0
+Beam/Girder,,Reinforced Cast-In-Place Concrete,47.9,17.8,Central,,Open to traffic,Provincial,99.83,0,45.1,1.0,45.1,45.1,0.0,6.0,6.0,6.0
+Beam/Girder,Plate I Girder,Steel,31.6,10.36,Northwestern,KENORA,Open to traffic,Provincial,78.46,0,31.0,1.0,31.0,31.0,0.0,55.0,3.0,55.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,67.7,14.48,Central,WELLAND,Open to traffic,Provincial,78.51,0,67.0,2.0,33.5,33.5,0.0,45.0,20.0,45.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,67.91,24.38,Central,LINCOLN,Open to traffic,Provincial,75.1,0,67.0,2.0,35.0,33.5,1.5,48.0,6.0,48.0
+Beam/Girder,,Reinforced Precast Concrete,81.5,11.0,Central,,Open to traffic,Provincial,99.64,0,77.6,2.0,40.9,38.8,2.099999999999998,5.0,5.0,5.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,84.6,14.75,West,WATERLOO,Open to traffic,Provincial,76.22,0,84.0,2.0,42.0,42.0,0.0,26.0,26.0,26.0
+Beam/Girder,Plate I Girder,Steel,38.4,13.41,West,ELGIN,Open to traffic,Provincial,79.72,0,37.7,1.0,37.7,37.7,0.0,22.0,22.0,15.0
+Beam/Girder,Box Beam,Prestressed Precast Concrete,51.91,20.64,West,WATERLOO,Open to traffic,Provincial,95.54,0,50.0,3.0,25.0,16.666666666666668,5.892556509887896,5.0,5.0,5.0
+Beam/Girder,Plate I Girder,Weathering Steel,72.29,11.48,Central,PEEL,Open to traffic,Provincial,71.17,0,71.8,2.0,35.9,35.9,0.0,31.0,41.0,31.0
+Slab,Circular Voided Slab,Reinforced Cast-In-Place Concrete,58.0,11.0,Northwestern,THUNDER BAY,Open to traffic,Provincial,76.58,0,58.0,3.0,21.0,19.333333333333332,2.3570226039551585,51.0,29.0,51.0
+Beam/Girder,Box Beam,Prestressed Precast Concrete,51.717,12.6,Northwestern,THUNDER BAY,Open to traffic,Provincial,80.68,0,51.5,3.0,20.1,17.166666666666668,2.0741798914805405,72.0,5.0,72.0
+Beam/Girder,Box Beam,Prestressed Precast Concrete,22.0,16.15,Central,WENTWORTH,Open to traffic,Provincial,76.13,0,20.0,1.0,20.0,20.0,0.0,15.0,15.0,15.0
+Beam/Girder,Rolled I Beam,Steel,36.0,24.0,Central,YORK,Open to traffic,Provincial,73.1,0,34.8,1.0,34.8,34.8,0.0,54.0,16.0,54.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,53.8,12.4,Eastern,LEEDS AND GRENVILLE,Open to traffic,Provincial,76.71,0,55.0,3.0,27.0,18.333333333333332,6.128258770283412,55.0,5.0,8.0
+Slab,Solid Slab,Timber-Concrete Composite,24.5,11.97,Northeastern,SUDBURY,Open to traffic,Provincial,75.48,0,23.0,5.0,5.0,4.6,0.4898979485566356,57.0,9.0,57.0
+Beam/Girder,Plate I Girder,Weathering Steel,31.1,15.92,Eastern,,Open to traffic,Provincial,72.72,0,31.0,1.0,31.0,31.0,0.0,48.0,21.0,48.0
+Beam/Girder,Rolled I Beam,Weathering Steel,24.38,12.8,West,GREY,Open to traffic,Provincial,76.71,0,24.0,1.0,24.0,24.0,0.0,48.0,3.0,48.0
+Beam/Girder,Trapezoidal Girders,Weathering Steel,42.5,9.41,Northwestern,THUNDER BAY,Open to traffic,Provincial,73.84,0,42.5,1.0,42.5,42.5,0.0,25.0,25.0,25.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,89.92,13.96,West,WELLINGTON,Open to traffic,Provincial,74.58,0,90.0,4.0,24.0,22.5,2.598076211353316,49.0,24.0,7.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,91.69,23.47,West,WATERLOO,Open to traffic,Provincial,76.14,0,92.0,3.0,46.8,30.666666666666668,11.407989403142965,50.0,8.0,21.0
+Slab,Solid Slab,Post-Tensioned Cast-In-Place Concrete,45.5,12.65,Central,PEEL,Open to traffic,Provincial,76.33,0,45.0,3.0,21.0,15.0,4.242640687119285,43.0,4.0,43.0
+Beam/Girder,Trapezoidal Girders,Post-Tensioned Precast Concrete,95.55,10.36,West,MIDDLESEX,Open to traffic,Provincial,78.14,0,94.0,2.0,47.0,47.0,0.0,42.0,5.0,7.0
+Beam/Girder,Plate I Girder,Weathering Steel,26.53,10.36,Northeastern,SUDBURY,Open to traffic,Provincial,74.87,0,24.4,1.0,24.4,24.4,0.0,51.0,7.0,51.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,38.4,24.7,Central,YORK,Open to traffic,Provincial,70.81,0,37.3,2.0,18.7,18.65,0.04999999999999894,48.0,27.0,48.0
+Beam/Girder,Box Beam,Prestressed Precast Concrete,33.35,23.0,Central,YORK,Open to traffic,Provincial,82.31,0,33.4,2.0,16.7,16.7,0.0,68.0,11.0,68.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,591.85,15.09,Central,WELLAND,Open to traffic,Provincial,78.17,0,592.0,12.0,56.0,49.333333333333336,7.051398600435393,48.0,4.0,48.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,47.8,11.0,Northeastern,TIMISKAMING,Open to traffic,Provincial,75.23,0,45.7,3.0,18.3,15.233333333333334,2.1684607956387465,47.0,12.0,47.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,28.7,14.26,West,WELLINGTON,Open to traffic,Provincial,86.5,0,55.6,2.0,27.8,27.8,0.0,11.0,11.0,11.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,19.97,11.431,West,PERTH,Open to traffic,Provincial,68.01,1,18.0,1.0,18.0,18.0,0.0,83.0,8.0,83.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,62.709,22.56,West,WATERLOO,Open to traffic,Provincial,74.57,0,61.0,2.0,30.5,30.5,0.0,50.0,6.0,50.0
+Frame,"Rigid Frame, Inclined Leg",Reinforced Cast-In-Place Concrete,11.5,12.0,Northeastern,,Open to traffic,Provincial,74.1,0,10.0,1.0,10.0,10.0,0.0,25.0,25.0,25.0
+Beam/Girder,Plate I Girder,Steel,70.7,18.7,Central,,Open to traffic,Provincial,71.95,0,72.0,6.0,12.0,12.0,0.0,70.0,31.0,70.0
+Temporary Modular,Bailey Panel,Steel,69.4,4.2,Northwestern,KENORA,Open to traffic,Provincial,81.96,0,67.1,1.0,67.1,67.1,0.0,9.0,9.0,9.0
+Slab,Solid Slab,Reinforced Cast-In-Place Concrete,42.5,14.72,Central,HALTON,Open to traffic,Provincial,74.7,0,42.0,3.0,18.0,14.0,2.8284271247461903,59.0,8.0,6.0
+Beam/Girder,T Beam,Steel,78.9,42.8,Central,HALTON,Open to traffic,Provincial,97.1,0,77.4,2.0,38.7,38.7,0.0,2.0,22.0,2.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,58.98,11.38,Eastern,HASTINGS,Open to traffic,Provincial,80.58,0,59.0,4.0,18.8,14.75,4.050000000000001,54.0,3.0,32.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,75.0,15.18,Central,PEEL,Open to traffic,Provincial,74.33,0,74.4,2.0,37.2,37.2,0.0,38.0,38.0,38.0
+Beam/Girder,Plate I Girder,Steel,29.26,7.16,Central,,Open to traffic,Provincial,72.11,0,25.55,1.0,25.55,25.55,0.0,65.0,37.0,65.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,18.6,13.2,West,CHATHAM-KENT,Open to traffic,Provincial,75.88,0,17.0,1.0,17.0,17.0,0.0,59.0,3.0,42.0
+Frame,"Rigid Frame, Other",Reinforced Cast-In-Place Concrete,19.3,11.96,Eastern,,Open to traffic,Provincial,74.23,0,19.2,1.0,19.2,19.2,0.0,28.0,30.0,28.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,45.0,12.19,Central,ONTARIO,Open to traffic,Provincial,68.24,1,43.0,2.0,21.5,21.5,0.0,68.0,27.0,68.0
+Slab,Solid Slab,Other,15.3,10.75,Northwestern,RAINY RIVER,Open to traffic,Provincial,73.27,0,15.0,1.0,15.0,15.0,0.0,12.0,12.0,12.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,13.1,24.0,Central,DURHAM,Open to traffic,Provincial,68.4,1,11.3,1.0,11.3,11.3,0.0,70.0,38.0,70.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,20.56,12.8,West,LAMBTON,Open to traffic,Provincial,78.22,0,18.0,1.0,18.0,18.0,0.0,48.0,9.0,7.0
+Beam/Girder,Box Beam,Weathering Steel,112.37,14.18,Central,ONTARIO,Open to traffic,Provincial,76.25,0,112.0,3.0,42.0,37.333333333333336,3.6817870057290873,38.0,38.0,38.0
+Slab,Solid Slab,Reinforced Cast-In-Place Concrete,28.8,20.32,Central,,Open to traffic,Provincial,95.36,0,27.6,1.0,27.6,27.6,0.0,6.0,6.0,6.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,121.09,18.75,Central,YORK,Open to traffic,Provincial,74.39,0,121.0,5.0,31.0,24.2,4.06939798987516,57.0,15.0,57.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,62.6,14.8,Central,,Open to traffic,Provincial,78.82,0,62.0,3.0,26.0,20.666666666666668,3.7712361663282534,27.0,27.0,27.0
+Beam/Girder,Haunched Plate I Girder,Steel,74.1,10.36,Northwestern,THUNDER BAY,Open to traffic,Provincial,64.49,1,72.6,4.0,24.3,18.150000000000002,4.384347157787577,61.0,22.0,20.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,9.3,14.1,West,HURON,Open to traffic,Provincial,78.59,0,8.0,1.0,8.0,8.0,0.0,58.0,5.0,58.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,71.8,9.46,Central,WENTWORTH,Open to traffic,Provincial,74.2,0,70.0,2.0,35.0,35.0,0.0,28.0,28.0,28.0
+Frame,"Rigid Frame, Box Girder",Reinforced Cast-In-Place Concrete,42.2,16.09,Eastern,LEEDS AND GRENVILLE,Open to traffic,Provincial,71.93,0,37.0,1.0,37.0,37.0,0.0,63.0,21.0,63.0
+Frame,"Rigid Frame, Box Girder",Reinforced Cast-In-Place Concrete,38.2,16.9,Central,,Open to traffic,Provincial,61.98,1,34.0,1.0,34.0,34.0,0.0,64.0,24.0,19.0
+Beam/Girder,Plate I Girder,Weathering Steel,86.5,7.3,Northeastern,,Open to traffic,Provincial,78.35,0,78.0,2.0,40.0,39.0,1.0,18.0,18.0,18.0
+Beam/Girder,Rolled I Beam,Steel,71.06,22.5,Eastern,CARLETON,Open to traffic,Provincial,98.18,0,54.0,2.0,27.0,27.0,0.0,61.0,7.0,23.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,32.9,13.05,Eastern,RENFREW,Open to traffic,Provincial,79.77,0,33.0,1.0,33.0,33.0,0.0,41.0,8.0,41.0
+Arch,Spandrel Arch,Reinforced Cast-In-Place Concrete,50.6,30.55,Central,YORK,Open to traffic,Provincial,70.9,0,49.6,3.0,28.6,16.533333333333335,8.532421826317673,65.0,21.0,65.0
+Beam/Girder,Box Beam,Weathering Steel,80.6,16.5,Northeastern,,Open to traffic,Provincial,75.45,0,80.0,2.0,40.0,40.0,0.0,31.0,31.0,3.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,63.4,9.46,Eastern,CARLETON,Open to traffic,Provincial,75.97,0,62.0,2.0,31.0,31.0,0.0,27.0,4.0,10.0
+Beam/Girder,Haunched Plate I Girder,Steel,192.8,22.55,West,WATERLOO,Open to traffic,Provincial,79.69,0,192.1,5.0,42.7,38.42,5.241908049556002,59.0,9.0,59.0
+Beam/Girder,Box Beam,Reinforced Precast Concrete,18.03,17.55,Central,LINCOLN,Open to traffic,Provincial,100.0,0,18.0,1.0,18.0,18.0,0.0,56.0,34.0,8.0
+Beam/Girder,Trapezoidal Girders,Steel,41.62,12.3,West,MIDDLESEX,Open to traffic,Provincial,78.99,0,40.0,1.0,40.0,40.0,0.0,40.0,5.0,10.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,18.0,16.5,Central,DURHAM,Open to traffic,Provincial,71.7,0,15.6,1.0,15.6,15.6,0.0,62.0,22.0,62.0
+Beam/Girder,Plate I Girder,Steel,94.0,11.41,Northeastern,,Open to traffic,Provincial,84.12,0,91.0,5.0,21.0,18.2,1.9390719429665317,79.0,7.0,79.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,16.7,17.95,Eastern,RENFREW,Open to traffic,Provincial,79.65,0,15.4,1.0,15.4,15.4,0.0,10.0,10.0,10.0
+Beam/Girder,Plate I Girder,Weathering Steel,45.0,9.6,Northeastern,TIMISKAMING,Open to traffic,Provincial,76.85,0,42.0,1.0,42.0,42.0,0.0,34.0,2.0,34.0
+Beam/Girder,T Beam,Reinforced Cast-In-Place Concrete,22.43,11.0,Northeastern,TIMISKAMING,Open to traffic,Provincial,74.09,0,19.2,1.0,19.2,19.2,0.0,63.0,8.0,63.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,21.5,12.3,Central,DURHAM,Open to traffic,Provincial,73.13,0,19.5,1.0,19.5,19.5,0.0,66.0,9.0,66.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,17.98,46.55,Eastern,LENNOX AND ADDINGTON,Open to traffic,Provincial,72.9,0,15.9,1.0,15.9,15.9,0.0,60.0,14.0,3.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,68.2,10.9,Central,YORK,Open to traffic,Provincial,75.55,0,67.0,2.0,33.5,33.5,0.0,35.0,35.0,35.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,74.66,11.25,Central,YORK,Open to traffic,Provincial,76.76,0,72.0,2.0,36.0,36.0,0.0,41.0,4.0,41.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,14.2,15.2,West,CHATHAM-KENT,Open to traffic,Provincial,75.74,0,14.0,1.0,14.0,14.0,0.0,61.0,9.0,43.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,35.4,19.61,Central,LINCOLN,Open to traffic,Provincial,74.67,0,34.0,1.0,34.0,34.0,0.0,23.0,23.0,23.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,79.7,14.1,Northeastern,COCHRANE,Open to traffic,Provincial,88.33,0,79.2,3.0,40.0,26.400000000000002,9.616652224137045,11.0,11.0,11.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,78.116,11.3,Central,YORK,Open to traffic,Provincial,77.21,0,74.8,2.0,37.4,37.4,0.0,37.0,4.0,37.0
+Beam/Girder,Plate I Girder,Weathering Steel,26.7,12.5,Northeastern,COCHRANE,Open to traffic,Provincial,71.91,0,26.0,1.0,26.0,26.0,0.0,36.0,36.0,36.0
+Beam/Girder,Plate I Girder,Weathering Steel,22.3,15.4,Northeastern,NIPISSING,Open to traffic,Provincial,78.89,0,21.7,1.0,21.7,21.7,0.0,19.0,19.0,4.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,10.0,10.09,Eastern,,Open to traffic,Provincial,83.11,0,10.0,1.0,10.0,10.0,0.0,11.0,11.0,11.0
+Beam/Girder,Box Beam,Reinforced Cast-In-Place Concrete,71.0,10.36,Eastern,NORTHUMBERLAND,Open to traffic,Provincial,72.44,0,70.0,3.0,36.0,23.333333333333332,8.993825042154693,62.0,25.0,25.0
+Beam/Girder,Plate I Girder,Weathering Steel,32.5,11.9,Northeastern,NIPISSING,Open to traffic,Provincial,74.6,0,30.9,1.0,30.9,30.9,0.0,34.0,14.0,34.0
+Beam/Girder,Plate I Girder,Weathering Steel,79.9,14.0,Northeastern,NIPISSING,Open to traffic,Provincial,73.29,0,79.2,2.0,39.6,39.6,0.0,39.0,39.0,39.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,89.53,15.24,Central,PEEL,Open to traffic,Provincial,77.41,0,88.4,4.0,31.1,22.1,5.778840714191731,41.0,3.0,41.0
+Beam/Girder,Trapezoidal Girders,Weathering Steel,85.5,18.3,West,LAMBTON,Open to traffic,Provincial,72.4,0,83.6,2.0,41.8,41.8,0.0,45.0,14.0,16.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,76.2,11.96,Northeastern,,Open to traffic,Provincial,78.0,0,73.0,2.0,36.5,36.5,0.0,19.0,19.0,19.0
+Frame,"Rigid Frame, Other",Reinforced Cast-In-Place Concrete,13.2,34.86,Central,,Open to traffic,Provincial,96.78,0,11.4,1.0,11.4,11.4,0.0,4.0,4.0,4.0
+Beam/Girder,Trapezoidal Girders,Weathering Steel,69.56,16.3,West,LAMBTON,Open to traffic,Provincial,73.48,0,67.0,2.0,33.5,33.5,0.0,45.0,16.0,45.0
+Beam/Girder,Box Beam,Prestressed Precast Concrete,24.0,12.9,Northwestern,KENORA,Open to traffic,Provincial,89.08,0,24.9,1.0,24.9,24.9,0.0,7.0,7.0,7.0
+Beam/Girder,Plate I Girder,Reinforced Cast-In-Place Concrete,205.12,11.9,Central,WELLAND,Open to traffic,Provincial,80.25,0,204.1,5.0,45.7,40.82000000000001,5.976754972390955,49.0,6.0,49.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,77.4,12.64,West,ESSEX,Open to traffic,Provincial,99.54,0,76.0,2.0,41.0,38.0,3.0,6.0,6.0,6.0
+Beam/Girder,,Prestressed Precast Concrete,209.28,28.3,Central,DURHAM,Open to traffic,Provincial,99.28,0,,1.0,,,0.0,7.0,7.0,7.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,14.4,10.8,Central,HALTON,Open to traffic,Provincial,76.38,0,13.1,1.0,13.1,13.1,0.0,41.0,41.0,41.0
+Beam/Girder,Box Beam,Post-Tensioned Cast-In-Place Concrete,182.1,16.75,West,ESSEX,Open to traffic,Provincial,99.42,0,180.5,4.0,58.5,45.125,9.423209378974873,6.0,6.0,6.0
+Frame,"Rigid Frame, T Beam",Reinforced Cast-In-Place Concrete,26.5,18.29,West,HALDIMAND,Open to traffic,Provincial,74.97,0,24.4,1.0,24.4,24.4,0.0,60.0,12.0,60.0
+Beam/Girder,Plate I Girder,Steel,70.409,11.76,West,BRANT,Open to traffic,Provincial,73.65,0,69.0,3.0,27.0,23.0,2.8284271247461903,57.0,7.0,15.0
+Beam/Girder,Plate I Girder,Steel,33.2,4.0,West,WELLINGTON,Open to traffic,Provincial,92.76,0,33.4,1.0,33.4,33.4,0.0,23.0,23.0,23.0
+Beam/Girder,Box Beam,Weathering Steel,212.0,17.4,Central,ONTARIO,Open to traffic,Provincial,77.73,0,212.0,3.0,80.0,70.66666666666667,6.599663291074444,26.0,26.0,7.0
+Beam/Girder,Plate I Girder,Weathering Steel,70.7,13.4,Northwestern,KENORA,Open to traffic,Provincial,70.95,0,70.0,2.0,37.0,35.0,2.0,37.0,11.0,37.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,72.9,22.3,West,LAMBTON,Open to traffic,Provincial,74.17,0,72.0,4.0,23.0,18.0,5.0,45.0,20.0,7.0
+Beam/Girder,Rolled I Beam,Steel,24.7,18.1,Eastern,CARLETON,Open to traffic,Provincial,84.35,0,25.0,1.0,25.0,25.0,0.0,59.0,13.0,59.0
+Beam/Girder,T Beam,Reinforced Cast-In-Place Concrete,52.8,17.21,Central,,Open to traffic,Provincial,92.61,0,54.0,3.0,18.0,18.0,0.0,39.0,39.0,39.0
+Beam/Girder,Rolled I Beam,Weathering Steel,78.41,11.1,Central,,Open to traffic,Provincial,93.83,0,76.0,3.0,30.8,25.333333333333332,3.8655170704864594,54.0,13.0,3.0
+Beam/Girder,Rolled I Beam,Steel,17.64,41.7,Eastern,FRONTENAC,Open to traffic,Provincial,75.53,0,17.6,1.0,17.6,17.6,0.0,65.0,9.0,3.0
+Beam/Girder,Box Beam,Prestressed Precast Concrete,38.2,25.7,Eastern,CARLETON,Open to traffic,Provincial,94.76,0,38.0,2.0,22.0,19.0,3.0,34.0,7.0,34.0
+Beam/Girder,Plate I Girder,Steel,79.0,36.0,Eastern,HASTINGS,Open to traffic,Provincial,72.56,0,78.9,3.0,33.5,26.3,5.091168824543142,64.0,18.0,18.0
+Temporary Modular,Bailey Panel,Steel,49.0,7.4,Northeastern,,Open to traffic,Provincial,72.74,0,45.7,1.0,45.7,45.7,0.0,18.0,18.0,18.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,61.81,10.1,West,ESSEX,Open to traffic,Provincial,80.31,0,59.8,4.0,19.2,14.95,4.25,12.0,12.0,12.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,17.24,14.83,West,NORFOLK,Open to traffic,Provincial,69.71,1,15.0,1.0,15.0,15.0,0.0,67.0,11.0,67.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,15.24,12.6,Eastern,LENNOX AND ADDINGTON,Open to traffic,Provincial,70.57,0,15.2,1.0,15.2,15.2,0.0,60.0,32.0,60.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,63.81,8.8,West,MIDDLESEX,Open to traffic,Provincial,78.38,0,64.0,2.0,33.0,32.0,1.0,39.0,3.0,39.0
+Beam/Girder,Box Beam,Reinforced Cast-In-Place Concrete,65.1,10.36,Eastern,NORTHUMBERLAND,Open to traffic,Provincial,74.49,0,65.0,3.0,31.0,21.666666666666668,6.599663291074443,60.0,6.0,60.0
+Beam/Girder,Trapezoidal Girders,Weathering Steel,41.51,13.0,Central,,Open to traffic,Provincial,73.8,0,40.43,1.0,40.43,40.43,0.0,36.0,36.0,36.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,67.0,9.9,West,BRANT,Open to traffic,Provincial,75.75,0,67.0,2.0,33.5,33.5,0.0,38.0,38.0,38.0
+Slab,Solid Slab,Reinforced Cast-In-Place Concrete,72.848,5.944,West,ELGIN,Open to traffic,Provincial,73.35,0,73.0,4.0,22.5,18.25,4.25,40.0,40.0,40.0
+Truss,Through Truss,Steel,122.07,11.07,Northeastern,PARRY SOUND,Open to traffic,Provincial,77.55,0,118.8,2.0,97.5,59.4,38.1,63.0,5.0,7.0
+Beam/Girder,T Beam,Reinforced Cast-In-Place Concrete,66.078,41.915,Eastern,FRONTENAC,Open to traffic,Provincial,82.07,0,66.0,3.0,23.8,22.0,1.2727922061357853,66.0,5.0,7.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,105.8,13.1,Central,YORK,Open to traffic,Provincial,73.59,0,103.0,3.0,49.0,34.333333333333336,10.370899457402697,56.0,19.0,3.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,10.0,11.96,West,BRUCE,Open to traffic,Provincial,72.61,0,9.0,1.0,9.0,9.0,0.0,34.0,34.0,12.0
+Frame,"Rigid Frame, Inclined Leg",Reinforced Cast-In-Place Concrete,24.2,14.1,Northeastern,,Open to traffic,Provincial,74.27,0,21.5,1.0,21.5,21.5,0.0,27.0,27.0,27.0
+Beam/Girder,Plate I Girder,Weathering Steel,24.6,13.4,Northwestern,KENORA,Open to traffic,Provincial,69.79,1,24.0,1.0,24.0,24.0,0.0,37.0,8.0,37.0
+Beam/Girder,Plate I Girder,Steel,120.6,17.76,Central,YORK,Open to traffic,Provincial,72.99,0,120.1,5.0,24.1,24.02,0.09797958971132852,55.0,21.0,55.0
+Beam/Girder,Plate I Girder,Steel,41.2,22.1,Central,,Open to traffic,Provincial,71.2,0,39.0,3.0,19.0,13.0,4.242640687119285,64.0,28.0,64.0
+Beam/Girder,Rolled I Beam,Steel,21.9,11.82,Northwestern,KENORA,Open to traffic,Provincial,81.01,0,20.4,1.0,20.4,20.4,0.0,17.0,17.0,17.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,13.1,24.0,Central,DURHAM,Open to traffic,Provincial,69.75,1,11.3,1.0,11.3,11.3,0.0,70.0,38.0,70.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,12.82,15.24,Central,,Open to traffic,Provincial,63.51,1,11.0,1.0,11.0,11.0,0.0,60.0,32.0,32.0
+Temporary Modular,Mabey Panel,Steel,55.0,4.25,Northwestern,KENORA,Open to traffic,Provincial,77.94,0,55.0,2.0,34.0,27.5,6.5,11.0,11.0,11.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,78.4,40.31,Central,HALTON,Open to traffic,Provincial,85.74,0,77.5,2.0,39.0,38.75,0.25,17.0,17.0,17.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,95.46,14.33,Central,WENTWORTH,Open to traffic,Provincial,70.27,0,92.2,4.0,38.2,23.05,9.848984719248985,52.0,6.0,52.0
+Beam/Girder,Plate I Girder,Weathering Steel,100.9,12.935,Northwestern,KENORA,Open to traffic,Provincial,77.6,0,99.5,2.0,52.0,49.75,2.25,17.0,14.0,17.0
+Frame,"Rigid Frame, Other",Reinforced Cast-In-Place Concrete,42.76,24.98,Central,YORK,Open to traffic,Provincial,72.63,0,37.1,2.0,21.3,18.55,2.75,59.0,30.0,59.0
+Beam/Girder,Haunched Plate I Girder,Weathering Steel,159.51,8.2,Northwestern,THUNDER BAY,Open to traffic,Provincial,72.26,0,158.0,2.0,79.0,79.0,0.0,41.0,13.0,41.0
+Beam/Girder,Plate I Girder,Steel,33.6,10.0,Northeastern,TIMISKAMING,Open to traffic,Provincial,73.74,0,31.7,3.0,17.7,10.566666666666666,5.044028372464039,57.0,5.0,6.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,74.7,10.96,Eastern,CARLETON,Open to traffic,Provincial,74.86,0,73.0,2.0,36.5,36.5,0.0,16.0,16.0,16.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,20.5,11.6,Central,ONTARIO,Open to traffic,Provincial,80.58,0,18.3,1.0,18.3,18.3,0.0,40.0,3.0,40.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,41.7,31.68,Central,HALTON,Open to traffic,Provincial,89.59,0,39.3,1.0,39.3,39.3,0.0,8.0,8.0,8.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,109.7,14.41,Eastern,,Open to traffic,Provincial,77.05,0,110.0,4.0,34.0,27.5,6.5,47.0,6.0,47.0
+Beam/Girder,Rolled I Beam,Steel,125.88,13.36,Central,WELLAND,Open to traffic,Provincial,71.54,0,118.0,6.0,21.0,19.666666666666668,0.9428090415820634,79.0,21.0,79.0
+Beam/Girder,Rolled I Beam,Steel,62.6,10.26,West,CHATHAM-KENT,Open to traffic,Provincial,83.18,0,64.0,4.0,20.0,16.0,4.0,59.0,0.0,9.0
+Slab,Circular Voided Slab,Post-Tensioned Precast Concrete,80.72,14.98,Central,PEEL,Open to traffic,Provincial,78.49,0,80.0,2.0,40.0,40.0,0.0,34.0,2.0,34.0
+Beam/Girder,Plate I Girder,Weathering Steel,85.7,14.6,Northeastern,PARRY SOUND,Open to traffic,Provincial,74.94,0,84.5,2.0,48.0,42.25,5.75,34.0,34.0,14.0
+Slab,Solid Slab,Post-Tensioned Cast-In-Place Concrete,70.2,13.5,Central,HALTON,Open to traffic,Provincial,76.55,0,69.0,3.0,31.0,23.0,5.656854249492381,36.0,3.0,36.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,69.3,11.8,West,BRUCE,Open to traffic,Provincial,80.52,0,68.8,3.0,27.4,22.933333333333334,3.306895153396242,40.0,3.0,40.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,93.7,11.0,Eastern,CARLETON,Open to traffic,Provincial,64.49,1,82.0,3.0,38.0,27.333333333333332,7.542472332656507,46.0,46.0,46.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,19.9,10.36,Northeastern,,Open to traffic,Provincial,75.97,0,18.3,3.0,6.1,6.099999999999999,8.881784197001252e-16,54.0,54.0,54.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,45.0,22.2,Central,,Open to traffic,Provincial,88.79,0,45.0,2.0,22.5,22.5,0.0,12.0,12.0,12.0
+Beam/Girder,Plate I Girder,Steel,77.3,23.46,Eastern,CARLETON,Open to traffic,Provincial,67.6,1,77.0,3.0,31.0,25.666666666666668,3.7712361663282534,54.0,33.0,54.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,54.8,15.8,Central,LINCOLN,Open to traffic,Provincial,77.62,0,54.0,3.0,28.0,18.0,7.0710678118654755,52.0,3.0,52.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,65.2,15.13,West,WATERLOO,Open to traffic,Provincial,71.91,0,64.6,4.0,21.0,16.15,4.85,30.0,30.0,30.0
+Beam/Girder,Plate I Girder,Steel,52.0,12.5,Central,LINCOLN,Open to traffic,Provincial,88.89,0,52.0,3.0,28.0,17.333333333333332,7.542472332656507,57.0,6.0,11.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,164.9,11.27,Central,HALTON,Open to traffic,Provincial,75.71,0,164.0,7.0,26.0,23.428571428571427,4.593695768803865,58.0,7.0,58.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,73.7,13.55,Northeastern,SUDBURY,Open to traffic,Provincial,79.32,0,72.4,5.0,14.6,14.48,0.14696938456699016,49.0,12.0,49.0
+Beam/Girder,Plate I Girder,Weathering Steel,211.4,11.0,Northeastern,COCHRANE,Open to traffic,Provincial,77.62,0,210.0,6.0,39.0,35.0,4.725815626252608,22.0,22.0,22.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,101.367,14.94,Central,PEEL,Open to traffic,Provincial,77.15,0,99.0,4.0,26.5,24.75,1.75,41.0,4.0,41.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,64.47,9.53,Eastern,HASTINGS,Open to traffic,Provincial,76.97,0,64.4,4.0,20.0,16.1,3.9000000000000004,56.0,4.0,56.0
+Frame,"Rigid Frame, T Beam",Reinforced Cast-In-Place Concrete,38.0,17.17,West,MIDDLESEX,Open to traffic,Provincial,58.78,1,35.0,1.0,35.0,35.0,0.0,64.0,29.0,6.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,106.4,14.2,Central,ONTARIO,Open to traffic,Provincial,79.69,0,105.9,5.0,24.7,21.18,3.648232448734592,47.0,3.0,47.0
+Temporary Modular,Bailey Panel,Steel,15.24,3.66,Northeastern,,Open to traffic,Provincial,72.45,0,15.24,1.0,15.24,15.24,0.0,50.0,50.0,12.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,32.14,11.84,Northeastern,SUDBURY,Open to traffic,Provincial,78.79,0,29.9,1.0,29.9,29.9,0.0,43.0,1.0,43.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,100.5,21.16,Central,YORK,Open to traffic,Provincial,76.08,0,100.5,3.0,55.0,33.5,15.269795894728476,26.0,26.0,26.0
+Beam/Girder,Other Beam,Prestressed Precast Concrete,28.67,10.39,Northeastern,SUDBURY,Open to traffic,Provincial,89.67,0,27.4,1.0,27.4,27.4,0.0,7.0,7.0,7.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,86.6,12.5,Northeastern,SUDBURY,Open to traffic,Provincial,74.48,0,85.0,3.0,31.0,28.333333333333332,1.8856180831641267,26.0,26.0,9.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,71.0,17.66,West,BRANT,Open to traffic,Provincial,77.5,0,69.5,2.0,35.0,34.75,0.25,38.0,38.0,4.0
+Beam/Girder,Plate I Girder,Post-Tensioned Precast Concrete,52.0,14.025,Northwestern,THUNDER BAY,Open to traffic,Provincial,99.53,0,52.0,2.0,30.0,26.0,4.0,3.0,22.0,3.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,20.56,12.8,West,LAMBTON,Open to traffic,Provincial,78.72,0,18.0,1.0,18.0,18.0,0.0,48.0,9.0,7.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,12.1,19.35,Central,,Open to traffic,Provincial,70.2,0,10.7,1.0,10.7,10.7,0.0,57.0,28.0,57.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,61.6,8.8,West,MIDDLESEX,Open to traffic,Provincial,78.35,0,62.0,2.0,31.0,31.0,0.0,41.0,41.0,41.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,69.43,12.19,Central,WENTWORTH,Open to traffic,Provincial,75.98,0,63.8,4.0,22.3,15.950000000000001,4.692813654940925,53.0,6.0,53.0
+Beam/Girder,Box Beam,Weathering Steel,53.3,18.3,Northeastern,,Open to traffic,Provincial,87.31,0,50.3,1.0,50.3,50.3,0.0,9.0,9.0,9.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,16.789,12.8,West,GREY,Open to traffic,Provincial,75.7,0,15.0,1.0,15.0,15.0,0.0,47.0,3.0,47.0
+Beam/Girder,Box Beam,Steel,65.4,13.2,Central,,Open to traffic,Provincial,86.33,0,67.0,2.0,33.5,33.5,0.0,12.0,12.0,12.0
+Beam/Girder,CPCI Girder,Reinforced Precast Concrete,75.9,13.1,Northeastern,,Open to traffic,Provincial,82.04,0,71.0,2.0,35.5,35.5,0.0,15.0,15.0,15.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,124.0,14.5,Central,YORK,Open to traffic,Provincial,77.05,0,125.0,3.0,45.0,41.666666666666664,2.357022603955158,54.0,6.0,54.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,13.92,15.24,West,CHATHAM-KENT,Open to traffic,Provincial,73.99,0,12.0,1.0,12.0,12.0,0.0,61.0,9.0,61.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,16.5,18.95,Central,HALTON,Open to traffic,Provincial,69.23,1,16.0,1.0,16.0,16.0,0.0,61.0,61.0,61.0
+Frame,"Rigid Frame, T Beam",Reinforced Cast-In-Place Concrete,33.9,16.7,Eastern,LEEDS AND GRENVILLE,Open to traffic,Provincial,78.44,0,34.0,1.0,34.0,34.0,0.0,61.0,11.0,42.0
+Beam/Girder,T Beam,Reinforced Cast-In-Place Concrete,64.6,14.0,Eastern,,Open to traffic,Provincial,74.03,0,64.0,4.0,20.0,16.0,4.0,55.0,3.0,5.0
+Beam/Girder,Plate I Girder,Weathering Steel,112.1,11.23,Northeastern,SUDBURY,Open to traffic,Provincial,77.31,0,109.7,3.0,45.7,36.56666666666667,7.470980896479095,40.0,1.0,25.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,78.0,20.0,Central,DURHAM,Open to traffic,Provincial,96.71,0,78.0,2.0,39.0,39.0,0.0,5.0,31.0,5.0
+Frame,"Rigid Frame, T Beam",Reinforced Cast-In-Place Concrete,26.822,15.34,West,PERTH,Open to traffic,Provincial,73.72,0,24.0,1.0,24.0,24.0,0.0,61.0,9.0,61.0
+Beam/Girder,Plate I Girder,Steel,66.85,31.55,West,WATERLOO,Open to traffic,Provincial,99.97,0,64.0,3.0,28.0,21.333333333333332,4.714045207910316,4.0,4.0,4.0
+Beam/Girder,Plate I Girder,Weathering Steel,53.0,12.25,Northeastern,,Open to traffic,Provincial,78.84,0,51.0,1.0,51.0,51.0,0.0,20.0,20.0,20.0
+Beam/Girder,T Beam,Reinforced Cast-In-Place Concrete,7.2,8.2,Northeastern,PARRY SOUND,Open to traffic,Provincial,59.16,1,6.1,1.0,6.1,6.1,0.0,104.0,104.0,104.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,64.0,9.4,West,OXFORD,Open to traffic,Provincial,71.73,0,64.0,2.0,32.0,32.0,0.0,26.0,26.0,26.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,74.0,31.5,West,WATERLOO,Open to traffic,Provincial,74.62,0,71.0,3.0,29.0,23.666666666666668,3.7712361663282534,31.0,13.0,8.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,59.14,17.16,Central,LINCOLN,Open to traffic,Provincial,77.69,0,58.0,3.0,24.0,19.333333333333332,3.299831645537222,31.0,31.0,31.0
+Beam/Girder,,Reinforced Precast Concrete,86.9,32.91,Central,DURHAM,Open to traffic,Provincial,99.58,0,82.0,2.0,41.0,41.0,0.0,5.0,5.0,5.0
+Beam/Girder,Trapezoidal Girders,Weathering Steel,74.5,21.9,Eastern,CARLETON,Open to traffic,Provincial,73.25,0,74.5,1.0,74.5,74.5,0.0,18.0,18.0,1.0
+Frame,"Rigid Frame, Other",Reinforced Cast-In-Place Concrete,10.9,12.2,Northeastern,,Open to traffic,Provincial,71.23,0,9.8,1.0,9.8,9.8,0.0,57.0,6.0,57.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,13.1,23.1,Central,,Open to traffic,Provincial,95.12,0,,1.0,,,0.0,10.0,10.0,10.0
+Frame,"Rigid Frame, Other",Reinforced Cast-In-Place Concrete,12.19,22.0,Central,YORK,Open to traffic,Provincial,73.73,0,12.0,1.0,12.0,12.0,0.0,55.0,19.0,55.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,160.98,13.24,Central,YORK,Open to traffic,Provincial,76.24,0,159.7,4.0,49.7,39.925000000000004,8.665845313643674,50.0,2.0,50.0
+Beam/Girder,Rolled I Beam,Weathering Steel,119.0,11.96,Central,,Open to traffic,Provincial,74.96,0,118.0,3.0,55.0,39.333333333333336,11.078006238589245,28.0,3.0,28.0
+Slab,Solid Slab,Post-Tensioned Cast-In-Place Concrete,44.22,22.56,Central,PEEL,Open to traffic,Provincial,76.08,0,43.0,3.0,21.0,14.333333333333334,4.714045207910316,45.0,4.0,45.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,19.32,11.77,West,BRUCE,Open to traffic,Provincial,80.13,0,17.3,1.0,17.3,17.3,0.0,50.0,9.0,10.0
+Temporary Modular,Bailey Panel,Steel,33.5,3.5,Northeastern,,Open to traffic,Provincial,68.73,1,33.5,1.0,33.5,33.5,0.0,50.0,50.0,12.0
+Beam/Girder,Rolled I Beam,Steel,32.5,10.4,Northeastern,SUDBURY,Open to traffic,Provincial,69.75,1,32.3,3.0,17.1,10.766666666666667,4.478342947514802,56.0,26.0,10.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,37.2,14.16,Northeastern,,Open to traffic,Provincial,84.12,0,36.0,1.0,36.0,36.0,0.0,12.0,12.0,12.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,13.26,14.12,West,HALDIMAND,Open to traffic,Provincial,71.24,0,12.0,1.0,12.0,12.0,0.0,57.0,28.0,15.0
+Beam/Girder,Plate I Girder,Steel,62.6,6.4,Central,,Open to traffic,Provincial,76.43,0,62.0,2.0,31.0,31.0,0.0,52.0,52.0,14.0
+Beam/Girder,Plate I Girder,Weathering Steel,61.4,14.47,Northwestern,THUNDER BAY,Open to traffic,Provincial,67.47,1,61.0,3.0,24.4,20.333333333333332,2.875567576825292,72.0,20.0,72.0
+Beam/Girder,Rolled I Beam,Weathering Steel,12.2,4.88,Northwestern,,Open to traffic,Provincial,67.1,1,11.0,1.0,11.0,11.0,0.0,27.0,27.0,27.0
+Beam/Girder,Hollow Slab/Adjacent Box Beams,Prestressed Precast Concrete,42.7,13.1,West,LAMBTON,Open to traffic,Provincial,73.15,0,43.0,3.0,15.0,14.333333333333334,0.4714045207910317,44.0,20.0,44.0
+Temporary Modular,Bailey Panel,Steel,27.5,3.76,Northeastern,,Open to traffic,Provincial,62.74,1,27.5,1.0,27.5,27.5,0.0,47.0,47.0,12.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,39.3,17.07,Central,,Open to traffic,Provincial,66.79,1,36.0,2.0,18.0,18.0,0.0,61.0,30.0,6.0
+Frame,"Rigid Frame, Inclined Leg",Reinforced Cast-In-Place Concrete,14.7,10.97,Northeastern,,Open to traffic,Provincial,74.11,0,13.0,1.0,13.0,13.0,0.0,55.0,33.0,9.0
+Slab,Solid Slab,Reinforced Cast-In-Place Concrete,45.0,8.05,Central,YORK,Open to traffic,Provincial,70.84,0,39.0,2.0,19.5,19.5,0.0,44.0,44.0,12.0
+Beam/Girder,Plate I Girder,Weathering Steel,160.0,14.6,Northeastern,COCHRANE,Open to traffic,Provincial,80.88,0,159.0,5.0,35.0,31.8,3.919183588453085,15.0,15.0,15.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,73.27,15.81,Central,PEEL,Open to traffic,Provincial,77.38,0,72.2,4.0,20.1,18.05,2.0031225624010136,41.0,41.0,41.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,39.0,14.0,Eastern,,Open to traffic,Provincial,69.35,1,39.0,3.0,15.0,13.0,1.4142135623730951,45.0,15.0,45.0
+Truss,Half Through Truss (PONY),Steel,33.86,12.1,Northeastern,TIMISKAMING,Open to traffic,Provincial,80.22,0,30.5,1.0,30.5,30.5,0.0,60.0,6.0,2.0
+Beam/Girder,Plate I Girder,Steel,37.9,11.1,Northeastern,NIPISSING,Open to traffic,Provincial,75.54,0,36.6,1.0,36.6,36.6,0.0,54.0,13.0,54.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,27.1,19.3,Central,DURHAM,Open to traffic,Provincial,73.87,0,25.1,1.0,25.1,25.1,0.0,35.0,35.0,35.0
+Beam/Girder,Rolled I Beam,Steel,51.2,11.58,Northeastern,COCHRANE,Open to traffic,Provincial,86.82,0,45.4,3.0,15.17,15.133333333333333,0.02624669291337297,62.0,8.0,62.0
+Slab,Solid Slab,Reinforced Cast-In-Place Concrete,24.3,26.2,Central,YORK,Open to traffic,Provincial,74.63,0,23.78,3.0,9.14,7.926666666666667,0.8579562278396778,42.0,24.0,42.0
+Beam/Girder,Trapezoidal Girders,Weathering Steel,171.7,18.5,Central,YORK,Open to traffic,Provincial,74.8,0,170.0,5.0,50.0,34.0,8.763560920082657,32.0,37.0,32.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,66.2,14.01,Eastern,CARLETON,Open to traffic,Provincial,74.58,0,66.2,2.0,36.2,33.1,3.1000000000000014,28.0,28.0,28.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,63.43,20.37,Central,PEEL,Open to traffic,Provincial,76.87,0,61.0,2.0,30.5,30.5,0.0,40.0,8.0,40.0
+Beam/Girder,Rolled I Beam,Steel,67.8,16.6,Northeastern,,Open to traffic,Provincial,74.47,0,65.8,3.0,26.2,21.933333333333334,3.0169889330626023,63.0,20.0,63.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,100.0,11.3,Central,LINCOLN,Open to traffic,Provincial,76.23,0,98.0,4.0,25.0,24.5,0.5,51.0,4.0,51.0
+Beam/Girder,NU Girder,Prestressed Precast Concrete,114.7,14.1,West,WATERLOO,Open to traffic,Provincial,99.52,0,113.8,4.0,31.1,28.450000000000003,2.6584770076116895,5.0,5.0,12.0
+Beam/Girder,Plate I Girder,Weathering Steel,51.6,11.5,Northwestern,THUNDER BAY,Open to traffic,Provincial,74.99,0,50.6,3.0,20.6,16.866666666666667,2.639865316429778,23.0,23.0,23.0
+Beam/Girder,Plate I Girder,Weathering Steel,33.9,11.9,Northeastern,NIPISSING,Open to traffic,Provincial,74.29,0,28.9,1.0,28.9,28.9,0.0,34.0,14.0,34.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,81.1,13.6,Eastern,,Open to traffic,Provincial,78.25,0,80.0,2.0,40.0,40.0,0.0,49.0,5.0,49.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,132.0,10.46,Central,,Open to traffic,Provincial,73.67,0,132.0,4.0,42.0,33.0,9.0,29.0,29.0,29.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,18.9,13.1,West,CHATHAM-KENT,Open to traffic,Provincial,72.3,0,17.0,1.0,17.0,17.0,0.0,59.0,25.0,4.0
+Beam/Girder,Plate I Girder,Weathering Steel,51.7,14.5,Northwestern,THUNDER BAY,Open to traffic,Provincial,69.65,1,51.7,3.0,20.1,17.233333333333334,2.027039439401437,72.0,20.0,72.0
+Beam/Girder,,Reinforced Cast-In-Place Concrete,37.4,17.8,Central,,Open to traffic,Provincial,99.76,0,34.6,1.0,34.6,34.6,0.0,5.0,5.0,5.0
+Beam/Girder,,Prestressed Precast Concrete,33.7,11.0,Central,,Open to traffic,Provincial,99.55,0,31.0,1.0,31.0,31.0,0.0,5.0,5.0,5.0
+Beam/Girder,Box Beam,Prestressed Precast Concrete,43.0,10.0,Northwestern,THUNDER BAY,Open to traffic,Provincial,89.17,0,43.0,3.0,19.0,14.333333333333334,3.2998316455372216,7.0,6.0,7.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,81.4,18.0,Central,HALTON,Open to traffic,Provincial,73.69,0,81.4,3.0,40.0,27.133333333333336,9.098107251266912,30.0,30.0,30.0
+Frame,"Rigid Frame, Other",Reinforced Cast-In-Place Concrete,12.19,39.4,Central,YORK,Open to traffic,Provincial,73.98,0,12.0,1.0,12.0,12.0,0.0,55.0,12.0,55.0
+Beam/Girder,Rolled I Beam,Steel,87.7,11.25,Northwestern,KENORA,Open to traffic,Provincial,86.36,0,83.5,1.0,83.5,83.5,0.0,10.0,10.0,10.0
+Beam/Girder,Box Beam,Prestressed Precast Concrete,34.3,15.25,Central,YORK,Open to traffic,Provincial,80.19,0,33.4,2.0,16.7,16.7,0.0,55.0,12.0,55.0
+Frame,"Rigid Frame, Other",Reinforced Cast-In-Place Concrete,12.0,12.8,Central,,Open to traffic,Provincial,72.28,0,10.7,1.0,10.7,10.7,0.0,50.0,50.0,6.0
+Beam/Girder,AASHTO Girder,Reinforced Cast-In-Place Concrete,21.77,9.65,Northwestern,THUNDER BAY,Open to traffic,Provincial,71.28,0,20.0,1.0,20.0,20.0,0.0,45.0,45.0,45.0
+Beam/Girder,Rolled I Beam,Steel,55.4,18.3,Northeastern,PARRY SOUND,Open to traffic,Provincial,71.46,0,54.0,9.0,8.0,6.0,0.816496580927726,66.0,19.0,66.0
+Slab,Circular Voided Slab,Reinforced Cast-In-Place Concrete,27.1,43.3,Central,HALTON,Open to traffic,Provincial,97.87,0,24.0,1.0,24.0,24.0,0.0,0.0,40.0,0.0
+Beam/Girder,Plate I Girder,Weathering Steel,46.9,11.3,Northeastern,PARRY SOUND,Open to traffic,Provincial,70.78,0,45.7,3.0,21.3,15.233333333333334,4.289781139198388,51.0,10.0,51.0
+Slab,Rectangular Voided Slab,Reinforced Cast-In-Place Concrete,63.0,9.6,Central,YORK,Open to traffic,Provincial,68.34,1,62.5,3.0,25.9,20.833333333333332,3.58267435801184,54.0,33.0,54.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,172.244,13.564,Central,YORK,Open to traffic,Provincial,72.0,0,172.0,5.0,38.0,34.4,3.6660605559646724,50.0,31.0,50.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,32.61,31.29,Central,YORK,Open to traffic,Provincial,74.0,0,31.0,1.0,31.0,31.0,0.0,43.0,25.0,43.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,93.0,8.84,Eastern,,Open to traffic,Provincial,73.53,0,93.0,2.0,48.8,46.5,2.299999999999997,46.0,12.0,46.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,90.7,16.21,West,WELLINGTON,Open to traffic,Provincial,77.86,0,90.0,3.0,30.0,30.0,0.0,23.0,23.0,23.0
+Beam/Girder,Box Beam,Weathering Steel,186.0,17.4,Central,ONTARIO,Open to traffic,Provincial,77.7,0,186.0,3.0,70.0,62.0,5.656854249492381,26.0,25.0,26.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,51.8,14.0,Eastern,LEEDS AND GRENVILLE,Open to traffic,Provincial,72.35,0,52.0,3.0,18.0,17.333333333333332,0.4714045207910317,51.0,20.0,8.0
+Frame,"Rigid Frame, Other",Reinforced Cast-In-Place Concrete,25.11,30.9,Central,YORK,Open to traffic,Provincial,87.66,0,25.1,1.0,25.1,25.1,0.0,6.0,38.0,25.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,27.5,12.8,Central,YORK,Open to traffic,Provincial,72.8,0,26.0,1.0,26.0,26.0,0.0,56.0,21.0,4.0
+Beam/Girder,Box Beam,Weathering Steel,30.9,12.46,Northeastern,COCHRANE,Open to traffic,Provincial,71.45,0,30.0,1.0,30.0,30.0,0.0,32.0,32.0,32.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,15.8,10.9,Northeastern,SUDBURY,Open to traffic,Provincial,87.45,0,15.2,1.0,15.2,15.2,0.0,50.0,8.0,50.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,46.2,9.5,Central,DURHAM,Open to traffic,Provincial,73.82,0,45.6,2.0,22.8,22.8,0.0,36.0,1.0,36.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,108.3,25.2,Eastern,CARLETON,Open to traffic,Provincial,75.44,0,106.0,2.0,53.0,53.0,0.0,45.0,7.0,45.0
+Frame,"Rigid Frame, Inclined Leg",Reinforced Cast-In-Place Concrete,10.7,10.45,Northeastern,SUDBURY,Open to traffic,Provincial,58.15,1,9.0,1.0,9.0,9.0,0.0,55.0,55.0,55.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,260.5,10.62,West,HALDIMAND,Open to traffic,Provincial,74.21,0,260.0,8.0,33.0,32.5,0.8660254037844386,39.0,11.0,39.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,19.8,16.26,Eastern,NORTHUMBERLAND,Open to traffic,Provincial,74.42,0,15.0,1.0,15.0,15.0,0.0,64.0,6.0,28.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,8.2,13.2,Eastern,LENNOX AND ADDINGTON,Open to traffic,Provincial,73.25,0,8.5,1.0,8.5,8.5,0.0,59.0,37.0,3.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,38.5,18.08,West,HALDIMAND,Open to traffic,Provincial,67.98,1,36.6,3.0,15.0,12.200000000000001,1.986621923433512,60.0,15.0,60.0
+Beam/Girder,Plate I Girder,Weathering Steel,28.0,12.41,Northwestern,THUNDER BAY,Open to traffic,Provincial,72.75,0,27.0,1.0,27.0,27.0,0.0,26.0,26.0,26.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,85.4,17.8,Northeastern,SUDBURY,Open to traffic,Provincial,74.53,0,84.0,2.0,44.0,42.0,2.0,27.0,27.0,9.0
+Beam/Girder,Plate I Girder,Weathering Steel,23.0,10.5,Northeastern,NIPISSING,Open to traffic,Provincial,88.96,0,24.2,1.0,24.2,24.2,0.0,8.0,8.0,8.0
+Beam/Girder,Haunched Plate I Girder,Weathering Steel,132.0,15.05,Northwestern,KENORA,Open to traffic,Provincial,81.92,0,132.0,3.0,64.0,44.0,14.142135623730951,14.0,14.0,15.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,77.5,11.9,Northeastern,,Open to traffic,Provincial,76.76,0,76.0,2.0,39.0,38.0,1.0,21.0,21.0,9.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,79.5,12.14,Northeastern,,Open to traffic,Provincial,84.95,0,78.6,2.0,39.3,39.3,0.0,12.0,12.0,12.0
+Beam/Girder,Plate I Girder,Steel,41.2,26.0,Central,,Open to traffic,Provincial,70.0,0,39.0,3.0,19.0,13.0,4.242640687119285,64.0,28.0,64.0
+Beam/Girder,Plate I Girder,Steel,93.4,15.46,West,BRANT,Open to traffic,Provincial,76.26,0,92.0,4.0,28.0,23.0,3.3166247903554,55.0,7.0,0.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,20.3,13.2,West,CHATHAM-KENT,Open to traffic,Provincial,76.11,0,17.6,1.0,17.6,17.6,0.0,60.0,3.0,42.0
+Beam/Girder,Plate I Girder,Prestressed Precast Concrete,,15.75,Northwestern,THUNDER BAY,Open to traffic,Provincial,94.71,0,27.0,1.0,27.0,27.0,0.0,3.0,21.0,3.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,72.7,16.0,Central,,Open to traffic,Provincial,75.36,0,70.5,2.0,35.5,35.25,0.25,41.0,4.0,41.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,65.2,14.51,Central,,Open to traffic,Provincial,93.77,0,64.0,2.0,32.0,32.0,0.0,19.0,19.0,19.0
+Beam/Girder,Plate I Girder,Steel,43.1,42.505,West,ESSEX,Open to traffic,Provincial,91.52,0,42.0,2.0,24.6,21.0,3.6000000000000014,10.0,13.0,10.0
+Beam/Girder,Trapezoidal Girders,Weathering Steel,48.8,10.01,Central,,Open to traffic,Provincial,76.4,0,46.0,1.0,46.0,46.0,0.0,41.0,7.0,41.0
+Beam/Girder,Trapezoidal Girders,Weathering Steel,59.6,11.5,West,MIDDLESEX,Open to traffic,Provincial,90.69,0,59.6,2.0,29.8,29.8,0.0,6.0,6.0,6.0
+Beam/Girder,T Beam,Prestressed Precast Concrete,122.5,21.5,Eastern,CARLETON,Open to traffic,Provincial,67.81,1,122.1,3.0,40.8,40.699999999999996,0.14142135623730817,57.0,35.0,2.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,32.8,15.7,Eastern,HASTINGS,Open to traffic,Provincial,66.28,1,32.8,3.0,13.0,10.933333333333332,1.461354014452198,66.0,22.0,66.0
+Beam/Girder,Trapezoidal Girders,Weathering Steel,90.0,20.96,Eastern,CARLETON,Open to traffic,Provincial,85.2,0,90.0,2.0,45.0,45.0,0.0,13.0,13.0,13.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,25.3,17.3,Eastern,CARLETON,Open to traffic,Provincial,69.17,1,24.0,1.0,24.0,24.0,0.0,47.0,24.0,47.0
+Slab,Rectangular Voided Slab,Reinforced Cast-In-Place Concrete,66.9,15.98,Eastern,,Open to traffic,Provincial,74.86,0,65.0,2.0,32.5,32.5,0.0,29.0,3.0,29.0
+Temporary Modular,Mabey Panel,Steel,27.8,4.7,Northwestern,THUNDER BAY,Open to traffic,Provincial,71.5,0,27.4,1.0,27.4,27.4,0.0,24.0,23.0,24.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,26.6,9.2,West,OXFORD,Open to traffic,Provincial,73.89,0,27.0,1.0,27.0,27.0,0.0,27.0,27.0,27.0
+Beam/Girder,Plate I Girder,Steel,78.0,13.96,Eastern,CARLETON,Open to traffic,Provincial,74.26,0,78.0,3.0,32.0,26.0,4.242640687119285,28.0,28.0,28.0
+Beam/Girder,Plate I Girder,Weathering Steel,32.0,12.35,Northeastern,,Open to traffic,Provincial,78.63,0,29.0,1.0,29.0,29.0,0.0,20.0,20.0,20.0
+Beam/Girder,Rolled I Beam,Weathering Steel,92.44,41.75,Central,YORK,Open to traffic,Provincial,81.02,0,91.4,4.0,30.5,22.85,4.583393938993243,66.0,16.0,66.0
+Temporary Modular,Mabey Panel,Steel,30.5,8.4,Northwestern,RAINY RIVER,Open to traffic,Provincial,79.34,0,30.5,1.0,30.5,30.5,0.0,6.0,6.0,6.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,81.88,27.6,Central,YORK,Open to traffic,Provincial,89.28,0,80.6,2.0,40.3,40.3,0.0,8.0,8.0,8.0
+Beam/Girder,Plate I Girder,Weathering Steel,23.75,9.4,Northeastern,,Open to traffic,Provincial,73.89,0,21.0,1.0,21.0,21.0,0.0,39.0,6.0,39.0
+Slab,Solid Slab,Reinforced Cast-In-Place Concrete,39.9,14.63,Central,YORK,Open to traffic,Provincial,77.64,0,39.6,3.0,15.2,13.199999999999998,1.4142135623730951,56.0,24.0,56.0
+Beam/Girder,Rolled I Beam,Steel,52.8,11.07,West,CHATHAM-KENT,Open to traffic,Provincial,75.58,0,50.0,3.0,20.0,16.666666666666668,2.3570226039551585,58.0,4.0,58.0
+Beam/Girder,Plate I Girder,Steel,66.44,19.6,West,CHATHAM-KENT,Open to traffic,Provincial,74.8,0,66.0,4.0,21.0,16.5,4.5,55.0,55.0,9.0
+Frame,"Rigid Frame, T Beam",Reinforced Cast-In-Place Concrete,28.8,16.76,Central,,Open to traffic,Provincial,69.39,1,26.2,1.0,26.2,26.2,0.0,72.0,32.0,6.0
+Temporary Modular,Bailey Panel,Steel,36.58,4.2,Northwestern,THUNDER BAY,Open to traffic,Provincial,90.73,0,36.43,1.0,36.43,36.43,0.0,3.0,3.0,3.0
+Frame,"Rigid Frame, Inclined Leg",Reinforced Cast-In-Place Concrete,13.2,8.54,Northeastern,PARRY SOUND,Open to traffic,Provincial,71.79,0,12.0,1.0,12.0,12.0,0.0,31.0,31.0,31.0
+Truss,Through Truss,Steel,46.6,11.3,Northeastern,,Open to traffic,Provincial,70.13,0,45.7,1.0,45.7,45.7,0.0,67.0,22.0,9.0
+Truss,Deck Truss,Steel,51.82,15.4,Northwestern,THUNDER BAY,Open to traffic,Provincial,70.85,0,51.0,3.0,27.0,17.0,7.0710678118654755,64.0,29.0,3.0
+Beam/Girder,T Beam,Prestressed Precast Concrete,31.14,21.43,Central,YORK,Open to traffic,Provincial,76.47,0,30.176,2.0,15.088,15.088,0.0,53.0,5.0,53.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,16.25,13.97,Central,YORK,Open to traffic,Provincial,88.45,0,14.2,1.0,14.2,14.2,0.0,8.0,8.0,8.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,60.41,9.4,West,MIDDLESEX,Open to traffic,Provincial,76.99,0,60.0,2.0,30.0,30.0,0.0,39.0,3.0,39.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,40.4,12.7,Eastern,,Open to traffic,Provincial,71.53,0,40.0,3.0,14.0,13.333333333333334,0.4714045207910317,47.0,19.0,47.0
+Frame,"Rigid Frame, Inclined Leg",Reinforced Cast-In-Place Concrete,17.5,10.5,Northeastern,,Open to traffic,Provincial,69.17,1,15.0,1.0,15.0,15.0,0.0,61.0,29.0,61.0
+Beam/Girder,T Beam,Reinforced Cast-In-Place Concrete,75.6,10.36,West,OXFORD,Open to traffic,Provincial,74.72,0,74.0,4.0,22.0,18.5,3.5,59.0,13.0,59.0
+Beam/Girder,Box Beam,Prestressed Precast Concrete,27.0,22.5,Central,YORK,Open to traffic,Provincial,82.65,0,27.0,1.0,27.0,27.0,0.0,57.0,16.0,11.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,124.0,14.9,Central,YORK,Open to traffic,Provincial,70.5,0,123.0,4.0,38.0,30.75,6.684870978560469,40.0,0.0,40.0
+Slab,Other Slab Bridge,Timber-Concrete Composite,13.8,9.5,Northwestern,THUNDER BAY,Open to traffic,Provincial,81.87,0,17.5,1.0,17.5,17.5,0.0,8.0,8.0,8.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,85.3,22.3,Eastern,CARLETON,Open to traffic,Provincial,69.25,1,86.0,2.0,43.0,43.0,0.0,47.0,2.0,5.0
+Frame,"Rigid Frame, Slab",Post-Tensioned Cast-In-Place Concrete,28.64,25.9,Central,WELLAND,Open to traffic,Provincial,76.03,0,26.0,1.0,26.0,26.0,0.0,48.0,7.0,34.0
+Beam/Girder,Box Beam,Reinforced Cast-In-Place Concrete,42.7,27.85,Central,YORK,Open to traffic,Provincial,75.54,0,42.0,2.0,22.0,21.0,1.0,52.0,12.0,52.0
+Beam/Girder,Trapezoidal Girders,Weathering Steel,84.0,13.2,West,WATERLOO,Open to traffic,Provincial,98.78,0,84.0,2.0,43.0,42.0,1.0,6.0,6.0,10.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,56.1,14.5,West,LAMBTON,Open to traffic,Provincial,73.49,0,55.7,4.0,18.6,13.925,4.143292772662825,41.0,21.0,41.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,67.666,11.277,Central,WELLAND,Open to traffic,Provincial,81.37,0,68.0,4.0,23.0,17.0,6.0,52.0,29.0,52.0
+Other Bridge,,Prestressed Precast Concrete,27.6,14.105,Northwestern,THUNDER BAY,Open to traffic,Provincial,100.0,0,27.0,1.0,27.0,27.0,0.0,2.0,2.0,2.0
+Beam/Girder,Plate I Girder,Weathering Steel,61.8,9.5,Northeastern,,Open to traffic,Provincial,73.22,0,61.0,3.0,25.0,20.333333333333332,3.299831645537222,34.0,34.0,34.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,8.8,12.76,West,BRUCE,Open to traffic,Provincial,73.31,0,7.6,1.0,7.6,7.6,0.0,28.0,28.0,3.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,110.34,20.4,Central,YORK,Open to traffic,Provincial,69.95,1,110.0,3.0,43.0,36.666666666666664,5.792715732327589,49.0,9.0,49.0
+Beam/Girder,Rolled I Beam,Steel,24.08,11.0,Eastern,RENFREW,Open to traffic,Provincial,73.75,0,23.0,1.0,23.0,23.0,0.0,59.0,26.0,8.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,240.3,15.088,Central,YORK,Open to traffic,Provincial,76.6,0,239.1,5.0,62.3,47.81999999999999,7.636596100357801,50.0,6.0,50.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,15.24,15.34,Eastern,,Open to traffic,Provincial,75.57,0,15.2,1.0,15.2,15.2,0.0,66.0,7.0,66.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,68.7,15.96,Central,DURHAM,Open to traffic,Provincial,73.9,0,67.0,2.0,33.5,33.5,0.0,28.0,28.0,28.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,13.51,24.03,Central,PEEL,Open to traffic,Provincial,73.75,0,12.0,1.0,12.0,12.0,0.0,69.0,20.0,69.0
+Truss,Through Truss,Steel,40.87,4.308,West,ESSEX,Pedestrians only,Provincial,99.85,0,40.0,1.0,40.0,40.0,0.0,5.0,5.0,5.0
+Beam/Girder,Rolled I Beam,Steel,14.5,13.85,Northeastern,,Open to traffic,Provincial,79.31,0,12.6,1.0,12.6,12.6,0.0,61.0,8.0,61.0
+Beam/Girder,Hollow Slab/Adjacent Box Beams,Reinforced Cast-In-Place Concrete,31.2,22.56,Central,YORK,Open to traffic,Provincial,74.03,0,30.0,2.0,15.0,15.0,0.0,54.0,29.0,3.0
+Beam/Girder,Box Beam,Prestressed Precast Concrete,89.13,24.0,West,WATERLOO,Open to traffic,Provincial,90.98,0,86.9,4.0,30.5,21.724999999999998,8.203162499914285,7.0,7.0,10.0
+Beam/Girder,Trapezoidal Girders,Weathering Steel,83.99,16.71,West,MIDDLESEX,Open to traffic,Provincial,79.42,0,84.0,2.0,42.0,42.0,0.0,42.0,3.0,8.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,60.88,9.4,West,BRANT,Open to traffic,Provincial,76.43,0,60.0,2.0,30.0,30.0,0.0,37.0,14.0,2.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,48.6,11.97,Central,DURHAM,Open to traffic,Provincial,71.64,0,46.6,2.0,23.3,23.3,0.0,31.0,31.0,31.0
+Beam/Girder,Hollow Slab/Adjacent Box Beams,Prestressed Precast Concrete,10.4,11.5,Northwestern,THUNDER BAY,Open to traffic,Provincial,84.5,0,9.0,1.0,9.0,9.0,0.0,75.0,6.0,75.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,68.17,15.15,Central,PEEL,Open to traffic,Provincial,77.28,0,67.0,2.0,33.5,33.5,0.0,38.0,2.0,38.0
+Slab,Solid Slab,Post-Tensioned Cast-In-Place Concrete,58.58,19.15,Central,PEEL,Open to traffic,Provincial,75.01,0,58.0,2.0,29.0,29.0,0.0,39.0,7.0,39.0
+Beam/Girder,Rolled I Beam,Steel,48.5,12.84,Eastern,CARLETON,Open to traffic,Provincial,97.55,0,48.0,2.0,24.0,24.0,0.0,34.0,7.0,34.0
+Beam/Girder,Rolled I Beam,Steel,26.2,24.3,Central,YORK,Open to traffic,Provincial,73.44,0,25.6,1.0,25.6,25.6,0.0,38.0,23.0,38.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,121.0,15.0,Northeastern,NIPISSING,Open to traffic,Provincial,74.72,0,120.0,2.0,60.0,60.0,0.0,28.0,28.0,28.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,6.4,12.96,Eastern,CARLETON,Open to traffic,Provincial,74.67,0,6.4,1.0,6.4,6.4,0.0,23.0,23.0,23.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,64.6,21.0,Northeastern,,Open to traffic,Provincial,84.99,0,64.0,3.0,29.0,21.333333333333332,5.421151989096864,11.0,11.0,11.0
+Beam/Girder,T Beam,Reinforced Cast-In-Place Concrete,79.8,11.4,Eastern,,Open to traffic,Provincial,74.68,0,72.0,4.0,23.0,18.0,5.0,58.0,7.0,33.0
+Beam/Girder,Rolled I Beam,Steel,19.0,5.27,Northwestern,,Open to traffic,Provincial,68.35,1,18.6,1.0,18.6,18.6,0.0,49.0,7.0,49.0
+Slab,Rectangular Voided Slab,Reinforced Cast-In-Place Concrete,64.46,9.6,West,WELLINGTON,Open to traffic,Provincial,75.15,0,64.0,4.0,21.0,16.0,5.0,60.0,6.0,60.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,58.422,12.45,West,WATERLOO,Open to traffic,Provincial,76.26,0,56.6,2.0,28.3,28.3,0.0,46.0,6.0,46.0
+Beam/Girder,Trapezoidal Girders,Steel,179.0,22.2,Eastern,CARLETON,Open to traffic,Provincial,89.16,0,179.0,3.0,65.0,59.666666666666664,3.7712361663282534,6.0,6.0,6.0
+Beam/Girder,Plate I Girder,Weathering Steel,896.0,12.25,Eastern,PRINCE EDWARD,Open to traffic,Provincial,74.85,0,881.0,11.0,85.0,80.0909090909091,10.413754413838246,38.0,3.0,38.0
+Arch,Earth Filled Arch,Reinforced Cast-In-Place Concrete,45.6,5.8,Northeastern,SUDBURY,Pedestrians only,Provincial,45.84,1,28.5,1.0,28.5,28.5,0.0,70.0,70.0,70.0
+Beam/Girder,T Beam,Reinforced Cast-In-Place Concrete,63.6,10.5,Eastern,,Open to traffic,Provincial,91.88,0,63.6,2.0,31.8,31.8,0.0,4.0,36.0,8.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,60.5,10.36,West,CHATHAM-KENT,Open to traffic,Provincial,72.81,0,60.0,4.0,19.0,15.0,4.0,51.0,9.0,12.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,19.26,13.99,Northeastern,,Open to traffic,Provincial,75.88,0,18.3,1.0,18.3,18.3,0.0,19.0,19.0,19.0
+Slab,Rectangular Voided Slab,Reinforced Cast-In-Place Concrete,63.43,19.08,West,MIDDLESEX,Open to traffic,Provincial,74.57,0,62.0,3.0,38.0,20.666666666666668,12.256517540566824,59.0,12.0,1.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,82.5,11.9,Northeastern,PARRY SOUND,Open to traffic,Provincial,77.17,0,82.0,2.0,41.0,41.0,0.0,23.0,23.0,23.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,114.75,13.1,Central,,Open to traffic,Provincial,81.13,0,113.8,5.0,29.8,22.759999999999998,3.9987998199459804,22.0,22.0,22.0
+Beam/Girder,,Reinforced Cast-In-Place Concrete,47.8,21.7,Central,DURHAM,Open to traffic,Provincial,99.7,0,45.9,1.0,45.9,45.9,0.0,5.0,5.0,5.0
+Slab,Solid Slab,Post-Tensioned Cast-In-Place Concrete,102.73,16.0,West,WELLINGTON,Open to traffic,Provincial,76.07,0,101.0,4.0,31.0,25.25,3.9884207400924994,19.0,22.0,12.0
+Beam/Girder,Box Beam,Post-Tensioned Precast Concrete,400.81,13.62,Central,LINCOLN,Open to traffic,Provincial,74.9,0,398.0,6.0,76.0,66.33333333333333,13.67073110293992,38.0,38.0,38.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,19.4,10.97,Eastern,LENNOX AND ADDINGTON,Open to traffic,Provincial,80.59,0,19.4,1.0,19.4,19.4,0.0,57.0,5.0,11.0
+Beam/Girder,Box Beam,Weathering Steel,36.34,17.38,Central,HALTON,Open to traffic,Provincial,73.54,0,35.5,1.0,35.5,35.5,0.0,36.0,12.0,36.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,59.54,17.16,Central,LINCOLN,Open to traffic,Provincial,77.76,0,58.0,3.0,24.0,19.333333333333332,3.299831645537222,31.0,31.0,31.0
+Beam/Girder,Plate I Girder,Weathering Steel,72.54,14.73,Central,PEEL,Open to traffic,Provincial,67.59,1,73.8,2.0,36.9,36.9,0.0,41.0,41.0,41.0
+Slab,Circular Voided Slab,Post-Tensioned Precast Concrete,109.9,13.87,Central,YORK,Open to traffic,Provincial,75.02,0,108.68,3.0,48.84,36.22666666666667,8.919066966648225,51.0,4.0,51.0
+Beam/Girder,Box Beam,Reinforced Precast Concrete,21.62,12.63,Northwestern,RAINY RIVER,Open to traffic,Provincial,81.23,0,21.0,1.0,21.0,21.0,0.0,8.0,7.0,8.0
+Temporary Modular,Mabey Panel,Steel,55.5,4.8,Northeastern,COCHRANE,Open to traffic,Provincial,76.57,0,55.5,3.0,30.5,18.5,8.48528137423857,11.0,11.0,11.0
+Slab,Solid Slab,Timber-Concrete Composite,18.8,9.15,Northeastern,,Open to traffic,Provincial,72.63,0,18.3,3.0,6.1,6.099999999999999,8.881784197001252e-16,49.0,49.0,32.0
+Truss,Deck Truss,Other,79.8,10.1,Northeastern,NIPISSING,Open to traffic,Provincial,66.93,1,78.0,10.0,33.0,7.8,8.399999999999999,83.0,83.0,83.0
+Beam/Girder,Plate I Girder,Steel,64.5,11.41,Northwestern,THUNDER BAY,Open to traffic,Provincial,70.0,0,63.0,3.0,27.0,21.0,4.242640687119285,62.0,18.0,62.0
+Frame,"Rigid Frame, Other",Post-Tensioned Cast-In-Place Concrete,33.53,12.8,Central,HALTON,Open to traffic,Provincial,70.24,0,34.0,1.0,34.0,34.0,0.0,47.0,23.0,47.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,58.0,21.0,Central,YORK,Open to traffic,Provincial,79.93,0,56.0,3.0,26.0,18.666666666666668,5.2493385826745405,56.0,4.0,15.0
+Beam/Girder,Plate I Girder,Weathering Steel,204.7,10.96,Northeastern,SUDBURY,Open to traffic,Provincial,73.91,0,204.0999,25.0,27.4,8.164,5.70935232754119,47.0,23.0,47.0
+Frame,"Rigid Frame, Other",Reinforced Cast-In-Place Concrete,40.0,10.4,Central,YORK,Open to traffic,Provincial,64.4,1,37.0,1.0,37.0,37.0,0.0,59.0,27.0,59.0
+Truss,Half Through Truss (PONY),Steel,64.14,11.28,West,LAMBTON,Open to traffic,Provincial,80.76,0,61.0,3.0,36.6,20.333333333333332,11.502270307301174,57.0,3.0,10.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,71.1,18.9,West,WATERLOO,Open to traffic,Provincial,71.04,0,70.2,2.0,35.1,35.1,0.0,50.0,6.0,50.0
+Beam/Girder,Box Beam,Reinforced Cast-In-Place Concrete,37.7,17.17,Eastern,LEEDS AND GRENVILLE,Open to traffic,Provincial,72.94,0,38.0,1.0,38.0,38.0,0.0,63.0,21.0,63.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,25.0,21.3,Eastern,CARLETON,Open to traffic,Provincial,58.01,1,22.0,1.0,22.0,22.0,0.0,59.0,36.0,22.0
+Beam/Girder,T Beam,Reinforced Cast-In-Place Concrete,82.7,10.45,Eastern,,Open to traffic,Provincial,100.0,0,82.0,4.0,22.0,20.5,1.5,1.0,41.0,8.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,142.12,10.52,Central,YORK,Open to traffic,Provincial,68.85,1,140.7,4.0,49.6,35.175,12.551170264162621,52.0,30.0,52.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,29.7,15.3,Eastern,,Open to traffic,Provincial,77.69,0,15.2,1.0,15.2,15.2,0.0,62.0,4.0,13.0
+Slab,Solid Slab,Reinforced Cast-In-Place Concrete,40.0,14.72,Central,HALTON,Open to traffic,Provincial,74.56,0,40.0,3.0,16.0,13.333333333333334,1.8856180831641267,59.0,8.0,6.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,13.1,15.3,Central,,Open to traffic,Provincial,63.87,1,11.3,1.0,11.3,11.3,0.0,69.0,28.0,69.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,13.26,15.47,West,MIDDLESEX,Open to traffic,Provincial,79.93,0,41.0,3.0,21.0,13.666666666666666,5.185449728701348,40.0,5.0,10.0
+Beam/Girder,Plate I Girder,Weathering Steel,87.6,11.9,Northeastern,,Open to traffic,Provincial,74.62,0,87.0,2.0,43.5,43.5,0.0,24.0,24.0,24.0
+Beam/Girder,CPCI Girder,Reinforced Cast-In-Place Concrete,81.5,13.46,Northeastern,,Open to traffic,Provincial,85.55,0,79.0,2.0,39.5,39.5,0.0,11.0,11.0,11.0
+Frame,"Rigid Frame, Other",Weathering Steel,15.5,10.0,Northeastern,NIPISSING,Open to traffic,Provincial,85.92,0,13.5,1.0,13.5,13.5,0.0,9.0,9.0,6.0
+Frame,"Rigid Frame, Inclined Leg",Reinforced Cast-In-Place Concrete,6.6,45.3,Northeastern,NIPISSING,Open to traffic,Provincial,73.41,0,4.9,1.0,4.9,4.9,0.0,51.0,9.0,51.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,106.58,12.65,Central,PEEL,Open to traffic,Provincial,77.62,0,105.0,3.0,44.2,35.0,6.5053823869162395,43.0,3.0,4.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,33.24,15.92,West,WELLINGTON,Open to traffic,Provincial,73.44,0,32.4,3.0,13.0,10.799999999999999,1.5556349186104048,62.0,7.0,62.0
+Slab,Solid Slab,Reinforced Cast-In-Place Concrete,68.7,16.7,Northeastern,SUDBURY,Open to traffic,Provincial,73.11,0,68.0,2.0,34.0,34.0,0.0,35.0,11.0,35.0
+Beam/Girder,Box Beam,Weathering Steel,36.1,11.23,Northeastern,,Open to traffic,Provincial,74.47,0,34.0,1.0,34.0,34.0,0.0,25.0,25.0,25.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,17.5,14.33,Central,DURHAM,Open to traffic,Provincial,69.6,1,15.2,1.0,15.2,15.2,0.0,62.0,22.0,62.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,13.4,14.55,West,GREY,Open to traffic,Provincial,85.92,0,12.0,1.0,12.0,12.0,0.0,11.0,11.0,11.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,23.46,11.07,Northeastern,,Open to traffic,Provincial,76.31,0,22.9,1.0,22.9,22.9,0.0,49.0,6.0,49.0
+Slab,Solid Slab,Reinforced Cast-In-Place Concrete,39.878,9.754,Central,YORK,Open to traffic,Provincial,78.93,0,39.6,3.0,15.2,13.199999999999998,1.4142135623730951,56.0,26.0,56.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,21.5,23.2,Eastern,CARLETON,Open to traffic,Provincial,69.37,1,13.0,1.0,13.0,13.0,0.0,58.0,36.0,21.0
+Beam/Girder,Box Beam,Post-Tensioned Precast Concrete,182.58,13.62,Central,LINCOLN,Open to traffic,Provincial,74.5,0,180.0,3.0,76.0,60.0,11.313708498984761,38.0,38.0,38.0
+Beam/Girder,Plate I Girder,Steel,278.3,20.0,Central,WENTWORTH,Open to traffic,Provincial,77.74,0,275.0,12.0,26.0,22.916666666666668,1.552328000849763,58.0,11.0,58.0
+Beam/Girder,Plate I Girder,Weathering Steel,67.0,9.13,Northwestern,THUNDER BAY,Open to traffic,Provincial,77.37,0,67.0,2.0,33.5,33.5,0.0,46.0,5.0,46.0
+Beam/Girder,Box Beam,Reinforced Cast-In-Place Concrete,40.2,22.0,Central,YORK,Open to traffic,Provincial,75.23,0,42.0,2.0,22.0,21.0,1.0,52.0,13.0,52.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,388.0,13.46,West,WATERLOO,Open to traffic,Provincial,97.13,0,387.9,7.0,62.5,55.41428571428571,6.62709343128183,16.0,16.0,6.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,50.0,10.4,West,OXFORD,Open to traffic,Provincial,71.7,0,44.0,2.0,22.0,22.0,0.0,59.0,22.0,12.0
+Beam/Girder,Rolled I Beam,Reinforced Precast Concrete,106.34,12.01,Central,YORK,Open to traffic,Provincial,100.0,0,104.26,3.0,37.2,34.75333333333334,1.7300545913030871,1.0,22.0,17.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,149.5,12.96,Central,HALTON,Open to traffic,Provincial,74.17,0,148.0,3.0,56.0,49.333333333333336,4.784233364802441,27.0,27.0,27.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,17.1,14.3,Central,YORK,Open to traffic,Provincial,76.11,0,17.1,1.0,17.1,17.1,0.0,55.0,15.0,55.0
+Beam/Girder,Plate I Girder,Weathering Steel,49.0,13.75,Northwestern,THUNDER BAY,Open to traffic,Provincial,79.53,0,48.0,3.0,19.0,16.0,2.1213203435596424,15.0,8.0,15.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,46.0,14.01,Eastern,CARLETON,Open to traffic,Provincial,74.06,0,46.0,1.0,46.0,46.0,0.0,30.0,30.0,30.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,10.21,12.8,West,WELLINGTON,Open to traffic,Provincial,72.19,0,9.1,1.0,9.1,9.1,0.0,56.0,13.0,56.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,74.761,16.88,Central,PEEL,Open to traffic,Provincial,76.1,0,72.2,4.0,20.1,18.05,2.0031225624010136,41.0,3.0,41.0
+Beam/Girder,Plate I Girder,Weathering Steel,65.5,14.0,Northeastern,,Open to traffic,Provincial,82.31,0,65.5,1.0,65.5,65.5,0.0,15.0,15.0,15.0
+Beam/Girder,Trapezoidal Girders,Weathering Steel,85.5,18.3,West,LAMBTON,Open to traffic,Provincial,74.02,0,84.0,2.0,42.0,42.0,0.0,45.0,12.0,9.0
+Beam/Girder,Box Beam,Weathering Steel,41.4,25.15,Central,HALTON,Open to traffic,Provincial,99.38,0,40.0,1.0,40.0,40.0,0.0,0.0,38.0,5.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,80.25,12.19,Central,WENTWORTH,Open to traffic,Provincial,72.89,0,77.4,4.0,26.4,19.349999999999998,7.049999999999999,53.0,6.0,53.0
+Beam/Girder,Trapezoidal Girders,Weathering Steel,41.65,10.0,Central,,Open to traffic,Provincial,76.75,0,41.0,1.0,41.0,41.0,0.0,41.0,3.0,41.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,24.4,14.0,Northeastern,,Open to traffic,Provincial,79.23,0,21.6,1.0,21.6,21.6,0.0,16.0,16.0,16.0
+Beam/Girder,T Beam (Boat Type),Reinforced Cast-In-Place Concrete,71.1,10.6,West,WATERLOO,Open to traffic,Provincial,73.41,0,71.6,4.0,18.0,17.9,0.09999999999999964,52.0,3.0,7.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,67.0,11.38,West,ELGIN,Open to traffic,Provincial,72.54,0,66.4,4.0,21.0,16.6,4.4,53.0,20.0,53.0
+Beam/Girder,Hollow Slab/Adjacent Box Beams,Prestressed Precast Concrete,42.7,13.06,West,LAMBTON,Open to traffic,Provincial,72.31,0,43.0,3.0,15.0,14.333333333333334,0.4714045207910317,44.0,20.0,24.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,79.8,10.06,Eastern,RENFREW,Open to traffic,Provincial,65.47,1,90.0,5.0,18.0,18.0,0.0,78.0,15.0,78.0
+Truss,Half Through Girders,Steel,34.0,4.5,Eastern,,Pedestrians only,Provincial,98.47,0,34.0,1.0,34.0,34.0,0.0,2.0,4.0,2.0
+Beam/Girder,,Reinforced Cast-In-Place Concrete,37.4,17.8,Central,,Open to traffic,Provincial,99.81,0,34.6,1.0,34.6,34.6,0.0,5.0,5.0,5.0
+Temporary Modular,Bailey Panel,Steel,25.5,3.9,Northeastern,NIPISSING,Open to traffic,Provincial,73.44,0,24.4,1.0,24.4,24.4,0.0,47.0,47.0,12.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,66.11,24.71,Central,WELLAND,Open to traffic,Provincial,73.02,0,66.0,2.0,35.0,33.0,2.0,48.0,18.0,48.0
+Beam/Girder,Plate I Girder,Weathering Steel,100.69,13.35,Northeastern,,Open to traffic,Provincial,78.92,0,97.54,2.0,48.77,48.77,0.0,51.0,6.0,51.0
+Beam/Girder,"Rigid Frame, Other",Steel,85.0,10.8,Northwestern,RAINY RIVER,Open to traffic,Provincial,69.43,1,85.3,3.0,33.5,28.433333333333334,3.5826743580118414,55.0,27.0,6.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,69.18,16.62,West,WELLINGTON,Open to traffic,Provincial,74.76,0,68.0,4.0,22.0,17.0,5.0,47.0,6.0,47.0
+Beam/Girder,Plate I Girder,Weathering Steel,64.1,15.3,Northeastern,SUDBURY,Open to traffic,Provincial,81.33,0,62.5,2.0,41.1,31.25,9.850000000000001,15.0,15.0,15.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,17.3,13.2,West,ELGIN,Open to traffic,Provincial,73.95,0,15.0,1.0,15.0,15.0,0.0,59.0,1.0,59.0
+Beam/Girder,Box Beam,Post-Tensioned Precast Concrete,52.65,14.11,Northwestern,THUNDER BAY,Open to traffic,Provincial,99.8,0,,1.0,,,0.0,2.0,2.0,2.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,13.2,11.98,Central,DURHAM,Open to traffic,Provincial,74.49,0,11.8,1.0,11.8,11.8,0.0,36.0,1.0,36.0
+Beam/Girder,,Reinforced Cast-In-Place Concrete,104.65,14.2,Central,DURHAM,Open to traffic,Provincial,99.33,0,106.6,2.0,53.3,53.3,0.0,5.0,5.0,5.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,78.6,9.14,Central,,Open to traffic,Provincial,75.1,0,76.8,2.0,38.4,38.4,0.0,38.0,5.0,38.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,71.32,14.91,Central,PEEL,Open to traffic,Provincial,71.64,0,70.0,2.0,35.0,35.0,0.0,40.0,40.0,40.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,42.2,20.6,Northeastern,,Open to traffic,Provincial,82.78,0,39.0,1.0,39.0,39.0,0.0,14.0,14.0,14.0
+Frame,"Rigid Frame, Inclined Leg",Reinforced Cast-In-Place Concrete,35.7,11.3,Northeastern,TIMISKAMING,Open to traffic,Provincial,66.59,1,31.3,3.0,13.1,10.433333333333332,1.8856180831641267,71.0,22.0,71.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,39.0,9.5,Northeastern,PARRY SOUND,Open to traffic,Provincial,85.01,0,38.0,1.0,38.0,38.0,0.0,10.0,10.0,10.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,58.59,12.8,Northwestern,KENORA,Open to traffic,Provincial,71.3,0,57.0,3.0,21.0,19.0,1.4142135623730951,50.0,30.0,50.0
+Beam/Girder,NU Girder,Prestressed Precast Concrete,43.4,19.25,Central,DURHAM,Open to traffic,Provincial,99.23,0,42.0,1.0,42.0,42.0,0.0,4.0,4.0,4.0
+Beam/Girder,Rolled I Beam,Steel,37.6,24.0,Eastern,,Open to traffic,Provincial,58.34,1,37.6,1.0,37.6,37.6,0.0,58.0,33.0,31.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,64.4,21.65,West,WATERLOO,Open to traffic,Provincial,82.53,0,63.4,3.0,33.0,21.133333333333336,8.391000470080364,50.0,7.0,11.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,60.74,9.6005,Central,YORK,Open to traffic,Provincial,75.84,0,60.0,4.0,18.0,15.0,3.0,51.0,9.0,51.0
+Frame,"Rigid Frame, Other",Reinforced Cast-In-Place Concrete,12.19,21.4,Central,,Open to traffic,Provincial,72.59,0,12.0,1.0,12.0,12.0,0.0,55.0,11.0,55.0
+Beam/Girder,Rolled I Beam,Steel,36.53,13.05,Eastern,,Open to traffic,Provincial,89.8,0,32.4,1.0,32.4,32.4,0.0,8.0,36.0,14.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,10.67,11.1,West,HURON,Open to traffic,Provincial,77.37,0,10.0,1.0,10.0,10.0,0.0,73.0,5.0,73.0
+Slab,Solid Slab,Timber-Concrete Composite,28.1,9.9,Northeastern,,Open to traffic,Provincial,65.2,1,25.0,6.0,4.5,4.166666666666667,0.4714045207910317,57.0,57.0,57.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,14.0,17.2,Central,ONTARIO,Open to traffic,Provincial,72.29,0,12.2,1.0,12.2,12.2,0.0,44.0,8.0,44.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,29.2,14.1,Northeastern,,Open to traffic,Provincial,82.63,0,28.0,1.0,28.0,28.0,0.0,12.0,12.0,12.0
+Beam/Girder,Rolled I Beam,Steel,23.888,20.0,Eastern,CARLETON,Open to traffic,Provincial,84.05,0,22.0,1.0,22.0,22.0,0.0,61.0,12.0,11.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,59.4,21.26,West,WATERLOO,Open to traffic,Provincial,78.41,0,57.31,3.0,25.21,19.10333333333333,4.330399006506855,51.0,7.0,12.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,60.35,17.332,West,BRANT,Open to traffic,Provincial,75.76,0,60.4,4.0,18.0,15.100000000000001,2.9000000000000004,58.0,7.0,11.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,53.6,12.8,Central,LINCOLN,Open to traffic,Provincial,72.63,0,54.0,3.0,26.0,18.0,5.656854249492381,52.0,21.0,3.0
+Beam/Girder,Rolled I Beam,Steel,9.3,4.7,Eastern,,Open to traffic,Provincial,100.0,0,9.3,1.0,9.3,9.3,0.0,4.0,4.0,4.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,113.38,15.33,Central,PEEL,Open to traffic,Provincial,76.8,0,112.6,4.0,34.3,28.15,6.149999999999999,36.0,3.0,36.0
+Temporary Modular,Acrow Panel,Steel,41.0,4.2,Northwestern,RAINY RIVER,Open to traffic,Provincial,71.4,0,39.6,1.0,39.6,39.6,0.0,40.0,40.0,40.0
+Beam/Girder,Rolled I Beam,Steel,533.72,25.27,Central,YORK,Open to traffic,Provincial,73.37,0,406.0,25.0,20.3,16.24,1.873606148580859,54.0,34.0,54.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,17.1,13.6,Central,YORK,Open to traffic,Provincial,74.51,0,14.6,1.0,14.6,14.6,0.0,55.0,18.0,55.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,13.5,47.94,West,WATERLOO,Open to traffic,Provincial,92.08,0,10.2,1.0,10.2,10.2,0.0,6.0,6.0,6.0
+Beam/Girder,Rolled I Beam,Steel,43.1,10.4,Northeastern,PARRY SOUND,Open to traffic,Provincial,62.7,1,42.1,1.0,42.1,42.1,0.0,57.0,57.0,57.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,44.9,19.9,Northeastern,,Open to traffic,Provincial,79.17,0,44.0,1.0,44.0,44.0,0.0,19.0,19.0,19.0
+Temporary Modular,Bailey Panel,Steel,42.6,3.3,Northeastern,TIMISKAMING,Open to traffic,Provincial,72.74,0,42.6,1.0,42.6,42.6,0.0,48.0,48.0,12.0
+Beam/Girder,CPCI Girder,Reinforced Cast-In-Place Concrete,47.4,14.33,Central,,Open to traffic,Provincial,99.47,0,,1.0,,,0.0,5.0,5.0,5.0
+Frame,Rectangular Beam,Reinforced Cast-In-Place Concrete,86.13,16.46,West,BRANT,Open to traffic,Provincial,73.8,0,33.52,2.0,16.76,16.76,0.0,43.0,43.0,14.0
+Slab,Solid Slab,Post-Tensioned Cast-In-Place Concrete,57.3,17.1,West,ESSEX,Open to traffic,Provincial,74.57,0,56.4,2.0,29.3,28.200000000000003,1.0999999999999996,31.0,31.0,31.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,44.4,13.06,Northeastern,SUDBURY,Open to traffic,Provincial,74.54,0,43.8,3.0,20.0,14.6,3.8183766184073566,41.0,8.0,41.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,112.0,14.21,Eastern,,Open to traffic,Provincial,74.74,0,112.0,4.0,36.0,28.0,5.338539126015656,30.0,3.0,30.0
+Beam/Girder,,Reinforced Cast-In-Place Concrete,172.8,14.05,Central,DURHAM,Open to traffic,Provincial,99.59,0,170.0,4.0,45.0,42.5,2.5,5.0,5.0,5.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,80.4,13.14,Northeastern,,Open to traffic,Provincial,86.55,0,78.0,2.0,39.0,39.0,0.0,11.0,11.0,11.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,23.5,13.1,Northeastern,COCHRANE,Open to traffic,Provincial,89.35,0,21.3,1.0,21.3,21.3,0.0,49.0,3.0,28.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,84.1,20.1,West,LAMBTON,Open to traffic,Provincial,75.09,0,84.0,5.0,24.0,16.8,5.075431016179809,52.0,9.0,23.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,40.2,16.14,Northeastern,,Open to traffic,Provincial,88.49,0,39.0,1.0,39.0,39.0,0.0,11.0,11.0,11.0
+Beam/Girder,Plate I Girder,Steel,188.7,30.58,Eastern,HASTINGS,Open to traffic,Provincial,77.77,0,190.0,5.0,43.3,38.00000000000001,10.302621025739032,64.0,12.0,6.0
+Beam/Girder,Box Beam,Prestressed Precast Concrete,54.2,11.06,Central,DURHAM,Open to traffic,Provincial,92.48,0,53.0,2.0,26.5,26.5,0.0,5.0,5.0,5.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,11.6,11.58,Eastern,NORTHUMBERLAND,Open to traffic,Provincial,75.97,0,11.0,1.0,11.0,11.0,0.0,55.0,8.0,55.0
+Beam/Girder,Plate I Girder,Weathering Steel,38.2,9.5,Northeastern,,Open to traffic,Provincial,73.45,0,37.5,1.0,37.5,37.5,0.0,30.0,30.0,30.0
+Frame,"Rigid Frame, Inclined Leg",Reinforced Cast-In-Place Concrete,17.0,12.1,Northeastern,NIPISSING,Open to traffic,Provincial,68.63,1,15.2,1.0,15.2,15.2,0.0,69.0,23.0,10.0
+Temporary Modular,Bailey Panel,Steel,24.4,3.76,Northeastern,,Open to traffic,Provincial,65.88,1,24.4,1.0,24.4,24.4,0.0,41.0,41.0,12.0
+Beam/Girder,Plate I Girder,Weathering Steel,60.0,12.3,Northwestern,RAINY RIVER,Open to traffic,Provincial,77.9,0,59.0,3.0,24.0,19.666666666666668,3.064129385141706,21.0,14.0,21.0
+Frame,"Rigid Frame, Other",Reinforced Cast-In-Place Concrete,12.2,25.8,Central,YORK,Open to traffic,Provincial,71.85,0,12.0,1.0,12.0,12.0,0.0,55.0,16.0,55.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,30.48,15.83,Eastern,,Open to traffic,Provincial,71.81,0,30.0,2.0,15.0,15.0,0.0,85.0,18.0,85.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,72.2,12.9,Eastern,CARLETON,Open to traffic,Provincial,65.74,1,73.0,5.0,17.0,14.6,2.939387691339814,45.0,45.0,45.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,20.52,25.43,Central,PEEL,Open to traffic,Provincial,77.59,0,20.0,1.0,20.0,20.0,0.0,40.0,2.0,40.0
+Frame,"Rigid Frame, Other",Reinforced Cast-In-Place Concrete,12.2,19.14,Central,YORK,Open to traffic,Provincial,73.24,0,12.0,1.0,12.0,12.0,0.0,57.0,16.0,25.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,18.4,14.3,Northeastern,,Open to traffic,Provincial,82.56,0,16.3,1.0,16.3,16.3,0.0,11.0,11.0,11.0
+Frame,"Rigid Frame, T Beam",Reinforced Cast-In-Place Concrete,28.66,35.94,West,ESSEX,Open to traffic,Provincial,74.26,0,28.7,1.0,28.7,28.7,0.0,67.0,14.0,67.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,111.4,16.15,Central,HALTON,Open to traffic,Provincial,74.29,0,110.0,4.0,36.0,27.5,6.689544080129826,28.0,28.0,28.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,92.0,24.0,West,OXFORD,Open to traffic,Provincial,75.99,0,92.0,2.0,46.0,46.0,0.0,37.0,4.0,10.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,90.2,9.6,Central,YORK,Open to traffic,Provincial,79.44,0,88.392,3.0,39.624,29.464000000000002,7.184204896855324,54.0,11.0,54.0
+Beam/Girder,Haunched Plate I Girder,Steel,91.4,5.4,Northwestern,KENORA,Open to traffic,Provincial,71.78,0,91.0,3.0,37.0,30.333333333333332,4.714045207910316,58.0,14.0,58.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,15.2,10.36,Eastern,LENNOX AND ADDINGTON,Open to traffic,Provincial,83.24,0,15.2,1.0,15.2,15.2,0.0,60.0,4.0,60.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,93.1,18.9,Central,YORK,Open to traffic,Provincial,72.33,0,92.0,3.0,39.2,30.666666666666668,6.67649275859381,49.0,0.0,49.0
+Frame,"Rigid Frame, Other",Reinforced Cast-In-Place Concrete,15.6,22.0,Central,YORK,Open to traffic,Provincial,72.74,0,14.94,1.0,14.94,14.94,0.0,59.0,30.0,59.0
+Frame,"Rigid Frame, Other",Reinforced Cast-In-Place Concrete,16.5,23.3,Central,YORK,Open to traffic,Provincial,74.98,0,23.3,1.0,23.3,23.3,0.0,70.0,6.0,70.0
+Beam/Girder,Plate I Girder,Weathering Steel,104.0,9.3,Northwestern,RAINY RIVER,Open to traffic,Provincial,69.89,1,104.0,4.0,29.0,26.0,3.0,39.0,8.0,39.0
+Slab,Solid Slab,Post-Tensioned Cast-In-Place Concrete,149.6,10.5,Central,YORK,Open to traffic,Provincial,72.7,0,149.0,6.0,32.0,24.833333333333332,7.646713164636308,56.0,26.0,22.0
+Beam/Girder,Plate I Girder,Weathering Steel,74.2,32.0,Central,PEEL,Open to traffic,Provincial,85.85,0,73.2,3.0,33.2,24.400000000000002,6.222539674441619,35.0,2.0,35.0
+Slab,Solid Slab,Reinforced Cast-In-Place Concrete,30.0,27.7,Central,ONTARIO,Open to traffic,Provincial,72.59,0,29.0,1.0,29.0,29.0,0.0,35.0,35.0,35.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,66.8,9.55,Eastern,LENNOX AND ADDINGTON,Open to traffic,Provincial,71.65,0,66.8,4.0,22.7,16.7,6.0,56.0,16.0,56.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,91.4,18.18,Central,WELLAND,Open to traffic,Provincial,85.32,0,91.0,5.0,30.0,18.2,10.906878563548783,51.0,6.0,51.0
+Beam/Girder,,Reinforced Cast-In-Place Concrete,22.2,17.8,Central,DURHAM,Open to traffic,Provincial,99.22,0,19.0,1.0,19.0,19.0,0.0,5.0,5.0,5.0
+Beam/Girder,Rolled I Beam,Steel,58.7,11.94,Central,,Open to traffic,Provincial,73.04,0,58.3,3.0,22.9,19.433333333333334,2.4513035081133645,26.0,26.0,26.0
+Temporary Modular,Mabey Panel,Steel,67.53,7.4,Northeastern,COCHRANE,Open to traffic,Provincial,96.92,0,67.53,1.0,67.53,67.53,0.0,1.0,1.0,1.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,17.48,15.29,Central,,Open to traffic,Provincial,69.68,1,15.6,1.0,15.6,15.6,0.0,69.0,28.0,28.0
+Slab,Circular Voided Slab,Post-Tensioned Precast Concrete,100.796,14.94,Central,PEEL,Open to traffic,Provincial,76.61,0,99.0,4.0,26.5,24.75,1.75,41.0,3.0,41.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,161.45,15.24,Central,PEEL,Open to traffic,Provincial,77.15,0,160.0,3.0,67.0,53.333333333333336,10.656244908763854,43.0,3.0,43.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,18.84,17.0,Eastern,LENNOX AND ADDINGTON,Open to traffic,Provincial,71.09,0,16.7,1.0,16.7,16.7,0.0,61.0,32.0,61.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,15.19,14.02,West,PERTH,Open to traffic,Provincial,75.18,0,13.0,1.0,13.0,13.0,0.0,56.0,3.0,56.0
+Beam/Girder,Rectangular Beam,Prestressed Precast Concrete,67.7,18.72,Northwestern,,Open to traffic,Provincial,88.27,0,67.7,1.0,67.7,67.7,0.0,9.0,9.0,9.0
+Beam/Girder,Plate I Girder,Weathering Steel,31.07,15.29,Central,YORK,Open to traffic,Provincial,74.07,0,26.3,1.0,26.3,26.3,0.0,65.0,24.0,65.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,727.7,16.0,Central,,Open to traffic,Provincial,75.64,0,71.0,2.0,35.5,35.5,0.0,41.0,4.0,41.0
+Beam/Girder,Rolled I Beam,Steel,65.7,11.2,Northeastern,COCHRANE,Open to traffic,Provincial,71.36,0,64.9,3.0,21.7,21.633333333333336,0.04714045207910216,60.0,35.0,18.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,80.0,9.5,Central,HALTON,Open to traffic,Provincial,74.44,0,80.0,2.0,40.0,40.0,0.0,29.0,6.0,29.0
+Beam/Girder,Rolled I Beam,Steel,24.143,18.585,Eastern,CARLETON,Open to traffic,Provincial,88.79,0,25.0,1.0,25.0,25.0,0.0,61.0,7.0,17.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,138.0,27.7,Central,ONTARIO,Open to traffic,Provincial,75.06,0,137.0,6.0,23.0,22.833333333333332,0.23570226039551584,22.0,22.0,28.0
+Slab,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,9.39,20.77,West,WATERLOO,Open to traffic,Provincial,76.53,0,7.3,1.0,7.3,7.3,0.0,52.0,6.0,52.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,68.17,14.91,Central,PEEL,Open to traffic,Provincial,75.72,0,67.0,2.0,33.5,33.5,0.0,39.0,6.0,39.0
+Beam/Girder,Box Beam,Steel,126.1,20.0,Eastern,RENFREW,Open to traffic,Provincial,91.81,0,122.4,2.0,61.2,61.2,0.0,5.0,5.0,5.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,51.34,34.0,Central,,Open to traffic,Provincial,73.13,0,50.6,2.0,25.6,25.3,0.3000000000000007,54.0,25.0,20.0
+Beam/Girder,Box Beam,Prestressed Precast Concrete,27.0,22.5,Central,YORK,Open to traffic,Provincial,82.17,0,27.0,1.0,27.0,27.0,0.0,57.0,15.0,11.0
+Beam/Girder,Box Beam,Prestressed Precast Concrete,28.0,12.5,Northwestern,KENORA,Open to traffic,Provincial,92.15,0,28.0,1.0,28.0,28.0,0.0,6.0,6.0,6.0
+Frame,"Rigid Frame, Inclined Leg",Reinforced Cast-In-Place Concrete,11.5,12.0,Northeastern,,Open to traffic,Provincial,74.1,0,10.0,1.0,10.0,10.0,0.0,25.0,25.0,25.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,11.13,68.5,Central,YORK,Open to traffic,Provincial,72.49,0,9.8,1.0,9.8,9.8,0.0,55.0,33.0,55.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,14.7,20.9,Central,ONTARIO,Open to traffic,Provincial,72.27,0,12.8,1.0,12.8,12.8,0.0,65.0,17.0,65.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,65.9,13.1,Eastern,,Open to traffic,Provincial,77.74,0,65.2,3.0,24.4,21.73333333333333,1.8856180831641267,41.0,7.0,41.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,230.0,13.7,Eastern,CARLETON,Open to traffic,Provincial,72.15,0,229.0,6.0,48.0,38.166666666666664,7.646713164636308,46.0,46.0,8.0
+Beam/Girder,Other Beam,Reinforced Precast Concrete,11.7,35.23,West,MIDDLESEX,Open to traffic,Provincial,59.81,1,11.0,1.0,11.0,11.0,0.0,66.0,31.0,66.0
+Beam/Girder,Box Beam,Prestressed Precast Concrete,37.0,12.62,Northwestern,THUNDER BAY,Open to traffic,Provincial,88.23,0,45.0,1.0,45.0,45.0,0.0,61.0,5.0,61.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,16.1,12.0,Eastern,,Open to traffic,Provincial,73.77,0,16.0,1.0,16.0,16.0,0.0,36.0,24.0,36.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,195.53,13.48,Central,YORK,Open to traffic,Provincial,76.11,0,195.0,4.0,56.0,48.75,7.917543811056558,50.0,2.0,50.0
+Beam/Girder,T Beam,Reinforced Cast-In-Place Concrete,79.76,10.6,West,WATERLOO,Open to traffic,Provincial,63.36,1,79.8,4.0,26.2,19.95,6.307336997497438,60.0,17.0,30.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,20.9,22.9,Central,YORK,Open to traffic,Provincial,71.95,0,19.4,1.0,19.4,19.4,0.0,51.0,27.0,51.0
+Frame,"Rigid Frame, Inclined Leg",Reinforced Cast-In-Place Concrete,43.5,12.19,Northeastern,,Open to traffic,Provincial,67.79,1,43.0,3.0,17.0,14.333333333333334,1.8856180831641267,62.0,19.0,62.0
+Beam/Girder,Plate I Girder,Weathering Steel,165.0,11.47,Northwestern,KENORA,Open to traffic,Provincial,72.55,0,164.0,3.0,70.0,54.666666666666664,10.842303978193728,36.0,8.0,36.0
+Beam/Girder,Box Beam,Reinforced Cast-In-Place Concrete,68.8,17.78,Eastern,NORTHUMBERLAND,Open to traffic,Provincial,74.28,0,69.0,3.0,37.0,23.0,9.899494936611665,61.0,13.0,12.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,50.0,12.8,Northeastern,,Open to traffic,Provincial,73.63,0,48.7,3.0,18.3,16.233333333333334,1.461354014452199,50.0,13.0,50.0
+Slab,Rectangular Voided Slab,Post-Tensioned Cast-In-Place Concrete,151.26,22.7,Central,,Open to traffic,Provincial,75.92,0,149.8,5.0,30.4,29.96,0.8799999999999998,52.0,9.0,52.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,16.0,13.5,Eastern,CARLETON,Open to traffic,Provincial,74.07,0,16.0,1.0,16.0,16.0,0.0,37.0,3.0,37.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,80.0,9.5,Central,HALTON,Open to traffic,Provincial,74.43,0,80.0,2.0,40.0,40.0,0.0,29.0,6.0,29.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,168.9,10.3,Central,YORK,Open to traffic,Provincial,76.8,0,168.0,4.0,43.0,42.0,1.7320508075688772,55.0,5.0,55.0
+Beam/Girder,T Beam,Reinforced Cast-In-Place Concrete,86.0,21.5,Eastern,CARLETON,Open to traffic,Provincial,65.65,1,84.0,5.0,18.0,16.8,2.4,58.0,36.0,9.0
+Beam/Girder,Other Beam,Reinforced Cast-In-Place Concrete,13.8,31.19,Eastern,NORTHUMBERLAND,Open to traffic,Provincial,71.01,0,13.0,1.0,13.0,13.0,0.0,64.0,25.0,64.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,121.9,10.1,Eastern,,Open to traffic,Provincial,95.86,0,121.965,3.0,41.45,40.655,1.124299782086613,2.0,28.0,8.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,67.93,15.189,Northeastern,NIPISSING,Open to traffic,Provincial,73.15,0,67.0,2.0,33.5,33.5,0.0,40.0,40.0,19.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,16.1,17.48,Central,,Open to traffic,Provincial,69.4,1,14.6,1.0,14.6,14.6,0.0,70.0,70.0,11.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,66.8,18.0,West,WATERLOO,Open to traffic,Provincial,84.05,0,66.0,3.0,30.0,22.0,5.656854249492381,26.0,26.0,26.0
+Beam/Girder,Box Beam,Weathering Steel,126.3,12.6,Central,YORK,Open to traffic,Provincial,73.31,0,126.0,3.0,51.0,42.0,6.683312551921141,32.0,32.0,32.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,59.0,11.38,Eastern,HASTINGS,Open to traffic,Provincial,71.98,0,59.0,4.0,18.8,14.75,4.050000000000001,58.0,22.0,58.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,63.0,9.5,West,OXFORD,Open to traffic,Provincial,72.46,0,62.0,2.0,31.0,31.0,0.0,34.0,34.0,34.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,39.6,18.3,Central,YORK,Open to traffic,Provincial,76.9,0,40.0,3.0,18.0,13.333333333333334,3.2998316455372216,55.0,36.0,55.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,12.88,15.29,Central,,Open to traffic,Provincial,69.7,1,11.3,1.0,11.3,11.3,0.0,69.0,28.0,69.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,76.1,22.82,West,WATERLOO,Open to traffic,Provincial,86.17,0,76.0,3.0,32.0,25.333333333333332,4.714045207910316,28.0,28.0,28.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,53.2,13.96,Northeastern,,Open to traffic,Provincial,78.43,0,52.0,3.0,22.0,17.333333333333332,3.299831645537222,20.0,20.0,20.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,13.564,15.14,West,CHATHAM-KENT,Open to traffic,Provincial,77.05,0,12.0,1.0,12.0,12.0,0.0,61.0,8.0,61.0
+Beam/Girder,,Reinforced Cast-In-Place Concrete,131.0,20.08,Central,DURHAM,Open to traffic,Provincial,99.83,0,130.0,3.0,44.0,43.333333333333336,0.4714045207910317,5.0,5.0,5.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,34.6,16.15,Central,DURHAM,Open to traffic,Provincial,68.12,1,33.5,1.0,33.5,33.5,0.0,62.0,62.0,8.0
+Beam/Girder,Rolled I Beam,Steel,46.56,12.9,Northwestern,KENORA,Open to traffic,Provincial,68.22,1,45.73,3.0,15.55,15.243333333333334,0.4336921591277491,57.0,17.0,57.0
+Slab,Circular Voided Slab,Other,65.0,9.4,Central,,Open to traffic,Provincial,74.38,0,64.0,2.0,32.0,32.0,0.0,42.0,4.0,42.0
+Beam/Girder,Rolled I Beam,Steel,37.0,11.4,Northeastern,,Open to traffic,Provincial,67.98,1,37.0,3.0,15.0,12.333333333333334,1.8856180831641267,62.0,24.0,62.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,18.9,11.38,West,BRUCE,Open to traffic,Provincial,70.72,0,16.8,1.0,16.8,16.8,0.0,58.0,17.0,58.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,63.4,10.5,Eastern,,Open to traffic,Provincial,92.21,0,63.6,2.0,31.8,31.8,0.0,4.0,34.0,7.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,37.32,49.85,West,MIDDLESEX,Open to traffic,Provincial,70.9,0,34.0,2.0,17.0,17.0,0.0,65.0,28.0,8.0
+Truss,Through Truss,Steel,125.0,13.2,Eastern,CARLETON,Open to traffic,Provincial,46.1,1,115.0,3.0,44.0,38.333333333333336,4.006938426723769,1.0,39.0,7.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,22.4,9.75,Eastern,CARLETON,Open to traffic,Provincial,88.06,0,21.2,1.0,21.2,21.2,0.0,6.0,6.0,6.0
+Beam/Girder,Plate I Girder,Weathering Steel,65.9,24.17,Central,HALTON,Open to traffic,Provincial,74.76,0,65.0,3.0,31.0,21.666666666666668,6.599663291074443,35.0,9.0,35.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,13.74,28.26,Central,PEEL,Open to traffic,Provincial,83.06,0,12.0,1.0,12.0,12.0,0.0,62.0,12.0,62.0
+Beam/Girder,Trapezoidal Girders,Post-Tensioned Precast Concrete,62.1,10.36,West,MIDDLESEX,Open to traffic,Provincial,76.01,0,62.0,2.0,31.0,31.0,0.0,42.0,6.0,8.0
+Frame,"Rigid Frame, Inclined Leg",Reinforced Cast-In-Place Concrete,20.2,11.18,Northeastern,,Open to traffic,Provincial,65.88,1,18.3,1.0,18.3,18.3,0.0,69.0,21.0,69.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,12.5,18.64,Central,PEEL,Open to traffic,Provincial,72.23,0,11.0,1.0,11.0,11.0,0.0,63.0,63.0,63.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,88.05,17.46,Central,HALTON,Open to traffic,Provincial,83.87,0,87.05,2.0,45.8,43.525,2.2749999999999986,21.0,21.0,21.0
+Beam/Girder,Plate I Girder,Weathering Steel,136.458,9.3,Central,YORK,Open to traffic,Provincial,92.83,0,133.718,4.0,39.621,33.429500000000004,6.185504041709133,55.0,11.0,55.0
+Slab,Solid Slab,Reinforced Cast-In-Place Concrete,78.0,5.64,West,HALDIMAND,Open to traffic,Provincial,72.95,0,76.8,4.0,23.2,19.2,4.0,41.0,41.0,16.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,20.4,14.9,West,CHATHAM-KENT,Open to traffic,Provincial,71.42,0,17.0,1.0,17.0,17.0,0.0,59.0,4.0,59.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,154.92,17.07,Central,,Open to traffic,Provincial,82.23,0,153.8,4.0,42.0,38.45,3.9903007405457553,53.0,11.0,15.0
+Beam/Girder,,Reinforced Cast-In-Place Concrete,42.85,17.25,Central,DURHAM,Open to traffic,Provincial,99.7,0,,1.0,,,0.0,5.0,5.0,5.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,16.9,14.1,West,MIDDLESEX,Open to traffic,Provincial,79.57,0,15.0,1.0,15.0,15.0,0.0,57.0,4.0,10.0
+Frame,"Rigid Frame, T Beam",Reinforced Cast-In-Place Concrete,35.2,26.0,West,MIDDLESEX,Open to traffic,Provincial,55.75,1,33.0,1.0,33.0,33.0,0.0,65.0,32.0,65.0
+Beam/Girder,Half Through Girders,Steel,20.1,5.5,Northeastern,,Open to traffic,Provincial,70.58,0,19.7,1.0,19.7,19.7,0.0,65.0,1.0,65.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,21.239,25.756,Eastern,CARLETON,Open to traffic,Provincial,70.78,0,18.0,1.0,18.0,18.0,0.0,55.0,35.0,21.0
+Slab,Solid Slab,Post-Tensioned Cast-In-Place Concrete,29.9,15.07,Eastern,NORTHUMBERLAND,Open to traffic,Provincial,70.48,0,30.0,4.0,9.0,7.5,1.5,53.0,17.0,17.0
+Beam/Girder,Box Beam,Prestressed Precast Concrete,37.4,18.6,Central,YORK,Open to traffic,Provincial,72.63,0,34.8,2.0,17.4,17.4,0.0,51.0,24.0,51.0
+Arch,,Reinforced Cast-In-Place Concrete,34.5,12.0,Eastern,HASTINGS,Open to traffic,Provincial,74.36,0,28.0,1.0,28.0,28.0,0.0,86.0,20.0,20.0
+Slab,Circular Voided Slab,Prestressed Precast Concrete,67.96,10.67,Central,LINCOLN,Open to traffic,Provincial,77.11,0,67.0,2.0,35.0,33.5,1.5,48.0,5.0,48.0
+Beam/Girder,Box Beams of Girders,Prestressed Precast Concrete,123.12,17.45,Northeastern,,Open to traffic,Provincial,94.94,0,121.92,16.0,7.62,7.62,0.0,4.0,30.0,4.0
+Beam/Girder,Plate I Girder,Weathering Steel,118.9,15.0,Northeastern,PARRY SOUND,Open to traffic,Provincial,80.03,0,116.5,2.0,77.5,58.25,19.25,18.0,18.0,18.0
+Frame,"Rigid Frame, Other",Reinforced Cast-In-Place Concrete,13.3,14.46,Central,YORK,Open to traffic,Provincial,69.9,1,11.2,1.0,11.2,11.2,0.0,73.0,28.0,73.0
+Slab,Solid Slab,Post-Tensioned Cast-In-Place Concrete,51.7,17.96,Central,PEEL,Open to traffic,Provincial,74.26,0,50.0,3.0,22.0,16.666666666666668,3.7712361663282534,27.0,27.0,27.0
+Frame,"Rigid Frame, Other",Prestressed Precast Concrete,73.5,11.6,Central,,Open to traffic,Provincial,99.75,0,72.0,2.0,36.0,36.0,0.0,2.0,30.0,12.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,75.3,10.4,Eastern,LEEDS AND GRENVILLE,Open to traffic,Provincial,70.5,0,76.0,4.0,26.0,19.0,7.0,55.0,1.0,8.0
+Beam/Girder,Box Beam,Prestressed Precast Concrete,10.38,7.65,Northwestern,THUNDER BAY,Open to traffic,Provincial,78.21,0,10.4,1.0,10.4,10.4,0.0,8.0,9.0,8.0
+Beam/Girder,Plate I Girder,Weathering Steel,79.9,14.0,Northeastern,NIPISSING,Open to traffic,Provincial,73.86,0,79.2,2.0,39.6,39.6,0.0,39.0,20.0,12.0
+Beam/Girder,Box Beam,Weathering Steel,40.361,16.104,Central,HALTON,Open to traffic,Provincial,71.16,0,40.0,1.0,40.0,40.0,0.0,41.0,36.0,21.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,74.69,21.76,Central,YORK,Open to traffic,Provincial,79.03,0,74.0,3.0,26.0,24.666666666666668,0.9428090415820634,46.0,12.0,46.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,71.3,14.9,Central,ONTARIO,Open to traffic,Provincial,71.91,0,70.2,2.0,35.1,35.1,0.0,37.0,37.0,37.0
+Truss,Deck Truss,Weathering Steel,385.0,20.81,Central,YORK,Open to traffic,Provincial,76.86,0,380.0,10.0,43.0,38.0,9.50789145920377,61.0,12.0,61.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,135.01,11.84,Central,LINCOLN,Open to traffic,Provincial,75.26,0,136.0,4.0,37.0,34.0,3.0,37.0,3.0,37.0
+Beam/Girder,Trapezoidal Girders,Weathering Steel,289.0,11.9,Eastern,CARLETON,Open to traffic,Provincial,78.43,0,289.0,5.0,61.0,57.8,3.919183588453085,23.0,23.0,23.0
+Slab,Rectangular Voided Slab,Reinforced Cast-In-Place Concrete,104.0,10.95,Eastern,,Open to traffic,Provincial,74.69,0,104.0,2.0,52.0,52.0,0.0,36.0,36.0,36.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,38.076,9.6,Central,WELLAND,Open to traffic,Provincial,72.43,0,36.6,2.0,18.3,18.3,0.0,47.0,20.0,47.0
+Beam/Girder,T Beam,Reinforced Cast-In-Place Concrete,72.1,17.7,Eastern,FRONTENAC,Open to traffic,Provincial,73.75,0,72.0,4.0,21.4,18.0,3.3999999999999995,59.0,16.0,59.0
+Beam/Girder,Box Beam,Reinforced Cast-In-Place Concrete,66.9,10.36,Eastern,NORTHUMBERLAND,Open to traffic,Provincial,74.19,0,66.0,3.0,32.0,22.0,7.788880963698615,61.0,5.0,13.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,72.99,21.1,Central,YORK,Open to traffic,Provincial,81.92,0,70.2,2.0,35.1,35.1,0.0,41.0,2.0,41.0
+Beam/Girder,Rolled I Beam,Steel,66.7,11.3,West,CHATHAM-KENT,Open to traffic,Provincial,72.79,0,66.0,4.0,21.0,16.5,4.5,58.0,8.0,29.0
+Beam/Girder,Plate I Girder,Steel,60.49,11.64,West,WELLINGTON,Open to traffic,Provincial,76.3,0,58.0,3.0,23.2,19.333333333333332,2.7341462205879843,56.0,13.0,56.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,130.0,22.3,West,WATERLOO,Open to traffic,Provincial,100.0,0,130.0,4.0,37.0,32.5,5.024937810560445,2.0,3.0,7.0
+Beam/Girder,Plate I Girder,Weathering Steel,46.3,14.6,Northeastern,PARRY SOUND,Open to traffic,Provincial,75.18,0,45.7,3.0,16.5,15.233333333333334,0.8956685895029604,45.0,45.0,8.0
+Beam/Girder,Rectangular Beam,Reinforced Cast-In-Place Concrete,68.9,16.42,Central,PEEL,Open to traffic,Provincial,72.33,0,68.0,3.0,28.0,22.666666666666668,3.7712361663282534,63.0,29.0,63.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,35.0,20.5,Northeastern,PARRY SOUND,Open to traffic,Provincial,76.55,0,34.0,1.0,34.0,34.0,0.0,23.0,23.0,23.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,63.2,10.4,West,CHATHAM-KENT,Open to traffic,Provincial,72.82,0,64.0,4.0,21.0,16.0,5.0,51.0,51.0,8.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,140.95,29.8,Central,,Open to traffic,Provincial,87.68,0,140.0,4.0,39.0,35.0,4.0,14.0,14.0,14.0
+Beam/Girder,Rolled I Beam,Steel,14.52,13.41,Northeastern,,Open to traffic,Provincial,58.4,1,14.0,1.0,14.0,14.0,0.0,61.0,23.0,61.0
+Beam/Girder,Rectangular Beam,Wood,45.9,9.8,Northeastern,SUDBURY,Open to traffic,Provincial,69.49,1,45.4,3.0,15.3,15.133333333333335,0.16996731711975946,60.0,27.0,4.0
+Beam/Girder,Trapezoidal Girders,Steel,37.0,9.46,Eastern,LEEDS AND GRENVILLE,Open to traffic,Provincial,71.59,0,37.0,1.0,37.0,37.0,0.0,26.0,26.0,8.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,165.1,10.36,Northwestern,KENORA,Open to traffic,Provincial,71.2,0,162.0,7.0,24.0,23.142857142857142,1.355261854357877,47.0,28.0,47.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,70.09,13.66,Central,LINCOLN,Open to traffic,Provincial,75.09,0,69.2,2.0,38.7,34.6,4.100000000000001,37.0,3.0,37.0
+Beam/Girder,Rolled I Beam,Reinforced Cast-In-Place Concrete,108.9,25.6,Central,LINCOLN,Open to traffic,Provincial,80.06,0,108.0,4.0,33.0,27.0,6.0,51.0,3.0,51.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,77.8,14.02,West,WATERLOO,Open to traffic,Provincial,75.77,0,78.1,4.0,22.6,19.525,2.7362154520432047,51.0,3.0,7.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,89.2,21.7,Northeastern,,Open to traffic,Provincial,86.59,0,88.0,2.0,44.0,44.0,0.0,11.0,11.0,11.0
+Beam/Girder,Plate I Girder,Steel,41.2,14.5,West,BRANT,Open to traffic,Provincial,94.01,0,41.2,1.0,41.2,41.2,0.0,9.0,9.0,14.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,61.2,21.21,Central,,Open to traffic,Provincial,78.49,0,60.0,3.0,22.0,20.0,1.4142135623730951,26.0,26.0,26.0
+Beam/Girder,Other Beam,Post-Tensioned Precast Concrete,42.4,10.36,Eastern,NORTHUMBERLAND,Open to traffic,Provincial,73.09,0,41.4,1.0,41.4,41.4,0.0,61.0,20.0,61.0
+Beam/Girder,Rolled I Beam,Steel,57.53,11.7,West,ELGIN,Open to traffic,Provincial,65.05,1,56.7,3.0,18.9,18.9,0.0,59.0,1.0,21.0
+Frame,"Rigid Frame, T Beam",Reinforced Cast-In-Place Concrete,38.6,40.2,West,WATERLOO,Open to traffic,Provincial,70.86,0,34.8,2.0,17.4,17.4,0.0,60.0,20.0,38.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,64.51,13.67,Central,LINCOLN,Open to traffic,Provincial,75.83,0,64.0,2.0,32.0,32.0,0.0,39.0,3.0,39.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,56.69,28.3,Central,YORK,Open to traffic,Provincial,76.53,0,56.0,3.0,22.0,18.666666666666668,2.3570226039551585,41.0,6.0,9.0
+Beam/Girder,Box Beam,Weathering Steel,132.8,9.5,Northeastern,SUDBURY,Open to traffic,Provincial,73.89,0,132.0,3.0,60.0,44.0,12.328828005937952,33.0,33.0,33.0
+Beam/Girder,NU Girder,Reinforced Precast Concrete,174.0,14.05,Central,,Open to traffic,Provincial,99.83,0,,1.0,,,0.0,3.0,3.0,3.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,20.4,11.07,Northeastern,,Open to traffic,Provincial,77.19,0,19.8,1.0,19.8,19.8,0.0,49.0,6.0,32.0
+Beam/Girder,Box Beam,Weathering Steel,36.34,9.03,Central,HALTON,Open to traffic,Provincial,73.49,0,35.5,1.0,35.5,35.5,0.0,36.0,12.0,36.0
+Beam/Girder,Box Beam,Weathering Steel,35.22,24.43,Central,YORK,Open to traffic,Provincial,87.63,0,32.34,1.0,32.34,32.34,0.0,32.0,32.0,31.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,20.8,29.95,Central,PEEL,Open to traffic,Provincial,82.87,0,20.3,1.0,20.3,20.3,0.0,34.0,34.0,34.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,37.6,18.0,Eastern,LEEDS AND GRENVILLE,Open to traffic,Provincial,72.68,0,38.0,1.0,38.0,38.0,0.0,61.0,30.0,8.0
+Frame,"Rigid Frame, Other",Reinforced Cast-In-Place Concrete,19.88,20.56,Central,YORK,Open to traffic,Provincial,73.92,0,17.4,1.0,17.4,17.4,0.0,55.0,19.0,25.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,33.95,19.95,Eastern,,Open to traffic,Provincial,87.0,0,18.8,1.0,18.8,18.8,0.0,6.0,6.0,6.0
+Beam/Girder,Box Beam,Weathering Steel,35.85,18.2,Central,LINCOLN,Open to traffic,Provincial,75.13,0,35.0,1.0,35.0,35.0,0.0,38.0,13.0,17.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,71.3,14.9,Central,ONTARIO,Open to traffic,Provincial,70.34,0,70.2,2.0,35.1,35.1,0.0,37.0,37.0,37.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,78.116,11.3,Central,YORK,Open to traffic,Provincial,77.08,0,74.8,2.0,37.4,37.4,0.0,38.0,4.0,38.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,57.25,15.85,West,LAMBTON,Open to traffic,Provincial,73.19,0,57.0,4.0,18.7,14.25,4.449999999999999,56.0,21.0,56.0
+Slab,Solid Slab,Post-Tensioned Cast-In-Place Concrete,51.7,17.96,Central,PEEL,Open to traffic,Provincial,74.51,0,50.0,3.0,22.0,16.666666666666668,3.7712361663282534,27.0,27.0,27.0
+Truss,Through Truss,Steel,124.14,11.02,Northeastern,SUDBURY,Open to traffic,Provincial,74.3,0,123.13,4.0,77.41,30.782499999999995,26.920399676639274,64.0,3.0,64.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,14.6,18.9,Central,,Open to traffic,Provincial,71.64,0,13.0,1.0,13.0,13.0,0.0,66.0,24.0,66.0
+Temporary Modular,Mabey Panel,Steel,60.1,4.25,Northwestern,KENORA,Open to traffic,Provincial,85.11,0,48.8,1.0,48.8,48.8,0.0,9.0,9.0,9.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,32.94,20.53,Central,,Open to traffic,Provincial,83.8,0,30.24,1.0,30.24,30.24,0.0,20.0,20.0,20.0
+Slab,Circular Voided Slab,Post-Tensioned Cast-In-Place Concrete,71.4,12.45,Central,YORK,Open to traffic,Provincial,77.08,0,70.2,2.0,35.1,35.1,0.0,42.0,42.0,42.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,14.95,20.42,Central,ONTARIO,Open to traffic,Provincial,72.13,0,13.0,1.0,13.0,13.0,0.0,65.0,18.0,65.0
+Frame,"Rigid Frame, Slab",Prestressed Precast Concrete,20.7,21.45,Eastern,FRONTENAC,Open to traffic,Provincial,70.9,0,20.7,1.0,20.7,20.7,0.0,2.0,32.0,2.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,47.0,18.4,Northwestern,THUNDER BAY,Open to traffic,Provincial,80.45,0,46.8,3.0,15.8,15.6,0.14142135623730984,52.0,3.0,9.0
+Beam/Girder,Box Beam,Weathering Steel,112.0,14.4,Central,YORK,Open to traffic,Provincial,95.77,0,112.0,3.0,42.0,37.333333333333336,3.299831645537222,9.0,9.0,9.0
+Beam/Girder,CPCI Girder,Prestressed Precast Concrete,77.6,12.0,Northeastern,MUSKOKA,Open to traffic,Provincial,80.03,0,77.0,2.0,38.5,38.5,0.0,19.0,19.0,19.0
+Frame,"Rigid Frame, Slab",Reinforced Cast-In-Place Concrete,17.8,57.9,Central,YORK,Open to traffic,Provincial,80.92,0,19.103,1.0,19.103,19.103,0.0,16.0,16.0,16.0
+Beam/Girder,AASHTO Girder,Prestressed Precast Concrete,65.98,10.87,Eastern,,Open to traffic,Provincial,73.14,0,64.0,4.0,17.0,16.0,1.0,46.0,20.0,46.0
+Beam/Girder,Trapezoidal Girders,Weathering Steel,43.7,10.363,Northeastern,NIPISSING,Open to traffic,Provincial,73.58,0,42.8,1.0,42.8,42.8,0.0,44.0,11.0,44.0
