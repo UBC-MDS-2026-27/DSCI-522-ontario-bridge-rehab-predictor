@@ -86,7 +86,7 @@ docker compose up -d
      The **Running Interpreter Sessions** menu only lists sessions that are already running
      (such as `/usr/bin/python3`, the container's system Python: not this one).
    * Click **New Console Session...** and pick
-     **Python 3.x (uv: dsci-522-project-template-breast-cancer-predictor)**,
+         **Python 3.x (uv: dsci-522-group-7)**,
      with the path `/opt/venv/bin/python`. This is the environment built from `uv.lock`.
    * If it isn't in the list, run **Python: Select Interpreter** from the Command Palette,
      choose **Enter interpreter path...** and type `/opt/venv/bin/python`.
