@@ -41,17 +41,17 @@ computer, and the other way around.
    run `docker compose pull`, as described in the [Usage section of the README](README.md#usage).
 3. On your own computer (not inside the container), check that Git knows your
    name and email:
-``` bash
-git config --global user.email
-```
+   ``` bash
+   git config --global user.name
+   git config --global user.email
+   ```
+
+   These should print your name and the email address of your GitHub account. If either prints nothing, set both values:
  
-   This should print the email address of your GitHub account. If it prints
-   nothing, set both values:
- 
-``` bash
-git config --global user.name "Your Name"
-git config --global user.email "you@example.com"
-```
+   ``` bash
+   git config --global user.name "Your Name"
+   git config --global user.email "you@example.com"
+   ```
  
    `docker-compose.yml` shares your `~/.gitconfig` with the container
    (read-only), so commits you make inside the container are recorded under
