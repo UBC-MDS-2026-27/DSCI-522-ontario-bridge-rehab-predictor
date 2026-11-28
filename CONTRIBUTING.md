@@ -122,7 +122,7 @@ docker compose down
 To re-run the analysis and render the report without opening the container:
 
 ``` bash
-docker compose run --rm analysis-env uv run quarto render
+docker compose run --rm analysis-env uv run quarto render src/bridge_health_report.qmd
 ```
  
 ### Adding or updating a package
