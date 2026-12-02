@@ -49,6 +49,17 @@ docker compose pull
 ```
 
 ### 3. Run the analysis and render the report
+
+# TODO: How to run download script
+
+Next, clean the raw data and split it into training and test sets. This keeps only bridges, removes bridges with no current Bridge Condition Index (BCI), creates the target and the engineered features, and splits the data 70/30, stratified by the target, with a fixed seed so the split is the same every time. It reads `data/raw/bridge_data_raw.csv` and writes `bridge_train.csv` and `bridge_test.csv` to `data/processed/`.
+
+```bash
+docker compose run --rm analysis-env uv run python scripts/clean_validate_split.py --raw-data data/raw/bridge_data_raw.csv --data-to data/processed --seed 522
+```
+# TODO How to run EDA script
+
+# TODO How to run model script
 ```bash
 docker compose run --rm analysis-env uv run quarto render src/bridge_health_report.qmd
 ```
