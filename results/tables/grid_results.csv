@@ -1,4 +1,4 @@
 Mean train F1,Mean validation F1,Best settings
 0.0,0.0,{}
-0.5214547176714838,0.4856540279966627,"{'logisticregression__C': 0.1, 'logisticregression__class_weight': 'balanced'}"
-0.5910188129413848,0.4780616666864545,"{'svc__C': 10, 'svc__class_weight': 'balanced', 'svc__gamma': 0.01}"
+0.4935467783358159,0.46630132055246365,"{'logisticregression__C': 0.1, 'logisticregression__class_weight': 'balanced'}"
+0.6304926241344351,0.506317197852188,"{'svc__C': 1, 'svc__class_weight': 'balanced', 'svc__gamma': 0.1}"
