@@ -17,6 +17,7 @@ import re
 import click
 import numpy as np
 import pandas as pd
+import pandera.pandas as pa
 from sklearn.model_selection import train_test_split
 
 RENAME_MAP = {
@@ -52,6 +53,19 @@ LOW_COUNT_MATERIALS = [
     "Plastic/Geogrid/Geocell",
     "Glue Laminated Wood",
     "Masonry/Block/Rock",
+]
+
+# most columns are under 5% missing in the 2020 data
+MAX_MISSING = 0.10
+# these columns are often blank (e.g. bridges never rehabilitated,
+# no French name, county not recorded), so they get a higher limit
+MAX_MISSING_HIGH = 0.85
+HIGH_MISSING_COLUMNS = [
+    "FRENCH NAME",
+    "LAST MAJOR REHAB",
+    "LAST MINOR REHAB",
+    "NUMBER OF SPAN / CELLS",
+    "COUNTY",
 ]
 
 DROP_COLUMNS = [
@@ -132,9 +146,64 @@ def extract_span_summary(val):
 def main(raw_data, data_to, seed):
     """Clean the raw bridge data and save it with a stratified 70/30 train/test split."""
 
-    raw_df = pd.read_csv(raw_data)
+    # check 1: correct file format (a comma-separated .csv file with a header)
+    if not raw_data.endswith(".csv"):
+        raise click.ClickException(f"Expected a .csv file, but got {raw_data}.")
+    try:
+        # keep blank lines, so that check 3 can find them
+        raw_df = pd.read_csv(raw_data, encoding="utf-8-sig", skip_blank_lines=False)
+    except (pd.errors.ParserError, pd.errors.EmptyDataError, UnicodeDecodeError) as e:
+        raise click.ClickException(f"{raw_data} is not a comma-separated file: {e}")
 
-    # TODO: validate the raw data here (checks 1-4)
+    # check 2: correct column names
+    expected_columns = list(RENAME_MAP.keys())
+    missing_columns = [col for col in expected_columns if col not in raw_df.columns]
+    if missing_columns:
+        raise click.ClickException(f"Missing expected columns: {missing_columns}")
+
+    # check 3: no empty observations (rows where every value is missing)
+    # We stop here, because an empty row would also fail most checks below.
+    empty = raw_df.index[raw_df.isna().all(axis="columns")]
+    if not empty.empty:
+        raise click.ClickException(
+            "Empty rows found on these lines of the file: "
+            + ", ".join(str(i + 2) for i in empty)
+        )
+
+    # check 4: missing values not beyond the threshold
+    missing_check = pa.Check(
+        lambda column: column.isna().mean() <= MAX_MISSING,
+        # otherwise pandera drops the missing values before it counts them
+        ignore_na=False,
+        error=f"More than {MAX_MISSING:.0%} missing values found.",
+    )
+
+    # columns in HIGH_MISSING_COLUMNS are often blank, so they get a higher limit
+    high_missing_check = pa.Check(
+        lambda column: column.isna().mean() <= MAX_MISSING_HIGH,
+        ignore_na=False,
+        error=f"More than {MAX_MISSING_HIGH:.0%} missing values found.",
+    )
+
+    raw_schema = pa.DataFrameSchema(
+        {
+            col: pa.Column(
+                checks=(
+                    high_missing_check if col in HIGH_MISSING_COLUMNS else missing_check
+                ),
+                nullable=True,
+            )
+            for col in expected_columns
+        }
+    )
+    # lazy=True: run all the checks and report every failure, not only the first
+    try:
+        raw_schema.validate(raw_df, lazy=True)
+    except pa.errors.SchemaErrors as e:
+        failures = e.failure_cases[["column", "check"]]
+        raise click.ClickException(
+            f"The raw data failed validation:\n{failures.to_string(index=False)}"
+        )
 
     # Keep bridges only (drop culverts)
     processed_df = raw_df[raw_df["CATEGORY"] == "Bridge"].rename(columns=RENAME_MAP)
