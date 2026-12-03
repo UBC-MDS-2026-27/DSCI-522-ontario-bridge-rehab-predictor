@@ -9,15 +9,19 @@ then split 70/30, stratified by the target.
 
 Writes bridge_train.csv and bridge_test.csv to the given folder.
 
+TODO: Add validation checks description
 """
 
 import os
 import re
+import warnings
+
 
 import click
 import numpy as np
 import pandas as pd
 from sklearn.model_selection import train_test_split
+import pandera.pandas as pa
 
 RENAME_MAP = {
     "ID (SITE Ndeg)": "site_id",
@@ -71,6 +75,62 @@ DROP_COLUMNS = [
     "span_details_m",
     "last_inspection_date",
 ]
+
+# Category levels we expect in each category column (check 8).
+# structure_type has 40 levels, so it gets lighter checks instead of a list.
+CATEGORY_LEVELS = {
+    "subcategory": [
+        "Arch",
+        "Beam/Girder",
+        "Frame",
+        "Moveable Bridge",
+        "Other",
+        "Other Bridge",
+        "Slab",
+        "Temporary Modular",
+        "Truss",
+    ],
+    "material": [
+        "Other",
+        "Post-Tensioned Cast-In-Place Concrete",
+        "Post-Tensioned Precast Concrete",
+        "Prestressed Precast Concrete",
+        "Reinforced Cast-In-Place Concrete",
+        "Reinforced Precast Concrete",
+        "Steel",
+        "Timber-Concrete Composite",
+        "Weathering Steel",
+        "Wood",
+    ],
+    "region": ["Central", "Eastern", "Northeastern", "Northwestern", "West"],
+    "operation_status": ["Open to traffic", "Pedestrians only", "Posted for load"],
+    "owner": ["Provincial", "Provincial - Joint Owner"],
+}
+
+CATEGORY_COLUMNS = list(CATEGORY_LEVELS) + ["structure_type"]
+
+# warn if one level has more than this share of the bridges (check 8)
+MAX_LEVEL_SHARE = 0.99
+
+# Plausible range for each numeric column (check 7).
+# The upper limits leave room above the largest values in the data, so only
+# anomalies fall outside.
+VALUE_RANGES = {
+    "length_m": (1, 5000),
+    "width_m": (1, 200),
+    "span_total_m": (1, 5000),
+    "span_count": (0, 100),
+    "span_max_m": (1, 5000),
+    "span_mean_m": (1, 5000),
+    "span_std_m": (0, 1000),
+    "age": (0, 200),
+    "years_since_last_rehab_major": (0, 200),
+    "years_since_last_rehab_minor": (0, 200),
+}
+FEATURES = list(VALUE_RANGES)
+
+# share of bridges needing rehabilitation (about 11% in the data) (check 9)
+TARGET_SHARE_RANGE = (0.05, 0.25)
 
 
 def extract_span_summary(val):
@@ -139,6 +199,16 @@ def main(raw_data, data_to, seed):
     # Keep bridges only (drop culverts)
     processed_df = raw_df[raw_df["CATEGORY"] == "Bridge"].rename(columns=RENAME_MAP)
 
+    # Check 6: no duplicate observations
+    # We check before the ID is dropped: a few different bridges have exactly
+    # the same features, so they would look like duplicates afterwards.
+    if processed_df["site_id"].duplicated().any():
+        raise click.ClickException("Some bridges appear more than once (same site ID).")
+    if processed_df.drop(columns=["_id", "site_id"]).duplicated().any():
+        raise click.ClickException(
+            "Some bridges appear more than once (same values under another ID)."
+        )
+
     # Drop bridges with no current BCI
     processed_df = processed_df.dropna(subset=["current_bci"])
 
@@ -165,7 +235,70 @@ def main(raw_data, data_to, seed):
 
     processed_df = processed_df.drop(columns=DROP_COLUMNS)
 
-    # TODO: validate the cleaned data here (checks 5-9)
+    # Check 8: no category that is only spelled differently
+    for column in CATEGORY_COLUMNS:
+        levels = processed_df[column].dropna()
+        if (levels != levels.str.strip()).any():
+            raise click.ClickException(f"{column} has values with extra spaces.")
+        if levels.str.lower().nunique() != levels.nunique():
+            raise click.ClickException(
+                f"{column} has values that differ only in upper/lower case."
+            )
+
+    # Features may have some missing values (the model imputes them)
+    # The BCI and the target can't be missing.
+    schema = pa.DataFrameSchema(
+        {
+            # Check 5: correct data types
+            # Check 8: correct category levels
+            **{
+                column: pa.Column(str, pa.Check.isin(levels), nullable=True)
+                for column, levels in CATEGORY_LEVELS.items()
+            },
+            "structure_type": pa.Column(str, nullable=True),
+            # county isn't used by the model, so it only gets a type check
+            "county": pa.Column(str, nullable=True),
+            # Check 7: no outlier or anomalous values
+            "current_bci": pa.Column(float, pa.Check.between(0, 100)),
+            # Check 9: target has one of two expected values
+            "rehab_soon": pa.Column(int, pa.Check.isin([0, 1])),
+            **{
+                feature: pa.Column(float, pa.Check.between(low, high), nullable=True)
+                for feature, (low, high) in VALUE_RANGES.items()
+            },
+        },
+        # Check 5: no columns are missing or extra
+        strict=True,
+    )
+
+    # lazy=True: run all the checks and report every failure, not only the first
+    try:
+        schema.validate(processed_df, lazy=True)
+    except pa.errors.SchemaErrors as e:
+        failures = e.failure_cases[["column", "check", "failure_case", "index"]]
+        raise click.ClickException(
+            f"The cleaned data failed validation:\n{failures.to_string(index=False)}"
+        )
+
+    # Check 8: no single-value columns (stop), or almost single-value (warn)
+    for column in CATEGORY_COLUMNS:
+        shares = processed_df[column].value_counts(normalize=True)
+        if len(shares) < 2:
+            raise click.ClickException(f"{column} has only one value.")
+        if shares.iloc[0] > MAX_LEVEL_SHARE:
+            warnings.warn(
+                f"{shares.iloc[0]:.1%} of bridges have {column} = {shares.index[0]!r}, "
+                "so it is unlikely to help the model."
+            )
+
+    # Check 9: target follows the expected distribution
+    low, high = TARGET_SHARE_RANGE
+    target_share = processed_df["rehab_soon"].mean()
+    if not low <= target_share <= high:
+        raise click.ClickException(
+            f"{target_share:.1%} of bridges need rehabilitation, "
+            f"but we expected between {low:.0%} and {high:.0%}."
+        )
 
     train_df, test_df = train_test_split(
         processed_df,
