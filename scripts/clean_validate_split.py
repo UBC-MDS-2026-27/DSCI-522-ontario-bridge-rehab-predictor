@@ -55,10 +55,10 @@ LOW_COUNT_MATERIALS = [
     "Masonry/Block/Rock",
 ]
 
-# most columns are under 5% missing in the 2020 data
+# most columns are under 5% missing in the 2020 data (check 4)
 MAX_MISSING = 0.10
 # these columns are often blank (e.g. bridges never rehabilitated,
-# no French name, county not recorded), so they get a higher limit
+# no French name, county not recorded), so they get a higher limit 
 MAX_MISSING_HIGH = 0.85
 HIGH_MISSING_COLUMNS = [
     "FRENCH NAME",
