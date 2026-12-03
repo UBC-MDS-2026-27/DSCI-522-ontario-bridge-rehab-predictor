@@ -10,14 +10,13 @@ import pickle
 import click
 import pandas as pd
 from sklearn.compose import make_column_transformer
-from sklearn.pipeline import make_pipeline
-from sklearn.preprocessing import StandardScaler, OneHotEncoder
-from sklearn.impute import SimpleImputer
 from sklearn.dummy import DummyClassifier
+from sklearn.impute import SimpleImputer
 from sklearn.linear_model import LogisticRegression
-from sklearn.svm import SVC
 from sklearn.model_selection import GridSearchCV
-
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
+from sklearn.svm import SVC
 
 
 @click.command()
@@ -154,7 +153,8 @@ def main(training_data, columns_to_drop, model_to, table_to):
     # Save the results of GridSearch to a table
     os.makedirs(table_to, exist_ok=True)
 
-    results.to_csv(os.path.join(table_to, "grid_results.csv"), index=False)
+    comparison = results.drop(columns="Best settings").round(2)
+    comparison.to_csv(os.path.join(table_to, "grid_results.csv"), index=True)
 
 if __name__ == "__main__":
     main()
