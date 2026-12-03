@@ -153,7 +153,6 @@ def main(training_data, columns_to_drop, model_to, table_to):
     
     # Save the results of GridSearch to a table
     os.makedirs(table_to, exist_ok=True)
-    comparison = results.drop(columns="Best settings").round(2)
 
     results.to_csv(os.path.join(table_to, "grid_results.csv"), index=False)
 
