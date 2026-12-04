@@ -15,6 +15,9 @@ check stops the script with an error before any data is written, because a
 problem in the data needs a person to look at it before we use the data. The
 one exception is a category column where almost every bridge has the same
 value, which only prints a warning.
+
+The checks are numbered as in the data validation checklist:
+https://ubc-dsci.github.io/reproducible-and-trustworthy-workflows-for-data-science/lectures/data-validation.html#data-validation-checklist
 """
 
 import os
