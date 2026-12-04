@@ -9,7 +9,12 @@ then split 70/30, stratified by the target.
 
 Writes bridge_train.csv and bridge_test.csv to the given folder.
 
-TODO: Add validation checks description
+Runs the 11 data validation checks: checks 1-4 on the raw data, 5-9 on the
+cleaned data and 10-11 on the training data only, after the split. Every failed
+check stops the script with an error before any data is written, because a
+problem in the data needs a person to look at it before we use the data. The
+one exception is a category column where almost every bridge has the same
+value, which only prints a warning.
 """
 
 import os
@@ -22,7 +27,6 @@ import numpy as np
 import pandas as pd
 import pandera.pandas as pa
 from sklearn.model_selection import train_test_split
-import pandera.pandas as pa
 
 RENAME_MAP = {
     "ID (SITE Ndeg)": "site_id",
@@ -62,7 +66,7 @@ LOW_COUNT_MATERIALS = [
 # most columns are under 5% missing in the 2020 data (check 4)
 MAX_MISSING = 0.10
 # these columns are often blank (e.g. bridges never rehabilitated,
-# no French name, county not recorded), so they get a higher limit 
+# no French name, county not recorded), so they get a higher limit
 MAX_MISSING_HIGH = 0.85
 HIGH_MISSING_COLUMNS = [
     "FRENCH NAME",
@@ -145,6 +149,12 @@ FEATURES = list(VALUE_RANGES)
 
 # share of bridges needing rehabilitation (about 11% in the data) (check 9)
 TARGET_SHARE_RANGE = (0.05, 0.25)
+
+MAX_TARGET_CORRELATION = 0.9
+MAX_FEATURE_CORRELATION = 0.95
+
+SIZE_FEATURES = ["length_m", "span_total_m", "span_max_m", "span_mean_m"]
+MAX_SIZE_CORRELATION = 0.999
 
 
 def extract_span_summary(val):
@@ -377,6 +387,45 @@ def main(raw_data, data_to, seed):
     )
 
     # TODO: correlation checks on train_df only (checks 10-11)
+    constant = [c for c in FEATURES if train_df[c].nunique() == 1]
+    if constant:
+        raise click.ClickException(
+            f"These features have only one value: {', '.join(constant)}"
+        )
+
+    # check 10: no anomalous correlations between target and features
+    features = pd.concat(
+        [train_df[FEATURES], pd.get_dummies(train_df[CATEGORY_COLUMNS], dtype=float)],
+        axis="columns",
+    )
+    target_correlations = features.corrwith(train_df["rehab_soon"]).abs()
+    anomalous = target_correlations[target_correlations > MAX_TARGET_CORRELATION]
+    if not anomalous.empty:
+        raise click.ClickException(
+            "Anomalous correlations between the target and these features:\n"
+            f"{anomalous.to_string()}"
+        )
+
+    # check 11: no anomalous correlations between features
+    # Only numeric features: one-hot columns from the same category are related
+    # by construction (e.g., the two owner columns are exact opposites).
+    correlations = train_df[FEATURES].corr().abs()
+    anomalous = []
+    for i, first in enumerate(FEATURES):
+        for second in FEATURES[i + 1 :]:
+            # size features measure nearly the same thing
+            if first in SIZE_FEATURES and second in SIZE_FEATURES:
+                threshold = MAX_SIZE_CORRELATION
+            else:
+                threshold = MAX_FEATURE_CORRELATION
+            if correlations.loc[first, second] > threshold:
+                anomalous.append(
+                    f"{first} and {second}: {correlations.loc[first, second]:.4f}"
+                )
+    if anomalous:
+        raise click.ClickException(
+            "Anomalous correlations between these features:\n" + "\n".join(anomalous)
+        )
 
     os.makedirs(data_to, exist_ok=True)
     train_df.to_csv(os.path.join(data_to, "bridge_train.csv"), index=False)
