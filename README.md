@@ -62,7 +62,10 @@ Next, clean the raw data and split it into training and test sets. This keeps on
 ```bash
 docker compose run --rm analysis-env uv run python scripts/clean_validate_split.py --raw-data data/raw/bridge_data_raw.csv --data-to data/processed --seed 522
 ```
-# TODO How to run EDA script
+Then make figures for exploratory data analysis.
+```bash
+docker compose run --rm analysis-env uv run python scripts/eda.py --training-data data/processed/bridge_train.csv --output-dir-tables results/tables --output-dir-figures results/figures
+```
 
 # TODO How to run model script
 ```bash
