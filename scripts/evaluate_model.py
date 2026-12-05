@@ -31,7 +31,6 @@ from sklearn.metrics import accuracy_score, f1_score, precision_score, recall_sc
     required=True,
     help="Folder to save the tables in (created if it doesn't exist).",
 )
-
 def main(test_data, model_from, table_to):
     """Evaluate the fitted model on the test data."""
 
@@ -44,12 +43,15 @@ def main(test_data, model_from, table_to):
     true_class = test_df["rehab_soon"]
     predicted_class = bridge_fit.predict(test_df.drop(columns=["rehab_soon"]))
 
-    test_scores = pd.DataFrame({
-        "F1": [f1_score(y_pred=predicted_class, y_true=true_class)],
-        "Recall": [recall_score(y_pred=predicted_class, y_true=true_class)],
-        "Precision": [precision_score(y_pred=predicted_class, y_true=true_class)],
-        "Accuracy": [accuracy_score(y_pred=predicted_class, y_true=true_class)]
-    }, index=["Test set"]).round(2)
+    test_scores = pd.DataFrame(
+        {
+            "F1": [f1_score(y_pred=predicted_class, y_true=true_class)],
+            "Recall": [recall_score(y_pred=predicted_class, y_true=true_class)],
+            "Precision": [precision_score(y_pred=predicted_class, y_true=true_class)],
+            "Accuracy": [accuracy_score(y_pred=predicted_class, y_true=true_class)],
+        },
+        index=["Test set"],
+    ).round(2)
 
     os.makedirs(table_to, exist_ok=True)
     test_scores.to_csv(os.path.join(table_to, "test_scores.csv"))
@@ -58,7 +60,7 @@ def main(test_data, model_from, table_to):
     confusion = pd.crosstab(true_class, predicted_class)
     confusion.index = ["Actually needs rehab: No", "Actually needs rehab: Yes"]
     confusion.columns = ["Predicted: No", "Predicted: Yes"]
-    
+
     confusion.to_csv(os.path.join(table_to, "confusion_matrix.csv"))
 
 

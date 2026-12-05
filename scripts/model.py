@@ -44,7 +44,6 @@ from sklearn.svm import SVC
     required=True,
     help="Folder to save the table in (created if it doesn't exist).",
 )
-
 def main(training_data, columns_to_drop, model_to, table_to):
     "Load train data, drop columns, fit model and save to file"
 
@@ -54,7 +53,7 @@ def main(training_data, columns_to_drop, model_to, table_to):
     # Drop columns provided by argument in click (current_bci, county)
     if columns_to_drop:
         train_df = train_df.drop(columns=columns_to_drop.split(","))
-    
+
     # Feature groups
     numeric_features = [
         "age",
@@ -79,20 +78,17 @@ def main(training_data, columns_to_drop, model_to, table_to):
     ]
 
     # Make numeric and categorical pipelines
-    num_pipe = make_pipeline(
-        SimpleImputer(strategy="median"),
-        StandardScaler()
-    )
+    num_pipe = make_pipeline(SimpleImputer(strategy="median"), StandardScaler())
 
     cat_pipe = make_pipeline(
         SimpleImputer(strategy="most_frequent"),
-        OneHotEncoder(handle_unknown="ignore", sparse_output=False)
+        OneHotEncoder(handle_unknown="ignore", sparse_output=False),
     )
 
     bridge_preprocessor = make_column_transformer(
         (num_pipe, numeric_features),
         (cat_pipe, categorical_features),
-        verbose_feature_names_out=False
+        verbose_feature_names_out=False,
     )
 
     models = {
@@ -133,14 +129,15 @@ def main(training_data, columns_to_drop, model_to, table_to):
         grid_searches[name] = search
 
         best = search.best_index_
-        rows.append({
-            "Model": name,
-            "Mean train F1": search.cv_results_["mean_train_score"][best],
-            "Mean validation F1": search.cv_results_["mean_test_score"][best],
-            "Best settings": search.best_params_,
-        })
+        rows.append(
+            {
+                "Model": name,
+                "Mean train F1": search.cv_results_["mean_train_score"][best],
+                "Mean validation F1": search.cv_results_["mean_test_score"][best],
+                "Best settings": search.best_params_,
+            }
+        )
 
-    
     results = pd.DataFrame(rows).set_index("Model")
     best_name = results["Mean validation F1"].idxmax()
     best_model = grid_searches[best_name]
@@ -149,12 +146,13 @@ def main(training_data, columns_to_drop, model_to, table_to):
     os.makedirs(model_to, exist_ok=True)
     with open(os.path.join(model_to, "bridge_classifier.pickle"), "wb") as f:
         pickle.dump(best_model.best_estimator_, f)
-    
+
     # Save the results of GridSearch to a table
     os.makedirs(table_to, exist_ok=True)
 
     comparison = results.drop(columns="Best settings").round(2)
     comparison.to_csv(os.path.join(table_to, "grid_results.csv"), index=True)
+
 
 if __name__ == "__main__":
     main()
