@@ -45,194 +45,38 @@ The F1 score was used to evaluate the models instead of accuracy. Because only a
 
 The Python programming language (Van Rossum and Drake 2009) and the following Python packages were used to perform the analysis: requests (Reitz 2011), re (Van Rossum and Drake 2009), NumPy (Harris et al. 2020), pandas (McKinney 2010), Altair (VanderPlas et al. 2018) and scikit-learn (Pedregosa et al. 2011). The code used to perform the analysis and create this report can be found here: <https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/tree/main>.
 
-![Table 1: Number and proportion of bridges in the training data that need rehabilitation soon (BCI below 70).](../results/tables/class_balance.csv)
-
-![Table 2: Average age, years since last major rehab, and size of bridges in the training data, by whether they need rehabilitation soon.](../results/tables/bridge_characteristics.csv)
-
-![Table 3: Number of bridges and proportion needing rehabilitation soon in the training data, by material.](../results/tables/rehab_by_material.csv)
-
-![Table 4: Number of bridges and proportion needing rehabilitation soon in the training data, by structure type.](../results/tables/rehab_by_structure.csv)
-
-![Table 5: Number of bridges and proportion needing rehabilitation soon in the training data, by region.](../results/tables/rehab_by_region.csv)
-
-Figure 1: Distribution of Ontario bridge age by rehabilitation need in the training data.
-
+Table 1: Number and proportion of bridges in the training data that need rehabilitation soon (BCI below 70).
 ```{python}
-import altair as alt
-age_plot = alt.Chart(train_df).mark_boxplot().encode(
-    x=alt.X(
-        "rehab_soon:N",
-        title="Rehabilitation Status",
-        axis=alt.Axis(
-            labelExpr="datum.value == 0 ? 'No Rehab ' : 'Rehab Needed'",
-            labelAngle=0
-        )
-    ),
-    y=alt.Y(
-        "age:Q",
-        title="Bridge Age (years)"
-    )
-).properties(
-    title="Ontario Bridge Rehabilitation Needs",
-    width=450,
-    height=300
-)
-
-age_plot
+pd.read_csv("../results/tables/class_balance.csv")
 ```
 
-
-
-
-Figure 2: Percentage of Ontario bridges requiring rehabilitation among the five most common construction materials in the training data.
-
+Table 2: Average age, years since last major rehab, and size of bridges in the training data, by whether they need rehabilitation soon.
 ```{python}
-# Select the 5 most common bridge materials
-top_materials = train_df["material"].value_counts().head(5).index
-material_df = train_df[train_df["material"].isin(top_materials)].copy()
-
-# Shorten material names while preserving concrete types
-material_df["material_short"] = material_df["material"].replace({
-    "Reinforced Cast-In-Place Concrete": "Reinforced concrete (cast-in-place)",
-    "Prestressed Precast Concrete": "Prestressed concrete (precast)",
-    "Post-Tensioned Cast-In-Place Concrete": "Post-tensioned concrete (cast-in-place)"
-})
-
-# Create Figure 2
-material_plot = alt.Chart(material_df).mark_bar().encode(
-    x=alt.X(
-        "mean(rehab_soon):Q",
-        title="Bridges Needing Rehabilitation",
-        axis=alt.Axis(format=".0%")
-    ),
-    y=alt.Y(
-        "material_short:N",
-        title="Material",
-        sort="-x"
-    ),
-    tooltip=[
-        alt.Tooltip("material:N", title="Full Material Name"),
-        alt.Tooltip(
-            "mean(rehab_soon):Q",
-            title="Rehabilitation Rate",
-            format=".1%"
-        ),
-        alt.Tooltip("count():Q", title="Number of Bridges")
-    ]
-).properties(
-    title="Ontario Bridge Rehabilitation Needs by Material",
-    width=450,
-    height=250
-)
-
-material_plot
+pd.read_csv("../results/tables/bridge_characteristics.csv")
 ```
 
-
-
-
-
-
-
-Figure 3: Distribution of bridge lengths by rehabilitation status for Ontario bridges up to 300 metres, using training data.
-
+Table 3: Number of bridges and proportion needing rehabilitation soon in the training data, by material.
 ```{python}
-# Prepare bridge length data
-length_df = train_df[["length_m", "rehab_soon"]].dropna().copy()
-
-length_df = length_df[
-    (length_df["length_m"] > 0) &
-    (length_df["length_m"] <= 300)
-]
-
-length_df["Rehabilitation Status"] = length_df["rehab_soon"].map({
-    0: "No Rehab Needed",
-    1: "Rehab Needed"
-})
-
-# Create Figure 3: Violin plot
-violin_plot = alt.Chart(length_df).transform_density(
-    "length_m",
-    as_=["Bridge Length", "Density"],
-    groupby=["Rehabilitation Status"]
-).mark_area(orient="horizontal").encode(
-    x=alt.X(
-        "Density:Q",
-        stack="center",
-        axis=None,
-        title=None
-    ),
-    y=alt.Y(
-        "Bridge Length:Q",
-        title="Bridge Length (m)"
-    ),
-    column=alt.Column(
-        "Rehabilitation Status:N",
-        title=None
-    ),
-    color=alt.Color(
-        "Rehabilitation Status:N",
-        legend=None
-    )
-).properties(
-    title="Ontario Bridge Length by Rehabilitation Status",
-
-
-    width=200,
-    height=350
-)
-
-violin_plot
+pd.read_csv("../results/tables/rehab_by_material.csv")
 ```
 
-
-
-
-
-Figure 4: Density distribution of Bridge Condition Index (BCI) for all Ontario bridges in the training data. The dashed line at BCI = 70 indicates the rehabilitation threshold.
-
+Table 4: Number of bridges and proportion needing rehabilitation soon in the training data, by structure type.
 ```{python}
-# Create Figure 4: BCI density distribution
-bci_density = alt.Chart(train_df).transform_density(
-    "current_bci",
-    as_=["BCI", "Density"]
-).mark_area(
-    color="#929292",
-    opacity=0.6,
-    line={"color": "#333333"}
-).encode(
-    x=alt.X(
-        "BCI:Q",
-        title="Bridge Condition Index (BCI)",
-        axis=alt.Axis(values=[0, 20, 40, 60, 80, 100]),
-        scale=alt.Scale(domain=[0, 100])
-    ),
-    y=alt.Y(
-        "Density:Q",
-        title="Density"
-    )
-)
-
-# Add rehabilitation threshold at BCI = 70
-threshold = alt.Chart(
-    pd.DataFrame({"BCI": [70]})
-).mark_rule(
-    color="#333333",
-    strokeDash=[6, 4],
-    strokeWidth=2
-).encode(
-    x="BCI:Q"
-)
-
-# Combine density plot and threshold
-bci_plot = (bci_density + threshold).properties(
-    title="Ontario Bridge Condition Index Distribution",
-    width=550,
-    height=300
-)
-
-bci_plot
+pd.read_csv("../results/tables/rehab_by_structure.csv")
 ```
+
+Table 5: Number of bridges and proportion needing rehabilitation soon in the training data, by region.
+```{python}
+pd.read_csv("../results/tables/rehab_by_region.csv")
+```
+
+![Figure 1: Distribution of Ontario bridge age by rehabilitation need in the training data.](../results/figures/bridge_age.png)
+
+![Figure 2: Percentage of Ontario bridges requiring rehabilitation among the five most common construction materials in the training data.](../results/figures/material_rehab.png)
+
+![Figure 3: Distribution of bridge lengths by rehabilitation status for Ontario bridges up to 300 metres, using training data.](../results/figures/bridge_length.png)
+
+![Figure 4: Density distribution of Bridge Condition Index (BCI) for all Ontario bridges in the training data. The dashed line at BCI = 70 indicates the rehabilitation threshold.](../results/figures/bridge_distribution.png)
 
 ## Modeling
 ```{python}
