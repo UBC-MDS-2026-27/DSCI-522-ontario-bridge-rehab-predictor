@@ -1,0 +1,39 @@
+Structure type,Number of bridges,Proportion needing rehabilitation soon
+AASHTO Girder,168,0.17
+Acrow Panel,4,0.25
+Bailey Panel,23,0.3
+Bowstring Arch,2,0.5
+Box Beam,161,0.03
+CPCI Girder,257,0.01
+Circular Voided Slab,260,0.07
+Curved Web I Girder (Fluted),4,0.0
+Deck Truss,7,0.14
+Double Leaf Bascule,1,0.0
+Earth Filled Arch,3,0.0
+Half Through Girders,4,0.25
+Half Through Truss (PONY),4,0.5
+Haunched Plate I Girder,12,0.17
+Hollow Slab/Adjacent Box Beams,20,0.05
+Mabey Panel,10,0.0
+NU Girder,22,0.0
+Other Arch,2,0.0
+Other Beam,15,0.07
+Other Bridge,8,0.12
+Other Slab Bridge,6,0.17
+Other TMB,5,0.0
+Plate I Girder,273,0.08
+Rectangular Beam,9,0.11
+Rectangular Voided Slab,77,0.08
+"Rigid Frame, Box Girder",8,0.25
+"Rigid Frame, Inclined Leg",29,0.21
+"Rigid Frame, Other",54,0.17
+"Rigid Frame, Slab",243,0.23
+"Rigid Frame, T Beam",20,0.45
+Rolled I Beam,91,0.19
+Solid Slab,88,0.1
+Spandrel Arch,5,0.2
+Swing,1,0.0
+T Beam,42,0.36
+T Beam (Boat Type),10,0.0
+Through Truss,14,0.21
+Trapezoidal Girders,60,0.02
