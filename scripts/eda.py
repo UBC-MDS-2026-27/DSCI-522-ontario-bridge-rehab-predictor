@@ -15,16 +15,24 @@ import pandas as pd
     help="Path to the processed training dataset.",
 )
 @click.option(
-    "--output-dir",
+    "--output-dir-tables",
     type=click.Path(file_okay=False),
     required=True,
-    help="Directory to save EDA tables and figures.",
+    help="Directory to save EDA tables.",
 )
-def main(input_path, output_dir):
+@click.option(
+    "--output-dir-figures",
+    type=click.Path(file_okay=False),
+    required=True,
+    help="Directory to save EDA figures.",
+)
+def main(input_path, output_dir_tables, output_dir_figures):
     """Generate and save exploratory data analysis outputs."""
     train_df = pd.read_csv(input_path)
-    output_dir = Path(output_dir)
-    output_dir.mkdir(parents=True, exist_ok=True)
+    output_dir_tables = Path(output_dir_tables)
+    output_dir_tables.mkdir(parents=True, exist_ok=True)
+    output_dir_figures = Path(output_dir_figures)
+    output_dir_figures.mkdir(parents=True, exist_ok=True)
     # Table 1: Class balance
     table_1 = train_df["rehab_soon"].value_counts().sort_index().to_frame()
     table_1["Proportion"] = (table_1["count"] / len(train_df)).round(2)
@@ -33,7 +41,7 @@ def main(input_path, output_dir):
     table_1.index.name = "Needs rehabilitation soon"
     table_1.columns = ["Number of bridges", "Proportions"]
 
-    table_1.to_csv(output_dir / "class_balance.csv")
+    table_1.to_csv(output_dir_tables / "class_balance.csv")
     # Table 2: Average bridge characteristics
     table_2 = (
         train_df.groupby("rehab_soon")[
@@ -52,7 +60,7 @@ def main(input_path, output_dir):
         "Length (m)",
     ]
 
-    table_2.to_csv(output_dir / "bridge_characteristics.csv")
+    table_2.to_csv(output_dir_tables / "bridge_characteristics.csv")
     # Table 3: Rehabilitation by material
     table_3 = train_df.groupby("material")["rehab_soon"].agg(["count", "mean"]).round(2)
 
@@ -62,7 +70,7 @@ def main(input_path, output_dir):
         "Proportion needing rehabilitation soon",
     ]
 
-    table_3.to_csv(output_dir / "rehab_by_material.csv")
+    table_3.to_csv(output_dir_tables / "rehab_by_material.csv")
 
     # Table 4: Rehabilitation by structure type
     table_4 = (
@@ -75,7 +83,7 @@ def main(input_path, output_dir):
         "Proportion needing rehabilitation soon",
     ]
 
-    table_4.to_csv(output_dir / "rehab_by_structure.csv")
+    table_4.to_csv(output_dir_tables / "rehab_by_structure.csv")
 
     # Table 5: Rehabilitation by region
     table_5 = train_df.groupby("region")["rehab_soon"].agg(["count", "mean"]).round(2)
@@ -86,7 +94,7 @@ def main(input_path, output_dir):
         "Proportion needing rehabilitation soon",
     ]
 
-    table_5.to_csv(output_dir / "rehab_by_region.csv")
+    table_5.to_csv(output_dir_tables / "rehab_by_region.csv")
     # Figure 1: Bridge age by rehabilitation status
     age_plot = (
         alt.Chart(train_df)
@@ -112,7 +120,7 @@ def main(input_path, output_dir):
         )
     )
 
-    age_plot.save(str(output_dir / "bridge_age.png"))
+    age_plot.save(str(output_dir_figures / "bridge_age.png"))
     # Figure 2: Rehabilitation rate by material
     top_materials = train_df["material"].value_counts().head(5).index
     material_df = train_df[train_df["material"].isin(top_materials)].copy()
@@ -157,7 +165,7 @@ def main(input_path, output_dir):
         )
     )
 
-    material_plot.save(str(output_dir / "material_rehab.png"))
+    material_plot.save(str(output_dir_figures / "material_rehab.png"))
     # Figure 3: Bridge length by rehabilitation status
     length_df = train_df[["length_m", "rehab_soon"]].dropna().copy()
 
@@ -205,7 +213,7 @@ def main(input_path, output_dir):
         )
     )
 
-    violin_plot.save(str(output_dir / "bridge_length.png"))
+    violin_plot.save(str(output_dir_figures / "bridge_length.png"))
     # Figure 4: BCI density distribution
     bci_density = (
         alt.Chart(train_df)
@@ -250,7 +258,7 @@ def main(input_path, output_dir):
         height=300,
     )
 
-    bci_plot.save(str(output_dir / "bci_distribution.png"))
+    bci_plot.save(str(output_dir_figures / "bci_distribution.png"))
 
 
 if __name__ == "__main__":
