@@ -47,27 +47,27 @@ The Python programming language (Van Rossum and Drake 2009) and the following Py
 
 Table 1: Number and proportion of bridges in the training data that need rehabilitation soon (BCI below 70).
 ```{python}
-pd.read_csv("../results/tables/class_balance.csv")
+pd.read_csv("../results/tables/class_balance.csv", index_col=0)
 ```
 
 Table 2: Average age, years since last major rehab, and size of bridges in the training data, by whether they need rehabilitation soon.
 ```{python}
-pd.read_csv("../results/tables/bridge_characteristics.csv")
+pd.read_csv("../results/tables/bridge_characteristics.csv", index_col=0)
 ```
 
 Table 3: Number of bridges and proportion needing rehabilitation soon in the training data, by material.
 ```{python}
-pd.read_csv("../results/tables/rehab_by_material.csv")
+pd.read_csv("../results/tables/rehab_by_material.csv", index_col=0)
 ```
 
 Table 4: Number of bridges and proportion needing rehabilitation soon in the training data, by structure type.
 ```{python}
-pd.read_csv("../results/tables/rehab_by_structure.csv")
+pd.read_csv("../results/tables/rehab_by_structure.csv", index_col=0)
 ```
 
 Table 5: Number of bridges and proportion needing rehabilitation soon in the training data, by region.
 ```{python}
-pd.read_csv("../results/tables/rehab_by_region.csv")
+pd.read_csv("../results/tables/rehab_by_region.csv", index_col=0)
 ```
 
 ![Figure 1: Distribution of Ontario bridge age by rehabilitation need in the training data.](../results/figures/bridge_age.png)
@@ -77,135 +77,6 @@ pd.read_csv("../results/tables/rehab_by_region.csv")
 ![Figure 3: Distribution of bridge lengths by rehabilitation status for Ontario bridges up to 300 metres, using training data.](../results/figures/bridge_length.png)
 
 ![Figure 4: Density distribution of Bridge Condition Index (BCI) for all Ontario bridges in the training data. The dashed line at BCI = 70 indicates the rehabilitation threshold.](../results/figures/bridge_distribution.png)
-
-## Modeling
-```{python}
-# current_bci is dropped because the target was created from it (leakage).
-X_train = train_df.drop(columns=["rehab_soon", "current_bci"])
-y_train = train_df["rehab_soon"]
-
-X_test = test_df.drop(columns=["rehab_soon", "current_bci"])
-y_test = test_df["rehab_soon"]
-```
-```{python}
-# Feature groups
-numeric_features = [
-    "age",
-    "years_since_last_rehab_major",
-    "years_since_last_rehab_minor",
-    "length_m",
-    "width_m",
-    "span_total_m",
-    "span_count",
-    "span_max_m",
-    "span_mean_m",
-    "span_std_m",
-]
-
-categorical_features = [
-    "material",
-    "structure_type",
-    "subcategory",
-    "region",
-    "owner",
-    "operation_status",
-]
-
-drop_features = [
-    "county",  # many small groups, a lot of null values
-]
-```
-```{python}
-num_pipe = make_pipeline(
-    SimpleImputer(strategy="median"),
-    StandardScaler()
-)
-
-cat_pipe = make_pipeline(
-    SimpleImputer(strategy="most_frequent"),
-    OneHotEncoder(handle_unknown="ignore", sparse_output=False)
-)
-
-bridge_preprocessor = make_column_transformer(
-    (num_pipe, numeric_features),
-    (cat_pipe, categorical_features),
-    ("drop", drop_features),
-     verbose_feature_names_out=False
-)
-```
-```{python}
-models = {
-    "Baseline (most frequent)": (
-        DummyClassifier(strategy="most_frequent"),
-        {},
-    ),
-    "Logistic Regression": (
-        LogisticRegression(max_iter=1000),
-        {
-            "logisticregression__C": [0.01, 0.1, 1, 10, 100],
-            "logisticregression__class_weight": [None, "balanced"],
-        },
-    ),
-    "RBF SVC": (
-        SVC(),
-        {
-            "svc__C": [0.1, 1, 10, 100],
-            "svc__gamma": [0.001, 0.01, 0.1, 1],
-            "svc__class_weight": [None, "balanced"],
-        },
-    ),
-}
-
-grid_searches = {}
-rows = []
-
-for name, (model, grid) in models.items():
-    search = GridSearchCV(
-        make_pipeline(bridge_preprocessor, model),
-        grid,
-        cv=5,
-        scoring="f1",
-        return_train_score=True,
-        n_jobs=-1,
-    )
-    search.fit(X_train, y_train)
-    grid_searches[name] = search
-
-    best = search.best_index_
-    rows.append({
-        "Model": name,
-        "Mean train F1": search.cv_results_["mean_train_score"][best],
-        "Mean validation F1": search.cv_results_["mean_test_score"][best],
-        "Best settings": search.best_params_,
-    })
-
-results = pd.DataFrame(rows).set_index("Model")
-best_name = results["Mean validation F1"].idxmax()
-best_model = grid_searches[best_name]
-
-comparison = results.drop(columns="Best settings").round(2)
-```
-
-```{python}
-# RBF SVM had highest f1 score
-y_pred = best_model.predict(X_test)
-
-test_scores = pd.DataFrame({
-    "F1": [f1_score(y_pred=y_pred, y_true=y_test)],
-    "Recall": [recall_score(y_pred=y_pred, y_true=y_test)],
-    "Precision": [precision_score(y_pred=y_pred, y_true=y_test)],
-    "Accuracy": [accuracy_score(y_pred=y_pred, y_true=y_test)]
-}, index=["Test set"]).round(2)
-
-```
-
-```{python}
-# Confusion matrix to show results
-confusion = pd.crosstab(y_test, y_pred)
-confusion.index = ["Actually needs rehab: No", "Actually needs rehab: Yes"]
-confusion.columns = ["Predicted: No", "Predicted: Yes"]
-```
-
 
 # Results
 
@@ -230,7 +101,7 @@ Three classification models were evaluated using five-fold cross-validation: a m
 Table 6: Mean training and validation F1 scores from five-fold cross-validation for each model, using the best hyperparameter settings found by grid search.
 
 ```{python}
-comparison
+pd.read_csv("../results/tables/grid_results.csv", index_col=0)
 ```
 
 The selected RBF SVC achieved an F1 score of 0.52, recall of 0.82, precision of 0.38, and accuracy of 0.83 on the held-out test set (Table 7).
@@ -238,7 +109,7 @@ The selected RBF SVC achieved an F1 score of 0.52, recall of 0.82, precision of 
 Table 7: Performance of the final RBF SVC model on the test set.
 
 ```{python}
-test_scores
+pd.read_csv("../results/tables/test_scores.csv", index_col=0)
 ```
 
 The confusion matrix (Table 8) showed that the model correctly identified 80 bridges requiring rehabilitation and 662 bridges not requiring rehabilitation. However, it missed 18 bridges requiring rehabilitation and incorrectly flagged 129 bridges that did not require rehabilitation.
@@ -246,7 +117,7 @@ The confusion matrix (Table 8) showed that the model correctly identified 80 bri
 Table 8: Confusion matrix of the final model's predictions on the test set. Rows show whether a bridge actually needs rehabilitation soon; columns show the model's prediction.
 
 ```{python}
-confusion
+pd.read_csv("../results/tables/confusion_matrix.csv", index_col=0)
 ```
 
 These results suggest that the model identifies most bridges requiring rehabilitation, although its relatively low precision indicates a substantial number of false-positive predictions.
