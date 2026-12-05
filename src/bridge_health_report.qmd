@@ -9,24 +9,7 @@ format:
 ---
 
 ```{python}
-import os
 import pandas as pd
-import altair as alt
-import numpy as np
-import re
-import requests
-from sklearn.compose import make_column_transformer
-from sklearn.model_selection import train_test_split
-from sklearn.pipeline import make_pipeline
-from sklearn.impute import SimpleImputer
-from sklearn.preprocessing import StandardScaler, OneHotEncoder
-from sklearn.dummy import DummyClassifier
-from sklearn.linear_model import LogisticRegression
-from sklearn.svm import SVC
-from sklearn.model_selection import GridSearchCV
-from sklearn.metrics import f1_score, recall_score, precision_score, accuracy_score
-
-
 ```
 
 # Summary
@@ -47,139 +30,7 @@ The dataset used for this project comes from the Government of Ontario. It was s
 
 The dataset contains 5,053 structures: 2,993 bridges and 2,060 culverts. Each row represents a bridge or culvert and includes its structure name and important attributes such as material, structure type, year built, years of its last major and minor rehabilitation, length, width, region, last inspection date, current BCI, and the BCI from each year between 2000 and 2020. Ontario bridges are inspected every two years following the Ontario Structure Inspection Manual (OSIM). The results of each inspection are combined into the BCI, a single score that summarizes the condition of the bridge’s elements. A bridge that is brand new, or that has only recently become the Ministry of Transportation’s responsibility, may not have been inspected yet, so it may not have a BCI (Ontario Ministry of Transportation 2021). Because our target variable is defined using each bridge’s current BCI, the BCI is the key variable in this analysis.
 
-We downloaded the data using the code below. The code downloads the Bridge Conditions data from the Ontario Data Catalogue as a CSV file and saves it as `bridge_data_raw.csv` in `data/raw/`. We kept only bridges, removing culverts, and removed 31 bridges with no recorded current BCI, leaving 2,962 bridges.
-
-```{python}
-# create data folders if they don't exist
-os.makedirs("../data/raw", exist_ok=True)
-os.makedirs("../data/processed", exist_ok=True)
-
-# download data
-url = "https://data.ontario.ca/datastore/dump/703cdf01-ff09-4b86-b017-6e8d87b11fd2?bom=True"
-
-# Write to file
-request = requests.get(url)
-with open("../data/raw/bridge_data_raw.csv", 'wb') as f:
-    f.write(request.content)
-
-# Load the raw data
-raw_df = pd.read_csv('../data/raw/bridge_data_raw.csv')
-
-# Filter for Bridges only
-processed_df = raw_df[raw_df['CATEGORY'] == 'Bridge']
-
-# Rename to use snake case for consistency
-rename_map = {
-    "ID (SITE Ndeg)": "site_id",
-    "STRUCTURE NAME": "structure_name",
-    "FRENCH NAME": "french_name",
-    "HIGHWAY NAME": "highway_name",
-    "LATITUDE": "latitude",
-    "LONGITUDE": "longitude",
-    "CATEGORY": "category",
-    "SUBCATEGORY 1": "subcategory",
-    "TYPE 1": "structure_type",
-    "MATERIAL 1": "material",
-    "YEAR BUILT": "year_built",
-    "LAST MAJOR REHAB": "last_major_rehab",
-    "LAST MINOR REHAB": "last_minor_rehab",
-    "NUMBER OF SPAN / CELLS": "num_spans_cells",
-    "SPAN DETAILS (m)": "span_details_m",
-    "DECK / CULVERTS LENGTH (m)": "length_m",
-    "WIDTH TOTAL (m)": "width_m",
-    "REGION": "region",
-    "COUNTY": "county",
-    "OPERATION STATUS": "operation_status",
-    "OWNER": "owner",
-    "LAST INSPECTION DATE": "last_inspection_date",
-    "CURRENT BCI": "current_bci",
-}
-
-processed_df = processed_df.rename(columns=rename_map)
-
-# Drop rows that don't have a CURRENT_BCI (target)
-processed_df = processed_df.dropna(subset=['current_bci'])
-
-# Create target variable
-processed_df['rehab_soon'] = (processed_df['current_bci'] < 70).astype(int)
-
-# Parse span_details_m into total, count, max, mean, and std
-def extract_span_summary(val):
-    """Helper function to parse span details into total,
-    count, max, mean, and std span
-    """
-    txt = str(val).strip()
-    t_match = re.search(r"Total\s*=\s*([+-]?\d+(?:\.\d+)?)", txt, re.IGNORECASE)
-    spans = [
-        float(m.group(2))
-        for m in re.finditer(r"\(\s*(\d+)\s*\)\s*=\s*([+-]?\d+(?:\.\d+)?)", txt)
-    ]
-
-    if spans:
-        arr = np.array(spans, dtype=float)
-        total_val = (
-            float(t_match.group(1))
-            if t_match and float(t_match.group(1)) > 0
-            else float(arr.sum())
-        )
-        return pd.Series(
-            [total_val, float(len(arr)), float(arr.max()), float(arr.mean()), float(arr.std(ddof=0))]
-        )
-
-    try:
-        num = float(txt.rstrip("mM "))
-        return pd.Series([num, 1.0, num, num, 0.0])
-    except ValueError:
-        total_val = float(t_match.group(1)) if t_match else np.nan
-        return pd.Series([total_val, 0.0, np.nan, np.nan, np.nan])
-
-
-processed_df[['span_total_m', 'span_count', 'span_max_m', 'span_mean_m', 'span_std_m']] = (
-    processed_df['span_details_m'].apply(extract_span_summary)
-)
-
-# Group together materials
-low_count_materials = [
-    'Unknown',
-    'Engineered Wood (Psl, etc.)',
-    'Mass Concrete',
-    'Plastic/Geogrid/Geocell',
-    'Glue Laminated Wood',
-    'Masonry/Block/Rock'
-]
-processed_df['material'] = processed_df['material'].replace(low_count_materials, 'Other')
-
-# Feature Engineering
-processed_df['age'] = 2020 - processed_df['year_built']
-
-processed_df['years_since_last_rehab_major'] = 2020 - processed_df['last_major_rehab'].fillna(processed_df['year_built'])
-processed_df['years_since_last_rehab_minor'] = 2020 - processed_df['last_minor_rehab'].fillna(processed_df['year_built'])
-
-
-# Columns to drop
-drop_columns = [
-    'category',
-    '_id',
-    'site_id',
-    'structure_name',
-    'french_name',
-    'highway_name',
-    'latitude',
-    'longitude',
-    '2020', '2019', '2018', '2017', '2016', '2015', '2014', '2013', '2012',
-    '2011', '2010', '2009', '2008', '2007', '2006', '2005', '2004', '2003',
-    '2002', '2001', '2000',
-    'year_built',
-    'last_major_rehab',
-    'last_minor_rehab',
-    'num_spans_cells',
-    'span_details_m',
-    'last_inspection_date'
-]
-processed_df = processed_df.drop(columns=drop_columns)
-# Save the processed dataframe
-processed_df.to_csv('../data/processed/bridge_data_processed.csv', index=False)
-```
+The data is downloaded with the script `scripts/download_data.py`. Processed, cleaned, validated, and split with the script `scripts/clean_validate_split.py`. The script keeps only bridges, removing culverts while also removing 31 bridges with no recorded current BCI, leaving 2,962 bridges. Before analysis, the script checks that the data looks the way we expect it by checking: file format, column names and types, missing values, empty rows, duplicate observations, implausible measurements, the target label, and the share of the target labels. After the data is split into training and test data, we check the training data for anomalous correlations between the target and features, and the correlations between the features. If any check fails the analysis will stop with an error.
 
 ## Analysis
 We built classification models to predict whether an Ontario bridge needs rehabilitation soon (BCI < 70) from its age, material, structure type, size, region, and years since its last rehabilitation. Our target variable is 1 if a bridge’s current BCI is below 70 and 0 otherwise. The current BCI itself was excluded from the predictors, since the target is created from it. County was also dropped because it had many different values and many missing values. The data was split, with 70% for training and 30% for testing, stratified by the target so both sets have the same proportion of bridges needing rehabilitation. Exploratory data analysis (EDA) tables were made to summarize the training data and to check whether each predictor differs between bridges that do and do not need rehabilitation. Five EDA tables were made: class balance, averages by rehabilitation status (age, years since last major rehabilitation, width, and length), and the proportion needing rehabilitation by material, structure type, and region (Tables 1 to 5). The test set stayed untouched until the final evaluation.
@@ -194,383 +45,38 @@ The F1 score was used to evaluate the models instead of accuracy. Because only a
 
 The Python programming language (Van Rossum and Drake 2009) and the following Python packages were used to perform the analysis: requests (Reitz 2011), re (Van Rossum and Drake 2009), NumPy (Harris et al. 2020), pandas (McKinney 2010), Altair (VanderPlas et al. 2018) and scikit-learn (Pedregosa et al. 2011). The code used to perform the analysis and create this report can be found here: <https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/tree/main>.
 
-```{python}
-# Split the data into training (70%) and test (30%) sets
-train_df, test_df = train_test_split(
-    processed_df, train_size=0.70, stratify=processed_df["rehab_soon"], random_state=522
-)
-
-train_df.to_csv("../data/processed/train_df.csv", index=False)
-test_df.to_csv("../data/processed/test_df.csv", index=False)
-```
-
 Table 1: Number and proportion of bridges in the training data that need rehabilitation soon (BCI below 70).
 ```{python}
-# EDA Summary Tables
-# Make Table 1 which shows how many bridges in the training data need rehab, and how many don't.
-table_1 = train_df["rehab_soon"].value_counts().sort_index().to_frame()
-table_1["Proportion"] = (table_1["count"] / len(train_df)).round(2)
-
-table_1.index = ["No", "Yes"]
-table_1.index.name = "Needs rehabilitation soon"
-table_1.columns = ["Number of bridges", "Proportions"]
-
-table_1
+pd.read_csv("../results/tables/class_balance.csv", index_col=0)
 ```
 
 Table 2: Average age, years since last major rehab, and size of bridges in the training data, by whether they need rehabilitation soon.
 ```{python}
-# Make Table 2 which shows if bridges that need rehabilitation are different from ones that don't in age, time since last rehab, and size.
-table_2 = train_df.groupby("rehab_soon")[["age", "years_since_last_rehab_major", "width_m", "length_m"]].mean().round(1)
-
-table_2.index = ["No", "Yes"]
-table_2.index.name = "Needs rehabilitation soon"
-table_2.columns = ["Age (years)", "Years since last major rehab", "Width (m)", "Length (m)"]
-
-
-table_2
+pd.read_csv("../results/tables/bridge_characteristics.csv", index_col=0)
 ```
 
 Table 3: Number of bridges and proportion needing rehabilitation soon in the training data, by material.
 ```{python}
-# Make Table 3 which shows if bridges that need rehabilitation differ by material.
-table_3 = train_df.groupby("material")["rehab_soon"].agg(["count", "mean"]).round(2)
-
-table_3.index.name = "Material"
-table_3.columns = ["Number of bridges", "Proportion needing rehabilitation soon"]
-
-table_3
+pd.read_csv("../results/tables/rehab_by_material.csv", index_col=0)
 ```
 
 Table 4: Number of bridges and proportion needing rehabilitation soon in the training data, by structure type.
 ```{python}
-# Make Table 4 which shows if a bridge needs rehabilitation soon depending on its structure type.
-table_4 = train_df.groupby("structure_type")["rehab_soon"].agg(["count", "mean"]).round(2)
-
-table_4.index.name = "Structure type"
-table_4.columns = ["Number of bridges", "Proportion needing rehabilitation soon"]
-
-table_4
+pd.read_csv("../results/tables/rehab_by_structure.csv", index_col=0)
 ```
 
 Table 5: Number of bridges and proportion needing rehabilitation soon in the training data, by region.
 ```{python}
-# Make Table 5 which shows if bridges needing rehabilitation differ by region.
-table_5 = train_df.groupby("region")["rehab_soon"].agg(["count", "mean"]).round(2)
-
-table_5.index.name = "Region"
-table_5.columns = ["Number of bridges", "Proportion needing rehabilitation soon"]
-
-table_5
+pd.read_csv("../results/tables/rehab_by_region.csv", index_col=0)
 ```
 
-Figure 1: Distribution of Ontario bridge age by rehabilitation need in the training data.
+![Figure 1: Distribution of Ontario bridge age by rehabilitation need in the training data.](../results/figures/bridge_age.png)
 
-```{python}
-import altair as alt
-age_plot = alt.Chart(train_df).mark_boxplot().encode(
-    x=alt.X(
-        "rehab_soon:N",
-        title="Rehabilitation Status",
-        axis=alt.Axis(
-            labelExpr="datum.value == 0 ? 'No Rehab ' : 'Rehab Needed'",
-            labelAngle=0
-        )
-    ),
-    y=alt.Y(
-        "age:Q",
-        title="Bridge Age (years)"
-    )
-).properties(
-    title="Ontario Bridge Rehabilitation Needs",
-    width=450,
-    height=300
-)
+![Figure 2: Percentage of Ontario bridges requiring rehabilitation among the five most common construction materials in the training data.](../results/figures/material_rehab.png)
 
-age_plot
-```
+![Figure 3: Distribution of bridge lengths by rehabilitation status for Ontario bridges up to 300 metres, using training data.](../results/figures/bridge_length.png)
 
-
-
-
-Figure 2: Percentage of Ontario bridges requiring rehabilitation among the five most common construction materials in the training data.
-
-```{python}
-# Select the 5 most common bridge materials
-top_materials = train_df["material"].value_counts().head(5).index
-material_df = train_df[train_df["material"].isin(top_materials)].copy()
-
-# Shorten material names while preserving concrete types
-material_df["material_short"] = material_df["material"].replace({
-    "Reinforced Cast-In-Place Concrete": "Reinforced concrete (cast-in-place)",
-    "Prestressed Precast Concrete": "Prestressed concrete (precast)",
-    "Post-Tensioned Cast-In-Place Concrete": "Post-tensioned concrete (cast-in-place)"
-})
-
-# Create Figure 2
-material_plot = alt.Chart(material_df).mark_bar().encode(
-    x=alt.X(
-        "mean(rehab_soon):Q",
-        title="Bridges Needing Rehabilitation",
-        axis=alt.Axis(format=".0%")
-    ),
-    y=alt.Y(
-        "material_short:N",
-        title="Material",
-        sort="-x"
-    ),
-    tooltip=[
-        alt.Tooltip("material:N", title="Full Material Name"),
-        alt.Tooltip(
-            "mean(rehab_soon):Q",
-            title="Rehabilitation Rate",
-            format=".1%"
-        ),
-        alt.Tooltip("count():Q", title="Number of Bridges")
-    ]
-).properties(
-    title="Ontario Bridge Rehabilitation Needs by Material",
-    width=450,
-    height=250
-)
-
-material_plot
-```
-
-
-
-
-
-
-
-Figure 3: Distribution of bridge lengths by rehabilitation status for Ontario bridges up to 300 metres, using training data.
-
-```{python}
-# Prepare bridge length data
-length_df = train_df[["length_m", "rehab_soon"]].dropna().copy()
-
-length_df = length_df[
-    (length_df["length_m"] > 0) &
-    (length_df["length_m"] <= 300)
-]
-
-length_df["Rehabilitation Status"] = length_df["rehab_soon"].map({
-    0: "No Rehab Needed",
-    1: "Rehab Needed"
-})
-
-# Create Figure 3: Violin plot
-violin_plot = alt.Chart(length_df).transform_density(
-    "length_m",
-    as_=["Bridge Length", "Density"],
-    groupby=["Rehabilitation Status"]
-).mark_area(orient="horizontal").encode(
-    x=alt.X(
-        "Density:Q",
-        stack="center",
-        axis=None,
-        title=None
-    ),
-    y=alt.Y(
-        "Bridge Length:Q",
-        title="Bridge Length (m)"
-    ),
-    column=alt.Column(
-        "Rehabilitation Status:N",
-        title=None
-    ),
-    color=alt.Color(
-        "Rehabilitation Status:N",
-        legend=None
-    )
-).properties(
-    title="Ontario Bridge Length by Rehabilitation Status",
-
-
-    width=200,
-    height=350
-)
-
-violin_plot
-```
-
-
-
-
-
-Figure 4: Density distribution of Bridge Condition Index (BCI) for all Ontario bridges in the training data. The dashed line at BCI = 70 indicates the rehabilitation threshold.
-
-```{python}
-# Create Figure 4: BCI density distribution
-bci_density = alt.Chart(train_df).transform_density(
-    "current_bci",
-    as_=["BCI", "Density"]
-).mark_area(
-    color="#929292",
-    opacity=0.6,
-    line={"color": "#333333"}
-).encode(
-    x=alt.X(
-        "BCI:Q",
-        title="Bridge Condition Index (BCI)",
-        axis=alt.Axis(values=[0, 20, 40, 60, 80, 100]),
-        scale=alt.Scale(domain=[0, 100])
-    ),
-    y=alt.Y(
-        "Density:Q",
-        title="Density"
-    )
-)
-
-# Add rehabilitation threshold at BCI = 70
-threshold = alt.Chart(
-    pd.DataFrame({"BCI": [70]})
-).mark_rule(
-    color="#333333",
-    strokeDash=[6, 4],
-    strokeWidth=2
-).encode(
-    x="BCI:Q"
-)
-
-# Combine density plot and threshold
-bci_plot = (bci_density + threshold).properties(
-    title="Ontario Bridge Condition Index Distribution",
-    width=550,
-    height=300
-)
-
-bci_plot
-```
-
-## Modeling
-```{python}
-# current_bci is dropped because the target was created from it (leakage).
-X_train = train_df.drop(columns=["rehab_soon", "current_bci"])
-y_train = train_df["rehab_soon"]
-
-X_test = test_df.drop(columns=["rehab_soon", "current_bci"])
-y_test = test_df["rehab_soon"]
-```
-```{python}
-# Feature groups
-numeric_features = [
-    "age",
-    "years_since_last_rehab_major",
-    "years_since_last_rehab_minor",
-    "length_m",
-    "width_m",
-    "span_total_m",
-    "span_count",
-    "span_max_m",
-    "span_mean_m",
-    "span_std_m",
-]
-
-categorical_features = [
-    "material",
-    "structure_type",
-    "subcategory",
-    "region",
-    "owner",
-    "operation_status",
-]
-
-drop_features = [
-    "county",  # many small groups, a lot of null values
-]
-```
-```{python}
-num_pipe = make_pipeline(
-    SimpleImputer(strategy="median"),
-    StandardScaler()
-)
-
-cat_pipe = make_pipeline(
-    SimpleImputer(strategy="most_frequent"),
-    OneHotEncoder(handle_unknown="ignore", sparse_output=False)
-)
-
-bridge_preprocessor = make_column_transformer(
-    (num_pipe, numeric_features),
-    (cat_pipe, categorical_features),
-    ("drop", drop_features),
-     verbose_feature_names_out=False
-)
-```
-```{python}
-models = {
-    "Baseline (most frequent)": (
-        DummyClassifier(strategy="most_frequent"),
-        {},
-    ),
-    "Logistic Regression": (
-        LogisticRegression(max_iter=1000),
-        {
-            "logisticregression__C": [0.01, 0.1, 1, 10, 100],
-            "logisticregression__class_weight": [None, "balanced"],
-        },
-    ),
-    "RBF SVC": (
-        SVC(),
-        {
-            "svc__C": [0.1, 1, 10, 100],
-            "svc__gamma": [0.001, 0.01, 0.1, 1],
-            "svc__class_weight": [None, "balanced"],
-        },
-    ),
-}
-
-grid_searches = {}
-rows = []
-
-for name, (model, grid) in models.items():
-    search = GridSearchCV(
-        make_pipeline(bridge_preprocessor, model),
-        grid,
-        cv=5,
-        scoring="f1",
-        return_train_score=True,
-        n_jobs=-1,
-    )
-    search.fit(X_train, y_train)
-    grid_searches[name] = search
-
-    best = search.best_index_
-    rows.append({
-        "Model": name,
-        "Mean train F1": search.cv_results_["mean_train_score"][best],
-        "Mean validation F1": search.cv_results_["mean_test_score"][best],
-        "Best settings": search.best_params_,
-    })
-
-results = pd.DataFrame(rows).set_index("Model")
-best_name = results["Mean validation F1"].idxmax()
-best_model = grid_searches[best_name]
-
-comparison = results.drop(columns="Best settings").round(2)
-```
-
-```{python}
-# RBF SVM had highest f1 score
-y_pred = best_model.predict(X_test)
-
-test_scores = pd.DataFrame({
-    "F1": [f1_score(y_pred=y_pred, y_true=y_test)],
-    "Recall": [recall_score(y_pred=y_pred, y_true=y_test)],
-    "Precision": [precision_score(y_pred=y_pred, y_true=y_test)],
-    "Accuracy": [accuracy_score(y_pred=y_pred, y_true=y_test)]
-}, index=["Test set"]).round(2)
-
-```
-
-```{python}
-# Confusion matrix to show results
-confusion = pd.crosstab(y_test, y_pred)
-confusion.index = ["Actually needs rehab: No", "Actually needs rehab: Yes"]
-confusion.columns = ["Predicted: No", "Predicted: Yes"]
-```
-
+![Figure 4: Density distribution of Bridge Condition Index (BCI) for all Ontario bridges in the training data. The dashed line at BCI = 70 indicates the rehabilitation threshold.](../results/figures/bci_distribution.png)
 
 # Results
 
@@ -595,7 +101,7 @@ Three classification models were evaluated using five-fold cross-validation: a m
 Table 6: Mean training and validation F1 scores from five-fold cross-validation for each model, using the best hyperparameter settings found by grid search.
 
 ```{python}
-comparison
+pd.read_csv("../results/tables/grid_results.csv", index_col=0)
 ```
 
 The selected RBF SVC achieved an F1 score of 0.52, recall of 0.82, precision of 0.38, and accuracy of 0.83 on the held-out test set (Table 7).
@@ -603,7 +109,7 @@ The selected RBF SVC achieved an F1 score of 0.52, recall of 0.82, precision of 
 Table 7: Performance of the final RBF SVC model on the test set.
 
 ```{python}
-test_scores
+pd.read_csv("../results/tables/test_scores.csv", index_col=0)
 ```
 
 The confusion matrix (Table 8) showed that the model correctly identified 80 bridges requiring rehabilitation and 662 bridges not requiring rehabilitation. However, it missed 18 bridges requiring rehabilitation and incorrectly flagged 129 bridges that did not require rehabilitation.
@@ -611,7 +117,7 @@ The confusion matrix (Table 8) showed that the model correctly identified 80 bri
 Table 8: Confusion matrix of the final model's predictions on the test set. Rows show whether a bridge actually needs rehabilitation soon; columns show the model's prediction.
 
 ```{python}
-confusion
+pd.read_csv("../results/tables/confusion_matrix.csv", index_col=0)
 ```
 
 These results suggest that the model identifies most bridges requiring rehabilitation, although its relatively low precision indicates a substantial number of false-positive predictions.
