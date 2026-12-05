@@ -76,7 +76,7 @@ pd.read_csv("../results/tables/rehab_by_region.csv", index_col=0)
 
 ![Figure 3: Distribution of bridge lengths by rehabilitation status for Ontario bridges up to 300 metres, using training data.](../results/figures/bridge_length.png)
 
-![Figure 4: Density distribution of Bridge Condition Index (BCI) for all Ontario bridges in the training data. The dashed line at BCI = 70 indicates the rehabilitation threshold.](../results/figures/bridge_distribution.png)
+![Figure 4: Density distribution of Bridge Condition Index (BCI) for all Ontario bridges in the training data. The dashed line at BCI = 70 indicates the rehabilitation threshold.](../results/figures/bci_distribution.png)
 
 # Results
 
