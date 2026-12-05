@@ -49,6 +49,22 @@ docker compose pull
 ```
 
 ### 3. Run the analysis and render the report
+The analysis runs as a series of scripts, and they need to be run in the order below because each script uses the files saved by the one before it. Every command fits on one line, so it can be copied into any terminal on Mac, Windows or Linux. The `--rm` flag removes the container automatically once a command finishes.
+
+First, download the raw Ontario Bridge Conditions data (2020) from the Ontario Data Catalogue (you need an internet connection). The script saves the file as `data/raw/bridge_data_raw.csv`, which the cleaning script reads next.
+
+```bash
+docker compose run --rm analysis-env uv run python scripts/download_data.py --url https://data.ontario.ca/dataset/37a472f6-b7ea-4a41-9d4b-64a0c8e5025a/resource/703cdf01-ff09-4b86-b017-6e8d87b11fd2/download/bridge_condition_open_data_2020_en.csv --write-to data/raw/bridge_data_raw.csv
+```
+
+Next, clean the raw data and split it into training and test sets. This keeps only bridges, removes bridges with no current Bridge Condition Index (BCI), creates the target and the engineered features, and splits the data 70/30, stratified by the target, with a fixed seed so the split is the same every time. It reads `data/raw/bridge_data_raw.csv` and writes `bridge_train.csv` and `bridge_test.csv` to `data/processed/`. The script validates the raw, cleaned, and training data and stops with an error if a check fails.
+
+```bash
+docker compose run --rm analysis-env uv run python scripts/clean_validate_split.py --raw-data data/raw/bridge_data_raw.csv --data-to data/processed --seed 522
+```
+# TODO How to run EDA script
+
+# TODO How to run model script
 ```bash
 docker compose run --rm analysis-env uv run quarto render src/bridge_health_report.qmd
 ```
