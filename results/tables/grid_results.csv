@@ -1,0 +1,4 @@
+Model,Mean train F1,Mean validation F1
+Baseline (most frequent),0.0,0.0
+Logistic Regression,0.49,0.47
+RBF SVC,0.63,0.51
