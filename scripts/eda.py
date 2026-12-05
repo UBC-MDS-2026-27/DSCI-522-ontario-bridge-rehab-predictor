@@ -9,7 +9,7 @@ import pandas as pd
 
 @click.command()
 @click.option(
-    "--input-path",
+    "--training-data",
     type=click.Path(exists=True, dir_okay=False),
     required=True,
     help="Path to the processed training dataset.",
@@ -26,9 +26,9 @@ import pandas as pd
     required=True,
     help="Directory to save EDA figures.",
 )
-def main(input_path, output_dir_tables, output_dir_figures):
+def main(training_data, output_dir_tables, output_dir_figures):
     """Generate and save exploratory data analysis outputs."""
-    train_df = pd.read_csv(input_path)
+    train_df = pd.read_csv(training_data)
     output_dir_tables = Path(output_dir_tables)
     output_dir_tables.mkdir(parents=True, exist_ok=True)
     output_dir_figures = Path(output_dir_figures)
