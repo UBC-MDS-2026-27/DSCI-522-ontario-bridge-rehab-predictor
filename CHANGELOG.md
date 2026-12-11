@@ -16,7 +16,10 @@ No grading deductions were received for Milestone 2.
 
 ### Peer Review Feedback
 
-<!-- Add completed peer-review fixes here. -->
+- **Peer review (@barrysiu-connect):** `docker compose pull` failed due to an invalid Docker image reference in `docker-compose.yml`.
+  - **Changes:** The image reference was corrected to use a valid SHA tag (`sha-75edd0f`). Verified that `docker compose pull` succeeds and that the analysis container starts successfully with Python 3.14.4.
+  - **Evidence:** [Commit 9405be7](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/commit/9405be7).
+  - **Verified by:** @rshanhluf16.
 
 ### Entry Format
 
