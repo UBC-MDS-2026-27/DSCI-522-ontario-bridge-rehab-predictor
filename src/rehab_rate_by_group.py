@@ -35,13 +35,17 @@ def rehab_rate_by_group(df, group_column, label=None, target_column="rehab_soon"
 
     Examples
     --------
-    >>> import pandas as pd
-    >>> df = pd.DataFrame(
-    ...     {"material": ["Steel", "Steel", "Wood"], "rehab_soon": [1, 0, 1]}
-    ... )
-    >>> rehab_rate_by_group(df, "material", label="Material")
-              Number of bridges  Proportion needing rehabilitation soon
-    Material
-    Steel                     2                                     0.5
-    Wood                      1                                     1.0
+    >>> table = rehab_rate_by_group(df, "material", label="Material")
+    >>> table.to_csv("results/tables/rehab_by_material.csv")
     """
+    if not isinstance(df, pd.DataFrame):
+        raise TypeError("df must be a pandas DataFrame.")
+    for column in (group_column, target_column):
+        if column not in df.columns: 
+            raise KeyError(f"Column `{column}` not found in df.")
+
+    table = df.groupby(group_column)[target_column].agg(["count", "mean"]).round(2)
+    table.index.name = label if label is not None else group_column
+    table.columns = ["Number of bridges", "Proportion needing rehabilitation soon"]
+    return table
+
