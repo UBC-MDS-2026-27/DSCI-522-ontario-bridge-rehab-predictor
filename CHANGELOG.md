@@ -8,7 +8,10 @@ Each entry should include the feedback received, who provided it, what was chang
 
 ### Milestone 1 TA Feedback
 
-<!-- Add completed Milestone 1 feedback fixes here. -->
+- **TA feedback — Teamwork Contract:** The contract lacked a specific role rotation schedule, a default internal deadline, a realistic weekly workload arrangement, and a fair PR reviewer assignment system.
+  - **Changes:** Added a four-week role rotation schedule, a default Friday 6 PM internal deadline, a flexible weekly workload arrangement, and explicit PR reviewer assignments.
+  - **Evidence:** [Revised teamwork contract](TEAMWORK_CONTRACT.md).
+  - **Responsible team member:** @rshanhluf16.
 
 ### Milestone 2 TA Feedback
 
