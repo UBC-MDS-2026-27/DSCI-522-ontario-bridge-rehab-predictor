@@ -40,19 +40,16 @@ def test_label_and_column_names(bridges):
 
 # Checks with only one group, the result is still a valid table, and 1/3 gets rounded to 0.33
 def test_one_group_only_rounds_to_two_decimals():
-    df = pd.DataFrame(
-        {"region": ["North", "North", "North"], "rehab_soon": [1, 0, 0]}
-    )
+    df = pd.DataFrame({"region": ["North", "North", "North"], "rehab_soon": [1, 0, 0]})
     result = rehab_rate_by_group(df, "region")
     assert len(result) == 1
     assert result.loc["North", "Proportion needing rehabilitation soon"] == 0.33
 
 
-# Errors 
+# Errors
 
 
 # Checks passing something that isn't a DataFrame stops the function with `TypeError`
 def test_not_a_data_frame_raises_error():
     with pytest.raises(TypeError, match="DataFrame"):
         rehab_rate_by_group({"material": ["Steel"]}, "material")
-        

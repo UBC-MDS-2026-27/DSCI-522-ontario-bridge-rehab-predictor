@@ -7,6 +7,7 @@ import click
 import pandas as pd
 import os
 import sys
+
 sys.path.append(os.path.join(os.path.dirname(__file__), ".."))
 from src.rehab_rate_by_group import rehab_rate_by_group
 
@@ -75,7 +76,7 @@ def main(training_data, output_dir_tables, output_dir_figures):
 
     table_5 = rehab_rate_by_group(train_df, "region", label="Region")
     table_5.to_csv(output_dir_tables / "rehab_by_region.csv")
-    
+
     # Figure 1: Bridge age by rehabilitation status
     age_plot = (
         alt.Chart(train_df)

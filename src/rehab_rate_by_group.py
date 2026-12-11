@@ -41,11 +41,10 @@ def rehab_rate_by_group(df, group_column, label=None, target_column="rehab_soon"
     if not isinstance(df, pd.DataFrame):
         raise TypeError("df must be a pandas DataFrame.")
     for column in (group_column, target_column):
-        if column not in df.columns: 
+        if column not in df.columns:
             raise KeyError(f"Column `{column}` not found in df.")
 
     table = df.groupby(group_column)[target_column].agg(["count", "mean"]).round(2)
     table.index.name = label if label is not None else group_column
     table.columns = ["Number of bridges", "Proportion needing rehabilitation soon"]
     return table
-
