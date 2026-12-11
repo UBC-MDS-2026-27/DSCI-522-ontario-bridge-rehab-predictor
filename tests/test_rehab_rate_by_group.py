@@ -55,3 +55,4 @@ def test_one_group_only_rounds_to_two_decimals():
 def test_not_a_data_frame_raises_error():
     with pytest.raises(TypeError, match="DataFrame"):
         rehab_rate_by_group({"material": ["Steel"]}, "material")
+        
