@@ -73,8 +73,25 @@ def main(training_data, output_dir_tables, output_dir_figures):
     table_3.to_csv(output_dir_tables / "rehab_by_material.csv")
 
     # Table 4: Rehabilitation by structure type
+    # Types with fewer than
+    # MIN_BRIDGES_PER_TYPE bridges are grouped into one "Other" row.
+    MIN_BRIDGES_PER_TYPE = 20
+    type_counts = train_df["structure_type"].value_counts()
+    rare_types = type_counts[type_counts < MIN_BRIDGES_PER_TYPE].index
+    other_label = f"Other (fewer than {MIN_BRIDGES_PER_TYPE} bridges each)"
+    structure_grouped = train_df["structure_type"].where(
+        ~train_df["structure_type"].isin(rare_types), other_label
+    )
+
     table_4 = (
-        train_df.groupby("structure_type")["rehab_soon"].agg(["count", "mean"]).round(2)
+        train_df.groupby(structure_grouped)["rehab_soon"]
+        .agg(["count", "mean"])
+        .round(2)
+        .sort_values("count", ascending=False)
+    )
+    
+    table_4 = pd.concat(
+        [table_4.drop(index=other_label), table_4.loc[[other_label]]]
     )
 
     table_4.index.name = "Structure type"
