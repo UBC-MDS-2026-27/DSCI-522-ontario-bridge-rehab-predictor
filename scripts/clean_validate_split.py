@@ -21,7 +21,8 @@ https://ubc-dsci.github.io/reproducible-and-trustworthy-workflows-for-data-scien
 """
 
 import os
-import re
+import sys
+from pathlib import Path
 import warnings
 
 
@@ -30,7 +31,9 @@ import numpy as np
 import pandas as pd
 import pandera.pandas as pa
 from sklearn.model_selection import train_test_split
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
+from src.extract_span_summary import extract_span_summary
 RENAME_MAP = {
     "ID (SITE Ndeg)": "site_id",
     "STRUCTURE NAME": "structure_name",
@@ -158,41 +161,6 @@ MAX_FEATURE_CORRELATION = 0.95
 
 SIZE_FEATURES = ["length_m", "span_total_m", "span_max_m", "span_mean_m"]
 MAX_SIZE_CORRELATION = 0.999
-
-
-def extract_span_summary(val):
-    """Helper function to parse span details into total, count, max, mean, and std span."""
-
-    txt = str(val).strip()
-    t_match = re.search(r"Total\s*=\s*([+-]?\d+(?:\.\d+)?)", txt, re.IGNORECASE)
-    spans = [
-        float(m.group(2))
-        for m in re.finditer(r"\(\s*(\d+)\s*\)\s*=\s*([+-]?\d+(?:\.\d+)?)", txt)
-    ]
-
-    if spans:
-        arr = np.array(spans, dtype=float)
-        total_val = (
-            float(t_match.group(1))
-            if t_match and float(t_match.group(1)) > 0
-            else float(arr.sum())
-        )
-        return pd.Series(
-            [
-                total_val,
-                float(len(arr)),
-                float(arr.max()),
-                float(arr.mean()),
-                float(arr.std(ddof=0)),
-            ]
-        )
-
-    try:
-        num = float(txt.rstrip("mM "))
-        return pd.Series([num, 1.0, num, num, 0.0])
-    except ValueError:
-        total_val = float(t_match.group(1)) if t_match else np.nan
-        return pd.Series([total_val, 0.0, np.nan, np.nan, np.nan])
 
 
 @click.command()
