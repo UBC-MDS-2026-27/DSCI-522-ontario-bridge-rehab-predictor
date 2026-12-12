@@ -16,8 +16,12 @@ def extract_span_summary(val):
     -------
     pandas.Series
         Five values in the following order:
-        total span length, span count, maximum span length,
-        mean span length, and population standard deviation.
+        - Total span length: combined length of all bridge spans.
+        - Span count: number of individual spans identified.
+        - Maximum span length: length of the longest span.
+        - Mean span length: average length of individual spans.
+        - Population standard deviation: variation in span lengths,
+          calculated with ddof=0.
 
         Missing or unparseable inputs return missing summary values
         and a span count of zero. An explicit total is retained
