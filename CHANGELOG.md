@@ -17,6 +17,10 @@ Each entry should include the feedback received, who provided it, what was chang
 
 No grading deductions were received for Milestone 2.
 
+- **TA feedback — Week 2 oral check-in:** Git needed to be listed as a dependency for Windows users.
+  - **Changes:** Updated the README to include Git in the setup requirements.
+  - **Evidence:** [PR #71](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/71).
+
 ### Peer Review Feedback
 
 <!-- Add completed peer-review fixes here. -->
