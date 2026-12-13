@@ -127,14 +127,12 @@ characteristics
 rehab_by_material
 ```
 
-
 ```{python}
 #| label: tbl-structure
-#| tbl-cap: "Number of bridges and proportion needing rehabilitation soon in the training data, by structure type."
+#| tbl-cap: "Number of bridges and proportion needing rehabilitation soon in the training data, by structure type. Types with fewer than 20 bridges are combined into one row."
 
 rehab_by_structure
 ```
-
 
 ```{python}
 #| label: tbl-region
