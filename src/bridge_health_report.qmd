@@ -50,29 +50,49 @@ The F1 score was used to evaluate the models instead of accuracy. Because only a
 
 The Python programming language [@vanrossum2009] and the following Python packages were used to perform the analysis: requests [@reitz2011], re [@vanrossum2009], NumPy [@harris2020], pandas [@mckinney2010], Altair [@vanderplas2018] and scikit-learn [@pedregosa2011]. The code used to perform the analysis and create this report can be found here: <https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/tree/main>.
 
-Table 1: Number and proportion of bridges in the training data that need rehabilitation soon (BCI below 70).
+
 ```{python}
-pd.read_csv("../results/tables/class_balance.csv", index_col=0)
+#| label: tbl-class-balance
+#| tbl-cap: "Number and proportion of bridges in the training data that need rehabilitation soon (BCI below 70)."
+
+class_balance = pd.read_csv("../results/tables/class_balance.csv", index_col=0)
+class_balance
 ```
 
-Table 2: Average age, years since last major rehab, and size of bridges in the training data, by whether they need rehabilitation soon.
+
 ```{python}
-pd.read_csv("../results/tables/bridge_characteristics.csv", index_col=0)
+#| label: tbl-characteristics
+#| tbl-cap: "Average age, years since last major rehab, and size of bridges in the training data, by whether they need rehabilitation soon."
+
+characteristics = pd.read_csv("../results/tables/bridge_characteristics.csv", index_col=0)
+characteristics
 ```
 
-Table 3: Number of bridges and proportion needing rehabilitation soon in the training data, by material.
+
 ```{python}
-pd.read_csv("../results/tables/rehab_by_material.csv", index_col=0)
+#| label: tbl-material
+#| tbl-cap: "Number of bridges and proportion needing rehabilitation soon in the training data, by material."
+
+rehab_by_material = pd.read_csv("../results/tables/rehab_by_material.csv", index_col=0)
+rehab_by_material
 ```
 
-Table 4: Number of bridges and proportion needing rehabilitation soon in the training data, by structure type.
+
 ```{python}
-pd.read_csv("../results/tables/rehab_by_structure.csv", index_col=0)
+#| label: tbl-structure
+#| tbl-cap: "Number of bridges and proportion needing rehabilitation soon in the training data, by structure type."
+
+rehab_by_structure = pd.read_csv("../results/tables/rehab_by_structure.csv", index_col=0)
+rehab_by_structure
 ```
 
-Table 5: Number of bridges and proportion needing rehabilitation soon in the training data, by region.
+
 ```{python}
-pd.read_csv("../results/tables/rehab_by_region.csv", index_col=0)
+#| label: tbl-region
+#| tbl-cap: "Number of bridges and proportion needing rehabilitation soon in the training data, by region."
+
+rehab_by_region = pd.read_csv("../results/tables/rehab_by_region.csv", index_col=0)
+rehab_by_region
 ```
 
 ![Distribution of Ontario bridge age by rehabilitation need in the training data.](../results/figures/bridge_age.png){#fig-age width=80%}
@@ -103,26 +123,35 @@ Finally, Figure 4 shows that BCI values were concentrated primarily above the re
 
 Three classification models were evaluated using five-fold cross-validation: a most-frequent baseline, logistic regression, and a radial basis function support vector classifier (RBF SVC). The RBF SVC achieved the highest mean validation F1 score (0.51), compared with 0.47 for logistic regression and 0 for the baseline (Table 6). Its best settings used balanced class weights, C = 1 and gamma = 0.1.
 
-Table 6: Mean training and validation F1 scores from five-fold cross-validation for each model, using the best hyperparameter settings found by grid search.
 
 ```{python}
-pd.read_csv("../results/tables/grid_results.csv", index_col=0)
+#| label: tbl-cv-scores
+#| tbl-cap: "Mean training and validation F1 scores from five-fold cross-validation for each model, using the best hyperparameter settings found by grid search."
+
+cv_scores = pd.read_csv("../results/tables/grid_results.csv", index_col=0)
+cv_scores
 ```
 
 The selected RBF SVC achieved an F1 score of 0.52, recall of 0.82, precision of 0.38, and accuracy of 0.83 on the held-out test set (Table 7).
 
-Table 7: Performance of the final RBF SVC model on the test set.
 
 ```{python}
-pd.read_csv("../results/tables/test_scores.csv", index_col=0)
+#| label: tbl-test-scores
+#| tbl-cap: "Performance of the final RBF SVC model on the test set."
+
+test_scores = pd.read_csv("../results/tables/test_scores.csv", index_col=0)
+test_scores
 ```
 
 The confusion matrix (Table 8) showed that the model correctly identified 80 bridges requiring rehabilitation and 662 bridges not requiring rehabilitation. However, it missed 18 bridges requiring rehabilitation and incorrectly flagged 129 bridges that did not require rehabilitation.
 
-Table 8: Confusion matrix of the final model's predictions on the test set. Rows show whether a bridge actually needs rehabilitation soon; columns show the model's prediction.
 
 ```{python}
-pd.read_csv("../results/tables/confusion_matrix.csv", index_col=0)
+#| label: tbl-confusion
+#| tbl-cap: "Confusion matrix of the final model's predictions on the test set. Rows show whether a bridge actually needs rehabilitation soon; columns show the model's prediction."
+
+confusion = pd.read_csv("../results/tables/confusion_matrix.csv", index_col=0)
+confusion
 ```
 
 These results suggest that the model identifies most bridges requiring rehabilitation, although its relatively low precision indicates a substantial number of false-positive predictions.
