@@ -69,6 +69,8 @@ n_false_negatives = int(confusion.loc["Actually needs rehab: Yes", "Predicted: N
 n_true_positives = int(confusion.loc["Actually needs rehab: Yes", "Predicted: Yes"])
 n_test_yes = n_true_positives + n_false_negatives
 pct_false_positives = n_false_positives / (n_true_negatives + n_false_positives)
+# accuracy of always predicting "no rehabilitation" on the test set
+baseline_accuracy = (n_true_negatives + n_false_positives) / n_test
 ```
 
 
@@ -179,7 +181,7 @@ Three classification models were evaluated using five-fold cross-validation: a m
 cv_scores
 ```
 
-The selected RBF SVC achieved an F1 score of `{python} f"{test_f1:.2f}"`, recall of `{python} f"{test_recall:.2f}"`, precision of `{python} f"{test_precision:.2f}"`, and accuracy of `{python} f"{test_accuracy:.2f}"` on the held-out test set (@tbl-test-scores).
+The selected RBF SVC achieved an F1 score of `{python} f"{test_f1:.2f}"`, recall of `{python} f"{test_recall:.2f}"`, precision of `{python} f"{test_precision:.2f}"`, and accuracy of `{python} f"{test_accuracy:.2f}"` on the held-out test set (@tbl-test-scores). Note that a baseline that always predicts "no rehabilitation" would reach a higher accuracy (`{python} f"{baseline_accuracy:.2f}"`), because most bridges do not need rehabilitation, which is why we judged the models by F1 rather than accuracy.
 
 
 ```{python}
