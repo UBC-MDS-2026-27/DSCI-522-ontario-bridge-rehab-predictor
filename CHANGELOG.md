@@ -37,7 +37,7 @@ No grading deductions were received for Milestone 2.
 
 - **Peer review (@muhighmin):** The `--columns-to-drop` flag in README step 5 appears to do nothing, because the transformer already drops unlisted columns.
   - **Changes:** We confirmed that fitting with and without the flag gives identical results, since only the listed features are used. We kept the flag as an explicit safeguard: dropping `current_bci` means the target can never leak into the model, even if it were added to the feature lists by mistake. `county` is dropped because it is often missing and `region` is used instead. Both reasons are now explained in `scripts/model.py` and the README.
-  - **Evidence:** [PR #<number>](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/133), closes #132; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7565477234).
+  - **Evidence:** [PR #133](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/133), closes #132; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7565477234).
 
 ### Entry Format
 
