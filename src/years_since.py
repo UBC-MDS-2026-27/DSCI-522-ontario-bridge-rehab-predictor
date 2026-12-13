@@ -1,3 +1,6 @@
+import pandas as pd
+
+
 def years_since(year, reference_year, fallback_year=None):
     """Count the years from an event to a reference year.
 
@@ -40,4 +43,32 @@ def years_since(year, reference_year, fallback_year=None):
     >>> years_since(last_rehab, 2020, fallback_year=built).tolist()
     [10.0, 30.0, 25.0]
     """
-    pass
+
+    for name, series in [("year", year), ("fallback_year", fallback_year)]:
+        if series is None:
+            continue
+        if not isinstance(series, pd.Series) or not pd.api.types.is_numeric_dtype(
+            series
+        ):
+            raise TypeError(f"`{name}` must be a pandas Series of numbers.")
+
+    if isinstance(reference_year, bool) or not isinstance(reference_year, int):
+        raise TypeError(
+            f"`reference_year` must be a whole number, such as 2020, "
+            f"but got {reference_year!r}."
+        )
+
+    if fallback_year is not None:
+        if not year.index.equals(fallback_year.index):
+            raise ValueError("`year` and `fallback_year` must have the same index.")
+        year = year.fillna(fallback_year)
+
+    too_late = year[year > reference_year]
+    if not too_late.empty:
+        raise ValueError(
+            f"{len(too_late)} year(s) are after the reference year "
+            f"{reference_year} (latest: {too_late.max():.0f}). Check the data "
+            "or the reference year."
+        )
+
+    return reference_year - year
