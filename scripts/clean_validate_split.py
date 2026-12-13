@@ -22,14 +22,19 @@ https://ubc-dsci.github.io/reproducible-and-trustworthy-workflows-for-data-scien
 
 import os
 import re
+import sys
 import warnings
-
+from pathlib import Path
 
 import click
 import numpy as np
 import pandas as pd
 import pandera.pandas as pa
 from sklearn.model_selection import train_test_split
+
+# let the script import the functions in src/ (the repository root is one level up)
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from src.years_since import years_since
 
 RENAME_MAP = {
     "ID (SITE Ndeg)": "site_id",
@@ -56,6 +61,9 @@ RENAME_MAP = {
     "LAST INSPECTION DATE": "last_inspection_date",
     "CURRENT BCI": "current_bci",
 }
+
+# the year the data describes, used to compute age and years since rehab
+DATA_YEAR = 2020
 
 LOW_COUNT_MATERIALS = [
     "Unknown",
@@ -307,13 +315,15 @@ def main(raw_data, data_to, seed):
         LOW_COUNT_MATERIALS, "Other"
     )
 
-    processed_df["age"] = 2020 - processed_df["year_built"]
-    processed_df["years_since_last_rehab_major"] = 2020 - processed_df[
-        "last_major_rehab"
-    ].fillna(processed_df["year_built"])
-    processed_df["years_since_last_rehab_minor"] = 2020 - processed_df[
-        "last_minor_rehab"
-    ].fillna(processed_df["year_built"])
+    # Age and years since the last rehabilitation, counted to the year the
+    # data describes. A bridge never rehabilitated counts from the year built.
+    processed_df["age"] = years_since(processed_df["year_built"], DATA_YEAR)
+    for kind in ["major", "minor"]:
+        processed_df[f"years_since_last_rehab_{kind}"] = years_since(
+            processed_df[f"last_{kind}_rehab"],
+            DATA_YEAR,
+            fallback_year=processed_df["year_built"],
+        )
 
     processed_df = processed_df.drop(columns=DROP_COLUMNS)
 
