@@ -2,3 +2,5 @@ snowflake.log
 .DS_Store
 .venv/
 *_files/
+
+__pycache__/
