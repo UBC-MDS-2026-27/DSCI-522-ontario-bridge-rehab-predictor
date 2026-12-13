@@ -59,9 +59,8 @@ This downloads the raw Ontario Bridge Conditions data (2020) from the Ontario Da
 
 Make only reruns the steps whose input data or scripts have changed. If you run `make all` again without changing anything, it says Nothing to be done for 'all'. If you edit `scripts/eda.py`, for example, it only makes the figure again, then renders and publishes the report.
 
-### 4. Run the analysis and render the report
+### 4. Start from fresh copy
 To delete everything the analysis made (the data, the results and the rendered report), run:
-
 
 ```bash
 docker compose run --rm analysis-env make clean
