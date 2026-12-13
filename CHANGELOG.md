@@ -15,6 +15,9 @@ Each entry should include the feedback received, who provided it, what was chang
   - **Changes:** Added a four-week role rotation schedule, a default Friday 6 PM internal deadline, a flexible weekly workload arrangement, and explicit PR reviewer assignments.
   - **Evidence:** [Revised teamwork contract](TEAMWORK_CONTRACT.md).
   - **Responsible team member:** @rshanhluf16.
+- **TA feedback — Link to Contributing and Code of Conduct:** `README.md` did not provide links to the Code of Conduct.
+  - **Changes:** Link to Code of Conduct to allow contributors to access easier.
+  - **Evidence:**: [PR #139](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/139), closes #114;
 
 ### Milestone 2 TA Feedback
 
