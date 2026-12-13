@@ -39,6 +39,10 @@ No grading deductions were received for Milestone 2.
   - **Changes:** We confirmed that fitting with and without the flag gives identical results, since only the listed features are used. We kept the flag as an explicit safeguard: dropping `current_bci` means the target can never leak into the model, even if it were added to the feature lists by mistake. `county` is dropped because it is often missing and `region` is used instead. Both reasons are now explained in `scripts/model.py` and the README.
   - **Evidence:** [PR #133](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/133), closes #132; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7565477234).
 
+- **Peer review (@harshil2sharma):** Table 6 shows only mean F1 scores; add the standard deviation across folds, since the gap between the models may not be meaningful.
+  - **Changes:** `scripts/model.py` now saves the standard deviation of the validation F1 across the five folds, shown as a new column in Table 6. The Results now note that the gap between the RBF SVC and logistic regression is smaller than this variation, so the RBF SVC is not clearly better, and that logistic regression would be easier to interpret.
+  - **Evidence:** [PR #136](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/136), closes #129; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7593752279).
+
 ### Entry Format
 
 - **Feedback source:** Description of the feedback.
