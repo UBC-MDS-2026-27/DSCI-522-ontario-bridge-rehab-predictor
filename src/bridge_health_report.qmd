@@ -15,7 +15,60 @@ execute:
 
 ```{python}
 import pandas as pd
+
+# the results the scripts saved; the report computes nothing new
+class_balance = pd.read_csv("../results/tables/class_balance.csv", index_col=0)
+characteristics = pd.read_csv("../results/tables/bridge_characteristics.csv", index_col=0)
+rehab_by_material = pd.read_csv("../results/tables/rehab_by_material.csv", index_col=0)
+rehab_by_region = pd.read_csv("../results/tables/rehab_by_region.csv", index_col=0)
+rehab_by_structure = pd.read_csv("../results/tables/rehab_by_structure.csv", index_col=0)
+cv_scores = pd.read_csv("../results/tables/grid_results.csv", index_col=0)
+test_scores = pd.read_csv("../results/tables/test_scores.csv", index_col=0)
+confusion = pd.read_csv("../results/tables/confusion_matrix.csv", index_col=0)
+bridge_train = pd.read_csv("../data/processed/bridge_train.csv")
+bridge_test = pd.read_csv("../data/processed/bridge_test.csv")
+
+# the values we quote in the text
+n_train = len(bridge_train)
+n_test = len(bridge_test)
+n_bridges = n_train + n_test
+n_train_yes = int(class_balance.loc["Yes", "Number of bridges"])
+n_train_no = int(class_balance.loc["No", "Number of bridges"])
+pct_train_yes = n_train_yes / n_train
+pct_train_no = n_train_no / n_train
+
+age_yes = characteristics.loc["Yes", "Age (years)"]
+age_no = characteristics.loc["No", "Age (years)"]
+rehab_years_yes = characteristics.loc["Yes", "Years since last major rehab"]
+rehab_years_no = characteristics.loc["No", "Years since last major rehab"]
+length_yes = characteristics.loc["Yes", "Length (m)"]
+length_no = characteristics.loc["No", "Length (m)"]
+
+rate = "Proportion needing rehabilitation soon"
+mat_concrete = rehab_by_material.loc["Reinforced Cast-In-Place Concrete", rate]
+mat_steel = rehab_by_material.loc["Steel", rate]
+mat_weathering = rehab_by_material.loc["Weathering Steel", rate]
+reg_northwestern = rehab_by_region.loc["Northwestern", rate]
+reg_eastern = rehab_by_region.loc["Eastern", rate]
+reg_central = rehab_by_region.loc["Central", rate]
+
+cv_svc = cv_scores.loc["RBF SVC", "Mean validation F1"]
+cv_logreg = cv_scores.loc["Logistic Regression", "Mean validation F1"]
+cv_baseline = cv_scores.loc["Baseline (most frequent)", "Mean validation F1"]
+
+test_f1 = test_scores.loc["Test set", "F1"]
+test_recall = test_scores.loc["Test set", "Recall"]
+test_precision = test_scores.loc["Test set", "Precision"]
+test_accuracy = test_scores.loc["Test set", "Accuracy"]
+
+n_true_negatives = int(confusion.loc["Actually needs rehab: No", "Predicted: No"])
+n_false_positives = int(confusion.loc["Actually needs rehab: No", "Predicted: Yes"])
+n_false_negatives = int(confusion.loc["Actually needs rehab: Yes", "Predicted: No"])
+n_true_positives = int(confusion.loc["Actually needs rehab: Yes", "Predicted: Yes"])
+n_test_yes = n_true_positives + n_false_negatives
+pct_false_positives = n_false_positives / (n_true_negatives + n_false_positives)
 ```
+
 
 # Summary
 
@@ -55,7 +108,6 @@ The Python programming language [@vanrossum2009] and the following Python packag
 #| label: tbl-class-balance
 #| tbl-cap: "Number and proportion of bridges in the training data that need rehabilitation soon (BCI below 70)."
 
-class_balance = pd.read_csv("../results/tables/class_balance.csv", index_col=0)
 class_balance
 ```
 
@@ -64,7 +116,6 @@ class_balance
 #| label: tbl-characteristics
 #| tbl-cap: "Average age, years since last major rehab, and size of bridges in the training data, by whether they need rehabilitation soon."
 
-characteristics = pd.read_csv("../results/tables/bridge_characteristics.csv", index_col=0)
 characteristics
 ```
 
@@ -73,7 +124,6 @@ characteristics
 #| label: tbl-material
 #| tbl-cap: "Number of bridges and proportion needing rehabilitation soon in the training data, by material."
 
-rehab_by_material = pd.read_csv("../results/tables/rehab_by_material.csv", index_col=0)
 rehab_by_material
 ```
 
@@ -82,7 +132,6 @@ rehab_by_material
 #| label: tbl-structure
 #| tbl-cap: "Number of bridges and proportion needing rehabilitation soon in the training data, by structure type."
 
-rehab_by_structure = pd.read_csv("../results/tables/rehab_by_structure.csv", index_col=0)
 rehab_by_structure
 ```
 
@@ -91,7 +140,6 @@ rehab_by_structure
 #| label: tbl-region
 #| tbl-cap: "Number of bridges and proportion needing rehabilitation soon in the training data, by region."
 
-rehab_by_region = pd.read_csv("../results/tables/rehab_by_region.csv", index_col=0)
 rehab_by_region
 ```
 
@@ -128,7 +176,6 @@ Three classification models were evaluated using five-fold cross-validation: a m
 #| label: tbl-cv-scores
 #| tbl-cap: "Mean training and validation F1 scores from five-fold cross-validation for each model, using the best hyperparameter settings found by grid search."
 
-cv_scores = pd.read_csv("../results/tables/grid_results.csv", index_col=0)
 cv_scores
 ```
 
@@ -139,7 +186,6 @@ The selected RBF SVC achieved an F1 score of 0.52, recall of 0.82, precision of 
 #| label: tbl-test-scores
 #| tbl-cap: "Performance of the final RBF SVC model on the test set."
 
-test_scores = pd.read_csv("../results/tables/test_scores.csv", index_col=0)
 test_scores
 ```
 
@@ -150,7 +196,6 @@ The confusion matrix (@tbl-confusion) showed that the model correctly identified
 #| label: tbl-confusion
 #| tbl-cap: "Confusion matrix of the final model's predictions on the test set. Rows show whether a bridge actually needs rehabilitation soon; columns show the model's prediction."
 
-confusion = pd.read_csv("../results/tables/confusion_matrix.csv", index_col=0)
 confusion
 ```
 
