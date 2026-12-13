@@ -101,7 +101,7 @@ The hyperparameters of logistic regression and the RBF SVC were tuned using grid
 
 The F1 score was used to evaluate the models instead of accuracy. Because only about `{python} f"{pct_train_yes:.0%}"` of bridges need rehabilitation soon, the baseline achieves high accuracy without ever identifying a bridge that needs rehabilitation (a recall of 0). The F1 score balances recall and precision, so it only rewards models that actually find bridges at risk. The RBF SVC had the highest mean cross-validation F1 score (`{python} f"{cv_svc:.2f}"`, compared with `{python} f"{cv_logreg:.2f}"` for logistic regression), with C = 1, gamma = 0.1, and balanced class weights. This final model was evaluated once on the test set.
 
-The Python programming language [@vanrossum2009] and the following Python packages were used to perform the analysis: requests [@reitz2011], re [@vanrossum2009], NumPy [@harris2020], pandas [@mckinney2010], Altair [@vanderplas2018] and scikit-learn [@pedregosa2011]. The code used to perform the analysis and create this report can be found here: <https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/tree/main>.
+The Python programming language [@vanrossum2009] and the following Python packages were used to perform the analysis: requests [@reitz2011], re [@vanrossum2009], NumPy [@harris2020], pandas [@mckinney2010], pandera [@bantilan2020], click [@click], Altair [@vanderplas2018] and scikit-learn [@pedregosa2011]. The code used to perform the analysis and create this report can be found here: <https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/tree/main>.
 
 
 ```{python}
