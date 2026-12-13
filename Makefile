@@ -28,7 +28,7 @@ data/raw/bridge_data_raw.csv : scripts/download_data.py
 # 2. Validate the raw data, and split it into a training set and a test set.
 # One command makes both files, so both are targets.
 data/processed/bridge_train.csv data/processed/bridge_test.csv &: \
-		data/raw/bridge_data_raw.csv scripts/clean_validate_split.py
+		data/raw/bridge_data_raw.csv scripts/clean_validate_split.py src/years_since.py
 	uv run python scripts/clean_validate_split.py \
 		--raw-data data/raw/bridge_data_raw.csv \
 		--data-to data/processed \
@@ -86,7 +86,10 @@ src/bridge_health_report.html: src/bridge_health_report.qmd \
 		results/figures/bridge_age.png \
 		results/figures/material_rehab.png \
 		results/figures/bridge_length.png \
-		results/figures/bci_distribution.png
+		results/figures/bci_distribution.png \
+		src/references.bib \
+		data/processed/bridge_train.csv \
+		data/processed/bridge_test.csv
 	uv run quarto render src/bridge_health_report.qmd
 
 # 7. Publish the report on GitHub Pages, which serves the docs/ folder:
