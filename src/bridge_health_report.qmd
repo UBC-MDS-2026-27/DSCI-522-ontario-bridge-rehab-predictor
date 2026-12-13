@@ -60,7 +60,7 @@ Table 3: Number of bridges and proportion needing rehabilitation soon in the tra
 pd.read_csv("../results/tables/rehab_by_material.csv", index_col=0)
 ```
 
-Table 4: Number of bridges and proportion needing rehabilitation soon in the training data, by structure type.
+Table 4: Number of bridges and proportion needing rehabilitation soon in the training data, by structure type. Types with fewer than 20 bridges are combined into one row.
 ```{python}
 pd.read_csv("../results/tables/rehab_by_structure.csv", index_col=0)
 ```
