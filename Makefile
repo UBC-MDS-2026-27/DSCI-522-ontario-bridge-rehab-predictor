@@ -86,7 +86,10 @@ src/bridge_health_report.html: src/bridge_health_report.qmd \
 		results/figures/bridge_age.png \
 		results/figures/material_rehab.png \
 		results/figures/bridge_length.png \
-		results/figures/bci_distribution.png
+		results/figures/bci_distribution.png \
+		src/references.bib \
+		data/processed/bridge_train.csv \
+		data/processed/bridge_test.csv
 	uv run quarto render src/bridge_health_report.qmd
 
 # 7. Publish the report on GitHub Pages, which serves the docs/ folder:
