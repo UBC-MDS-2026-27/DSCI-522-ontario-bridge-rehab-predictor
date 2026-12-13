@@ -71,6 +71,8 @@ Fit the classifier on the training data:
 ```bash
 docker compose run --rm analysis-env uv run python scripts/model.py --training-data data/processed/bridge_train.csv --columns-to-drop current_bci,county --model-to results/models --table-to results/tables
 ```
+`--columns-to-drop` removes columns before fitting: `current_bci`, because the target is calculated from it (so it can never leak into the model), and `county`, because it is often missing and `region` is used instead.
+
 Evaluate the classifier on the test data:
 ```bash
 docker compose run --rm analysis-env uv run python scripts/evaluate_model.py --test-data data/processed/bridge_test.csv --model-from results/models/bridge_classifier.pickle --table-to results/tables
