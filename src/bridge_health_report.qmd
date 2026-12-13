@@ -6,6 +6,11 @@ jupyter: python3
 format:
   html:
     embed-resources: true
+    toc: true
+    toc-depth: 3
+bibliography: references.bib
+execute:
+  echo: false
 ---
 
 ```{python}
