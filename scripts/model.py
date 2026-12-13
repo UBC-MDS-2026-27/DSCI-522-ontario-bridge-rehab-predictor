@@ -134,6 +134,7 @@ def main(training_data, columns_to_drop, model_to, table_to):
                 "Model": name,
                 "Mean train F1": search.cv_results_["mean_train_score"][best],
                 "Mean validation F1": search.cv_results_["mean_test_score"][best],
+                "SD validation F1": search.cv_results_["std_test_score"][best],
                 "Best settings": search.best_params_,
             }
         )
