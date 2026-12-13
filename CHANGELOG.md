@@ -8,11 +8,18 @@ Each entry should include the feedback received, who provided it, what was chang
 
 ### Milestone 1 TA Feedback
 
-<!-- Add completed Milestone 1 feedback fixes here. -->
+- **TA feedback — Teamwork Contract:** The contract lacked a specific role rotation schedule, a default internal deadline, a realistic weekly workload arrangement, and a fair PR reviewer assignment system.
+  - **Changes:** Added a four-week role rotation schedule, a default Friday 6 PM internal deadline, a flexible weekly workload arrangement, and explicit PR reviewer assignments.
+  - **Evidence:** [Revised teamwork contract](TEAMWORK_CONTRACT.md).
+  - **Responsible team member:** @rshanhluf16.
 
 ### Milestone 2 TA Feedback
 
 No grading deductions were received for Milestone 2.
+
+- **TA feedback — Week 2 oral check-in:** Git needed to be listed as a dependency for Windows users.
+  - **Changes:** Updated the README to include Git in the setup requirements.
+  - **Evidence:** [PR #71](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/71).
 
 ### Peer Review Feedback
 
