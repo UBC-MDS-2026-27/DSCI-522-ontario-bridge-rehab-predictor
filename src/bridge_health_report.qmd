@@ -55,6 +55,8 @@ reg_central = rehab_by_region.loc["Central", rate]
 cv_svc = cv_scores.loc["RBF SVC", "Mean validation F1"]
 cv_logreg = cv_scores.loc["Logistic Regression", "Mean validation F1"]
 cv_baseline = cv_scores.loc["Baseline (most frequent)", "Mean validation F1"]
+cv_svc_sd = cv_scores.loc["RBF SVC", "SD validation F1"]
+cv_logreg_sd = cv_scores.loc["Logistic Regression", "SD validation F1"]
 
 test_f1 = test_scores.loc["Test set", "F1"]
 test_recall = test_scores.loc["Test set", "Recall"]
@@ -103,7 +105,7 @@ The hyperparameters of logistic regression and the RBF SVC were tuned using grid
 
 The F1 score was used to evaluate the models instead of accuracy. Because only about `{python} f"{pct_train_yes:.0%}"` of bridges need rehabilitation soon, the baseline achieves high accuracy without ever identifying a bridge that needs rehabilitation (a recall of 0). The F1 score balances recall and precision, so it only rewards models that actually find bridges at risk. The RBF SVC had the highest mean cross-validation F1 score (`{python} f"{cv_svc:.2f}"`, compared with `{python} f"{cv_logreg:.2f}"` for logistic regression), with C = 1, gamma = 0.1, and balanced class weights. This final model was evaluated once on the test set.
 
-The Python programming language [@vanrossum2009] and the following Python packages were used to perform the analysis: requests [@reitz2011], re [@vanrossum2009], NumPy [@harris2020], pandas [@mckinney2010], Altair [@vanderplas2018] and scikit-learn [@pedregosa2011]. The code used to perform the analysis and create this report can be found here: <https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/tree/main>.
+The Python programming language [@vanrossum2009] and the following Python packages were used to perform the analysis: requests [@reitz2011], re [@vanrossum2009], NumPy [@harris2020], pandas [@mckinney2010], pandera [@bantilan2020], click [@click], Altair [@vanderplas2018] and scikit-learn [@pedregosa2011]. The code used to perform the analysis and create this report can be found here: <https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/tree/main>.
 
 
 ```{python}
@@ -169,12 +171,12 @@ Finally, @fig-bci shows that BCI values were concentrated primarily above the re
 
 ## Model Performance
 
-Three classification models were evaluated using five-fold cross-validation: a most-frequent baseline, logistic regression, and a radial basis function support vector classifier (RBF SVC). The RBF SVC achieved the highest mean validation F1 score (`{python} f"{cv_svc:.2f}"`), compared with `{python} f"{cv_logreg:.2f}"` for logistic regression and `{python} f"{cv_baseline:.0f}"` for the baseline (@tbl-cv-scores). Its best settings used balanced class weights, C = 1 and gamma = 0.1.
+Three classification models were evaluated using five-fold cross-validation: a most-frequent baseline, logistic regression, and a radial basis function support vector classifier (RBF SVC). The RBF SVC achieved the highest mean validation F1 score (`{python} f"{cv_svc:.2f}"`), compared with `{python} f"{cv_logreg:.2f}"` for logistic regression and `{python} f"{cv_baseline:.0f}"` for the baseline (@tbl-cv-scores). However, the difference between the two models (`{python} f"{cv_svc - cv_logreg:.2f}"`) is smaller than the variation in validation F1 across folds (standard deviation `{python} f"{cv_svc_sd:.2f}"` for the RBF SVC and `{python} f"{cv_logreg_sd:.2f}"` for logistic regression), so the RBF SVC is not clearly better than logistic regression. Its best settings used balanced class weights, C = 1 and gamma = 0.1.
 
 
 ```{python}
 #| label: tbl-cv-scores
-#| tbl-cap: "Mean training and validation F1 scores from five-fold cross-validation for each model, using the best hyperparameter settings found by grid search."
+#| tbl-cap: "Mean training and validation F1 scores from five-fold cross-validation for each model, using the best hyperparameter settings found by grid search, with the standard deviation (SD) of the validation F1 across the five folds."
 
 cv_scores
 ```

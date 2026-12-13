@@ -43,6 +43,14 @@ No grading deductions were received for Milestone 2.
   - **Changes:** The Methods already explained why F1 is used instead of accuracy. The Results now also state that a baseline always predicting "no rehabilitation" would reach a higher test accuracy than our model, which is why the models are judged by F1.
   - **Evidence:** [PR #137](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/137), closes #130; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7565477234).
 
+- **Peer review (@muhighmin):** The software list in the report's Methods omits pandera and click, which our scripts use.
+  - **Changes:** Added pandera and click to the software list in the Methods, with citations in `references.bib`.
+  - **Evidence:** [PR #135](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/135), closes #131; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7565477234).
+
+- **Peer review (@harshil2sharma):** Table 6 shows only mean F1 scores; add the standard deviation across folds, since the gap between the models may not be meaningful.
+  - **Changes:** `scripts/model.py` now saves the standard deviation of the validation F1 across the five folds, shown as a new column in Table 6. The Results now note that the gap between the RBF SVC and logistic regression is smaller than this variation, so the RBF SVC is not clearly better, and that logistic regression would be easier to interpret.
+  - **Evidence:** [PR #136](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/136), closes #129; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7593752279).
+
 ### Entry Format
 
 - **Feedback source:** Description of the feedback.
