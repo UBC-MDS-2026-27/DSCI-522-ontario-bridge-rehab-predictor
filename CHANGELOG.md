@@ -39,6 +39,10 @@ No grading deductions were received for Milestone 2.
   - **Changes:** We confirmed that fitting with and without the flag gives identical results, since only the listed features are used. We kept the flag as an explicit safeguard: dropping `current_bci` means the target can never leak into the model, even if it were added to the feature lists by mistake. `county` is dropped because it is often missing and `region` is used instead. Both reasons are now explained in `scripts/model.py` and the README.
   - **Evidence:** [PR #133](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/133), closes #132; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7565477234).
 
+- **Peer review (@muhighmin):** The software list in the report's Methods omits pandera and click, which our scripts use.
+  - **Changes:** Added pandera and click to the software list in the Methods, with citations in `references.bib`.
+  - **Evidence:** [PR #135](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/135), closes #131; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7565477234).
+
 ### Entry Format
 
 - **Feedback source:** Description of the feedback.
