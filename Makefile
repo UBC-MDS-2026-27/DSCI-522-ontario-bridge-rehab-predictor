@@ -45,7 +45,10 @@ results/figures/bridge_age.png \
 results/figures/material_rehab.png \
 results/figures/bridge_length.png \
 results/figures/bci_distribution.png &: \
-		data/processed/bridge_train.csv scripts/eda.py src/rehab_rate_by_group.py
+		data/processed/bridge_train.csv scripts/eda.py src/rehab_rate_by_group.py \
+		src/validate_dataframe.py \
+		src/build_class_balance_table.py \
+		src/build_characteristics_table.py
 	uv run python scripts/eda.py \
 		--training-data data/processed/bridge_train.csv \
 		--output-dir-tables results/tables \
