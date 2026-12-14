@@ -57,6 +57,10 @@ No grading deductions were received for Milestone 2.
   - **Changes:** `scripts/model.py` now saves the standard deviation of the validation F1 across the five folds, shown as a new column in Table 6. The Results now note that the gap between the RBF SVC and logistic regression is smaller than this variation, so the RBF SVC is not clearly better, and that logistic regression would be easier to interpret.
   - **Evidence:** [PR #136](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/136), closes #129; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7593752279).
 
+  - **Peer review (@barrysiu-connect):** Replace Table 5 with a visual representation to make regional rehabilitation proportions easier to interpret.
+  - **Changes:** Replaced Table 5 with a bar chart of the proportion of bridges needing rehabilitation soon in each region (Figure 5), made in `scripts/eda.py` from the same data. Added axis labels, a caption, and a cross-reference in the report, and updated the Methods to describe it.
+  - **Evidence:** [PR #144](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/144), closes #112; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7534769793).
+
 ### Entry Format
 
 - **Feedback source:** Description of the feedback.
