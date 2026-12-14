@@ -27,7 +27,7 @@ No grading deductions were received for Milestone 2.
 ### Milestone 3 TA Feedback
 
 - **TA feedback — Week 3 scripts:** `eda.py` is hard to read because of the long main function.
-  - **Changes:** Updated `eda.py` to use helpers in `src/build_characterics_table.py` and `src/build_class_balance_table.py`
+  - **Changes:** Updated `eda.py` to use helpers in `src/build_characteristics_table.py` and `src/build_class_balance_table.py`
   - **Evidence:** [PR #141](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/141).
 
 ### Peer Review Feedback
