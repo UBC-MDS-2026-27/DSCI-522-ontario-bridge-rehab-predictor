@@ -51,6 +51,10 @@ No grading deductions were received for Milestone 2.
   - **Changes:** We confirmed that fitting with and without the flag gives identical results, since only the listed features are used. We kept the flag as an explicit safeguard: dropping `current_bci` means the target can never leak into the model, even if it were added to the feature lists by mistake. `county` is dropped because it is often missing and `region` is used instead. Both reasons are now explained in `scripts/model.py` and the README.
   - **Evidence:** [PR #133](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/133), closes #132; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7565477234).
 
+- **Peer review (@barrysiu-connect):** Exclude data files from Github tracking as they are created by the analysis pipeline.
+  - **Changes:** Added `data/` folder to `.gitignore` and removes already tracked files.
+  - **Evidence:** [PR #138](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/138), closes #115; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7534769793).
+
 - **Peer review (@muhighmin):** Table 7 reports accuracy without a baseline, even though always predicting "no rehabilitation" scores higher.
   - **Changes:** The Methods already explained why F1 is used instead of accuracy. The Results now also state that a baseline always predicting "no rehabilitation" would reach a higher test accuracy than our model, which is why the models are judged by F1.
   - **Evidence:** [PR #137](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/137), closes #130; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7565477234).
@@ -67,6 +71,10 @@ No grading deductions were received for Milestone 2.
   - **Changes:** Replaced Table 5 with a bar chart of the proportion of bridges needing rehabilitation soon in each region (Figure 5), made in `scripts/eda.py` from the same data. Added axis labels, a caption, and a cross-reference in the report, and updated the Methods to describe it.
   - **Evidence:** [PR #144](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/144), closes #112; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7534769793).
 
+- **Peer review (@harshil2sharma, point 2):** Improve the handling of missing span details.
+  - **Changes:** Extracted `extract_span_summary()` into a reusable function, corrected missing-value handling, added input validation and five unit tests, improved the docstring, and updated the Makefile dependency. Bridges with missing span details now have a span count of 0 and a missing standard deviation. All 18 tests pass, Black formatting passes, and the full pipeline runs successfully. The rounded CV scores, test scores, and confusion matrix remain unchanged.
+  - **Evidence:** [PR #121](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/121).
+  - **Responsible team member:** @rshanhluf16.
 - **Peer review (@barrysiu-connect):** Present the confusion matrix as a heatmap to improve readability and make the report less table-heavy.
   - **Changes:** No change made. The confusion matrix only has four cells, each labelled with its count, and the Results text states all four values, so a heatmap would add little. To make the report less table-heavy, we replaced Table 5 with a figure instead (see the region chart entry above).
   - **Evidence:** [PR #147](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/147), closes #113; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7534769793).
