@@ -46,7 +46,7 @@ No grading deductions were received for Milestone 2.
   - **Evidence:** [PR #133](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/133), closes #132; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7565477234).
 
 - **Peer review (@barrysiu-connect):** Exclude data files from Github tracking as they are created by the analysis pipeline.
-  - **Changes:** Addded `data/` folder to `.gitignore` and removes already tracked files.
+  - **Changes:** Added `data/` folder to `.gitignore` and removes already tracked files.
   - **Evidence:** [PR #138](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/138), closes #115; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7534769793).
 
 - **Peer review (@muhighmin):** Table 7 reports accuracy without a baseline, even though always predicting "no rehabilitation" scores higher.
