@@ -55,7 +55,7 @@ A `Makefile` runs the whole analysis with one command inside the container:
 docker compose run --rm analysis-env make all
 ```
 
-This downloads the raw Ontario Bridge Conditions data (2020) from the Ontario Data Catalogue (you need an internet connection). Saves the data as `data/raw/bridge_data_raw.csv`, cleans, validates, and splits them into training and test sets, makes the figures and tables, fits and evaluates the classifier, and renders the report to `src/bridge_health_report.html`. Finally publishes the report by copying the files to `docs/`, which Github Pages serves. Because of `--rm`, the container is removed by itself when the command finishes, so there is nothing to stop afterwards.
+This downloads the raw Ontario Bridge Conditions data (2020) from the Ontario Data Catalogue (you need an internet connection). Saves the data as `data/raw/bridge_data_raw.csv`, cleans, validates, and splits them into training and test sets, makes the figures and tables, fits and evaluates the classifier, and renders the report to `src/bridge_health_report.html`. Finally publishes the report by copying the files to `docs/`, which GitHub Pages serves. Because of `--rm`, the container is removed by itself when the command finishes, so there is nothing to stop afterwards.
 
 Make only reruns the steps whose input data or scripts have changed. If you run `make all` again without changing anything, it says `Nothing to be done for 'all'`. If you edit `scripts/eda.py`, for example, it only makes the figure again, then renders and publishes the report.
 
@@ -81,7 +81,7 @@ Want to change the analysis, add a package, or update the published report? See 
 
 ## Dependencies
 - [Docker](https://www.docker.com/)
-- [Git](https://git-scm.com/install/) (on Windows, this includes Git Bash, which you need to run the comands in this README)
+- [Git](https://git-scm.com/install/) (on Windows, this includes Git Bash, which you need to run the commands in this README)
 - The image is built from the [Dockerfile](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/blob/main/Dockerfile) in this repository. It installs Quarto, uv, and Python with the packages listed in [pyproject.toml](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/blob/main/pyproject.toml) (exact versions are locked in [uv.lock](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/blob/main/uv.lock)).
 
 ## AI use statement
