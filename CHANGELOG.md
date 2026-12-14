@@ -15,6 +15,12 @@ Each entry should include the feedback received, who provided it, what was chang
   - **Changes:** Added a four-week role rotation schedule, a default Friday 6 PM internal deadline, a flexible weekly workload arrangement, and explicit PR reviewer assignments.
   - **Evidence:** [Revised teamwork contract](TEAMWORK_CONTRACT.md).
   - **Responsible team member:** @rshanhluf16.
+- **TA feedback — Link to Contributing and Code of Conduct:** `README.md` did not provide links to the Code of Conduct.
+  - **Changes:** Link to Code of Conduct to allow contributors to access easier.
+  - **Evidence:**: [PR #139](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/139), closes #114;
+- **TA, Milestone 1:** Two minor spelling and wording issues in the report.
+  - **Changes:** Corrected "depriciation" to "depreciation" in the Introduction, and reworded "the same Ministry of Transportation's public bridge condition data" to "the same public bridge condition data from the Ministry of Transportation" in the Discussion.
+  - **Evidence:** [PR #145](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/145), closes [#111](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/issues/111).
 
 ### Milestone 2 TA Feedback
 
@@ -42,6 +48,26 @@ No grading deductions were received for Milestone 2.
 - **Peer review (@barrysiu-connect):** Exclude data files from Github tracking as they are created by the analysis pipeline.
   - **Changes:** Addded `data/` folder to `.gitignore` and removes already tracked files.
   - **Evidence:** [PR #138](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/138), closes #115; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7534769793).
+
+- **Peer review (@muhighmin):** Table 7 reports accuracy without a baseline, even though always predicting "no rehabilitation" scores higher.
+  - **Changes:** The Methods already explained why F1 is used instead of accuracy. The Results now also state that a baseline always predicting "no rehabilitation" would reach a higher test accuracy than our model, which is why the models are judged by F1.
+  - **Evidence:** [PR #137](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/137), closes #130; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7565477234).
+
+- **Peer review (@muhighmin):** The software list in the report's Methods omits pandera and click, which our scripts use.
+  - **Changes:** Added pandera and click to the software list in the Methods, with citations in `references.bib`.
+  - **Evidence:** [PR #135](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/135), closes #131; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7565477234).
+
+- **Peer review (@harshil2sharma):** Table 6 shows only mean F1 scores; add the standard deviation across folds, since the gap between the models may not be meaningful.
+  - **Changes:** `scripts/model.py` now saves the standard deviation of the validation F1 across the five folds, shown as a new column in Table 6. The Results now note that the gap between the RBF SVC and logistic regression is smaller than this variation, so the RBF SVC is not clearly better, and that logistic regression would be easier to interpret.
+  - **Evidence:** [PR #136](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/136), closes #129; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7593752279).
+
+- **Peer review (@barrysiu-connect):** Replace Table 5 with a visual representation to make regional rehabilitation proportions easier to interpret.
+  - **Changes:** Replaced Table 5 with a bar chart of the proportion of bridges needing rehabilitation soon in each region (Figure 5), made in `scripts/eda.py` from the same data. Added axis labels, a caption, and a cross-reference in the report, and updated the Methods to describe it.
+  - **Evidence:** [PR #144](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/144), closes #112; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7534769793).
+
+- **Peer review (@barrysiu-connect):** Present the confusion matrix as a heatmap to improve readability and make the report less table-heavy.
+  - **Changes:** No change made. The confusion matrix only has four cells, each labelled with its count, and the Results text states all four values, so a heatmap would add little. To make the report less table-heavy, we replaced Table 5 with a figure instead (see the region chart entry above).
+  - **Evidence:** [PR #147](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/147), closes #113; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7534769793).
 
 ### Entry Format
 

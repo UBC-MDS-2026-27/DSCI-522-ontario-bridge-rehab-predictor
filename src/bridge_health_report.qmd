@@ -55,6 +55,8 @@ reg_central = rehab_by_region.loc["Central", rate]
 cv_svc = cv_scores.loc["RBF SVC", "Mean validation F1"]
 cv_logreg = cv_scores.loc["Logistic Regression", "Mean validation F1"]
 cv_baseline = cv_scores.loc["Baseline (most frequent)", "Mean validation F1"]
+cv_svc_sd = cv_scores.loc["RBF SVC", "SD validation F1"]
+cv_logreg_sd = cv_scores.loc["Logistic Regression", "SD validation F1"]
 
 test_f1 = test_scores.loc["Test set", "F1"]
 test_recall = test_scores.loc["Test set", "Recall"]
@@ -67,6 +69,8 @@ n_false_negatives = int(confusion.loc["Actually needs rehab: Yes", "Predicted: N
 n_true_positives = int(confusion.loc["Actually needs rehab: Yes", "Predicted: Yes"])
 n_test_yes = n_true_positives + n_false_negatives
 pct_false_positives = n_false_positives / (n_true_negatives + n_false_positives)
+# accuracy of always predicting "no rehabilitation" on the test set
+baseline_accuracy = (n_true_negatives + n_false_positives) / n_test
 ```
 
 
@@ -76,7 +80,7 @@ Here we attempt to build a classification model that predicts whether an Ontario
 
 
 # Introduction
-Across Ontario's provincial highway network, thousands of bridges must be kept in a state of good repair to ensure safe travel and freight mobility, with annual provincial funding for transportation structures rising from $93 million in 2007/08 to $754 million in 2021/22 [@auditor2021]. To monitor structural depriciation, provincial bridges undergo mandatory visual inspections every two years, resulting in a Bridge Condition Index (BCI) score from 0 to 100 [@auditor2021]. Bridges with a BCI of 70 or above are generally considered to be in good condition, whereas scores below 70 fall into fair or poor condition where capital maintenance or rehabilitation is typically scheduled within five years [@auditor2021; @mto2021].
+Across Ontario's provincial highway network, thousands of bridges must be kept in a state of good repair to ensure safe travel and freight mobility, with annual provincial funding for transportation structures rising from $93 million in 2007/08 to $754 million in 2021/22 [@auditor2021]. To monitor structural depreciation, provincial bridges undergo mandatory visual inspections every two years, resulting in a Bridge Condition Index (BCI) score from 0 to 100 [@auditor2021]. Bridges with a BCI of 70 or above are generally considered to be in good condition, whereas scores below 70 fall into fair or poor condition where capital maintenance or rehabilitation is typically scheduled within five years [@auditor2021; @mto2021].
 
 Here we ask if we can use a machine learning algorithm to predict whether an Ontario provincial bridge requires near-term rehabilitation (defined as having a current BCI below 70) versus being in good condition (a current BCI of 70 or above), given its structural, geographic, and historical characteristics. Answering this question is important because traditional visual inspections rely on qualitative assessments of material defects that can be subjective, time-consuming, and constrained by physical access—such as bridge elements located underwater, underground, or high above ground [@auditor2021]. Furthermore, audit reviews have found that inspection quality can vary across inspectors, with recording omissions or unverified time spent on site affecting condition records [@auditor2021]. If a machine learning classifier can reliably flag bridges likely to have a BCI below 70 using structural records, transportation planners could better prioritize on-site engineering inspections and allocate limited budgets before bridge health worsens.
 
@@ -91,7 +95,7 @@ The dataset contains 5,053 structures: 2,993 bridges and 2,060 culverts. Each ro
 The data is downloaded with the script `scripts/download_data.py`. Processed, cleaned, validated, and split with the script `scripts/clean_validate_split.py`. The script keeps only bridges, removing culverts while also removing 31 bridges with no recorded current BCI, leaving `{python} f"{n_bridges:,}"` bridges. Before analysis, the script checks that the data looks the way we expect it by checking: file format, column names and types, missing values, empty rows, duplicate observations, implausible measurements, the target label, and the share of the target labels. After the data is split into training and test data, we check the training data for anomalous correlations between the target and features, and the correlations between the features. If any check fails the analysis will stop with an error.
 
 ## Analysis
-We built classification models to predict whether an Ontario bridge needs rehabilitation soon (BCI < 70) from its age, material, structure type, size, region, and years since its last rehabilitation. Our target variable is 1 if a bridge’s current BCI is below 70 and 0 otherwise. The current BCI itself was excluded from the predictors, since the target is created from it. County was also dropped because it had many different values and many missing values. The data was split, with 70% for training and 30% for testing, stratified by the target so both sets have the same proportion of bridges needing rehabilitation. Exploratory data analysis (EDA) tables were made to summarize the training data and to check whether each predictor differs between bridges that do and do not need rehabilitation. Five EDA tables were made: class balance, averages by rehabilitation status (age, years since last major rehabilitation, width, and length), and the proportion needing rehabilitation by material, structure type, and region (@tbl-class-balance, @tbl-characteristics, @tbl-material, @tbl-structure and @tbl-region). The test set stayed untouched until the final evaluation.
+We built classification models to predict whether an Ontario bridge needs rehabilitation soon (BCI < 70) from its age, material, structure type, size, region, and years since its last rehabilitation. Our target variable is 1 if a bridge’s current BCI is below 70 and 0 otherwise. The current BCI itself was excluded from the predictors, since the target is created from it. County was also dropped because it had many different values and many missing values. The data was split, with 70% for training and 30% for testing, stratified by the target so both sets have the same proportion of bridges needing rehabilitation. Exploratory data analysis (EDA) tables were made to summarize the training data and to check whether each predictor differs between bridges that do and do not need rehabilitation. Four EDA tables were made: class balance, averages by rehabilitation status (age, years since last major rehabilitation, width, and length), and the proportion needing rehabilitation by material and structure type (@tbl-class-balance, @tbl-characteristics, @tbl-material, @tbl-structure). The proportion needing rehabilitation by region is shown as a figure (@fig-region). The test set stayed untouched until the final evaluation.
 
 We compared three models. A dummy classifier that always predicts the most common class was used as the baseline. Logistic regression was used because it is a linear model that is fast and easy to interpret. A support vector classifier (SVC) with a radial basis function (RBF) kernel was used because it is a non-linear model that can capture interactions between features that logistic regression cannot. Comparing a linear and a non-linear model shows whether the extra flexibility of the RBF SVC leads to better results.
 
@@ -101,7 +105,7 @@ The hyperparameters of logistic regression and the RBF SVC were tuned using grid
 
 The F1 score was used to evaluate the models instead of accuracy. Because only about `{python} f"{pct_train_yes:.0%}"` of bridges need rehabilitation soon, the baseline achieves high accuracy without ever identifying a bridge that needs rehabilitation (a recall of 0). The F1 score balances recall and precision, so it only rewards models that actually find bridges at risk. The RBF SVC had the highest mean cross-validation F1 score (`{python} f"{cv_svc:.2f}"`, compared with `{python} f"{cv_logreg:.2f}"` for logistic regression), with C = 1, gamma = 0.1, and balanced class weights. This final model was evaluated once on the test set.
 
-The Python programming language [@vanrossum2009] and the following Python packages were used to perform the analysis: requests [@reitz2011], re [@vanrossum2009], NumPy [@harris2020], pandas [@mckinney2010], Altair [@vanderplas2018] and scikit-learn [@pedregosa2011]. The code used to perform the analysis and create this report can be found here: <https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/tree/main>.
+The Python programming language [@vanrossum2009] and the following Python packages were used to perform the analysis: requests [@reitz2011], re [@vanrossum2009], NumPy [@harris2020], pandas [@mckinney2010], pandera [@bantilan2020], click [@click], Altair [@vanderplas2018] and scikit-learn [@pedregosa2011]. The code used to perform the analysis and create this report can be found here: <https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/tree/main>.
 
 
 ```{python}
@@ -134,13 +138,6 @@ rehab_by_material
 rehab_by_structure
 ```
 
-```{python}
-#| label: tbl-region
-#| tbl-cap: "Number of bridges and proportion needing rehabilitation soon in the training data, by region."
-
-rehab_by_region
-```
-
 ![Distribution of Ontario bridge age by rehabilitation need in the training data.](../results/figures/bridge_age.png){#fig-age width=80%}
 
 ![Percentage of Ontario bridges requiring rehabilitation among the five most common construction materials in the training data.](../results/figures/material_rehab.png){#fig-material width=80%}
@@ -148,6 +145,8 @@ rehab_by_region
 ![Distribution of bridge lengths by rehabilitation status for Ontario bridges up to 300 metres, using training data.](../results/figures/bridge_length.png){#fig-length width=80%}
 
 ![Density distribution of Bridge Condition Index (BCI) for all Ontario bridges in the training data. The dashed line at BCI = 70 indicates the rehabilitation threshold.](../results/figures/bci_distribution.png){#fig-bci width=80%}
+
+![Proportion of Ontario bridges needing rehabilitation soon in each region, in the training data.](../results/figures/region_rehab.png){#fig-region width=80%}
 
 # Results
 
@@ -161,23 +160,23 @@ Rehabilitation rates varied across bridge materials (@tbl-material and @fig-mate
 
 Bridge length also differed between groups. Bridges requiring rehabilitation had a shorter average length (`{python} f"{length_yes:.1f}"` m) than those not requiring rehabilitation (`{python} f"{length_no:.1f}"` m), as shown in @tbl-characteristics. @fig-length further illustrates the distributions of bridge lengths by rehabilitation status.
 
-Regional differences were also observed (@tbl-region). The Northwestern and Eastern regions had the highest proportions requiring rehabilitation (`{python} f"{reg_northwestern:.0%}"` and `{python} f"{reg_eastern:.0%}"`, respectively), compared with `{python} f"{reg_central:.0%}"` in the Central region.
+Regional differences were also observed (@fig-region). The Northwestern and Eastern regions had the highest proportions requiring rehabilitation (`{python} f"{reg_northwestern:.0%}"` and `{python} f"{reg_eastern:.0%}"`, respectively), compared with `{python} f"{reg_central:.0%}"` in the Central region.
 
 Finally, @fig-bci shows that BCI values were concentrated primarily above the rehabilitation threshold of 70, consistent with the class imbalance observed in @tbl-class-balance.
 
 ## Model Performance
 
-Three classification models were evaluated using five-fold cross-validation: a most-frequent baseline, logistic regression, and a radial basis function support vector classifier (RBF SVC). The RBF SVC achieved the highest mean validation F1 score (`{python} f"{cv_svc:.2f}"`), compared with `{python} f"{cv_logreg:.2f}"` for logistic regression and `{python} f"{cv_baseline:.0f}"` for the baseline (@tbl-cv-scores). Its best settings used balanced class weights, C = 1 and gamma = 0.1.
+Three classification models were evaluated using five-fold cross-validation: a most-frequent baseline, logistic regression, and a radial basis function support vector classifier (RBF SVC). The RBF SVC achieved the highest mean validation F1 score (`{python} f"{cv_svc:.2f}"`), compared with `{python} f"{cv_logreg:.2f}"` for logistic regression and `{python} f"{cv_baseline:.0f}"` for the baseline (@tbl-cv-scores). However, the difference between the two models (`{python} f"{cv_svc - cv_logreg:.2f}"`) is smaller than the variation in validation F1 across folds (standard deviation `{python} f"{cv_svc_sd:.2f}"` for the RBF SVC and `{python} f"{cv_logreg_sd:.2f}"` for logistic regression), so the RBF SVC is not clearly better than logistic regression. Its best settings used balanced class weights, C = 1 and gamma = 0.1.
 
 
 ```{python}
 #| label: tbl-cv-scores
-#| tbl-cap: "Mean training and validation F1 scores from five-fold cross-validation for each model, using the best hyperparameter settings found by grid search."
+#| tbl-cap: "Mean training and validation F1 scores from five-fold cross-validation for each model, using the best hyperparameter settings found by grid search, with the standard deviation (SD) of the validation F1 across the five folds."
 
 cv_scores
 ```
 
-The selected RBF SVC achieved an F1 score of `{python} f"{test_f1:.2f}"`, recall of `{python} f"{test_recall:.2f}"`, precision of `{python} f"{test_precision:.2f}"`, and accuracy of `{python} f"{test_accuracy:.2f}"` on the held-out test set (@tbl-test-scores).
+The selected RBF SVC achieved an F1 score of `{python} f"{test_f1:.2f}"`, recall of `{python} f"{test_recall:.2f}"`, precision of `{python} f"{test_precision:.2f}"`, and accuracy of `{python} f"{test_accuracy:.2f}"` on the held-out test set (@tbl-test-scores). Note that a baseline that always predicts "no rehabilitation" would reach a higher accuracy (`{python} f"{baseline_accuracy:.2f}"`), because most bridges do not need rehabilitation, which is why we judged the models by F1 rather than accuracy.
 
 
 ```{python}
@@ -206,7 +205,7 @@ These results suggest a model like this could be used to help prioritize which b
 
 Some of these results were expected. Our EDA showed that bridges needing rehabilitation were older on average and had gone longer since their last major rehabilitation (@tbl-characteristics), suggesting these features hold useful information about bridge condition. The low precision was also expected because the tuned models used balanced class weights, which push the model to flag more bridges in the minority class, which leads to higher recall of bridges needing maintenance at the expense of precision. The overall moderate performance despite some of these clear patterns was surprising. One possible reason is that bridges with a BCI just above or below 70 are hard to classify using structural features alone, and that factors not in our data, such as traffic volume, climate and maintenance history, also affect deterioration.
 
-Several directions could be explored to improve the model. One is to examine the `{python} n_false_negatives` bridges the model missed, which needed rehabilitation but were predicted not to (false negatives, @tbl-confusion). Comparing their age, material, structure type, region and BCI with the bridges the model correctly flagged could show whether the missed bridges share characteristics, such as a BCI just below 70 or a recent major rehabilitation, which would point to specific weaknesses in the model. Since there are only `{python} n_false_negatives` such bridges, any pattern found would be tentative and would need to be confirmed on more data. Looking at the false positives in the same way could also show which features lead the model to flag bridges that do not need rehabilitation. This is supported by previous work on the same Ministry of Transportation’s public bridge condition data, which found that the original attributes were not suitable for reliable classification models of future BCI, and that tuning the attributes was key to improving performance [@martinez2020]. Adding environmental and usage factors not in our data, such as climate and traffic volume, and using each bridge’s condition history to forecast when its BCI is likely to fall below 70, could make the model both more accurate and more useful for planning. Finally, since logistic regression performed almost as well as the RBF SVC with less overfitting, examining its coefficients could show which bridge characteristics, such as age, material or region, most strongly drive deterioration.
+Several directions could be explored to improve the model. One is to examine the `{python} n_false_negatives` bridges the model missed, which needed rehabilitation but were predicted not to (false negatives, @tbl-confusion). Comparing their age, material, structure type, region and BCI with the bridges the model correctly flagged could show whether the missed bridges share characteristics, such as a BCI just below 70 or a recent major rehabilitation, which would point to specific weaknesses in the model. Since there are only `{python} n_false_negatives` such bridges, any pattern found would be tentative and would need to be confirmed on more data. Looking at the false positives in the same way could also show which features lead the model to flag bridges that do not need rehabilitation. This is supported by previous work on the same public bridge condition data from the Ministry of Transportation, which found that the original attributes were not suitable for reliable classification models of future BCI, and that tuning the attributes was key to improving performance [@martinez2020]. Adding environmental and usage factors not in our data, such as climate and traffic volume, and using each bridge’s condition history to forecast when its BCI is likely to fall below 70, could make the model both more accurate and more useful for planning. Finally, since logistic regression performed almost as well as the RBF SVC with less overfitting, examining its coefficients could show which bridge characteristics, such as age, material or region, most strongly drive deterioration.
 
 Our analysis should be read with some assumptions and limitations in mind. We assumed that a BCI below 70 is a meaningful indication of a bridge needing work soon [@auditor2021]. This means bridges either side of 70 are flagged differently even when their BCI is similar. In cleaning, we assumed that the missing rehabilitation year means a bridge was never rehabilitated. The dataset reflects bridge conditions around 2020, and may not represent current conditions. Moreover, the data does not include factors that likely affect bridge conditions including climate and traffic volume. Finally, with only `{python} n_test_yes` bridges needing rehabilitation in the test set, results from a single train/test split are fairly uncertain, and they apply only to the bridges in this dataset, not to culverts or bridges elsewhere. More recent data with these additional factors would be needed to judge whether the model is useful in practice.
 
