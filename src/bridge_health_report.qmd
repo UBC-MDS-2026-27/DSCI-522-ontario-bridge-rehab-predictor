@@ -95,7 +95,7 @@ The dataset contains 5,053 structures: 2,993 bridges and 2,060 culverts. Each ro
 The data is downloaded with the script `scripts/download_data.py`. Processed, cleaned, validated, and split with the script `scripts/clean_validate_split.py`. The script keeps only bridges, removing culverts while also removing 31 bridges with no recorded current BCI, leaving `{python} f"{n_bridges:,}"` bridges. Before analysis, the script checks that the data looks the way we expect it by checking: file format, column names and types, missing values, empty rows, duplicate observations, implausible measurements, the target label, and the share of the target labels. After the data is split into training and test data, we check the training data for anomalous correlations between the target and features, and the correlations between the features. If any check fails the analysis will stop with an error.
 
 ## Analysis
-We built classification models to predict whether an Ontario bridge needs rehabilitation soon (BCI < 70) from its age, material, structure type, size, region, and years since its last rehabilitation. Our target variable is 1 if a bridge’s current BCI is below 70 and 0 otherwise. The current BCI itself was excluded from the predictors, since the target is created from it. County was also dropped because it had many different values and many missing values. The data was split, with 70% for training and 30% for testing, stratified by the target so both sets have the same proportion of bridges needing rehabilitation. Exploratory data analysis (EDA) tables were made to summarize the training data and to check whether each predictor differs between bridges that do and do not need rehabilitation. Five EDA tables were made: class balance, averages by rehabilitation status (age, years since last major rehabilitation, width, and length), and the proportion needing rehabilitation by material, structure type, and region (@tbl-class-balance, @tbl-characteristics, @tbl-material, @tbl-structure and @tbl-region). The test set stayed untouched until the final evaluation.
+We built classification models to predict whether an Ontario bridge needs rehabilitation soon (BCI < 70) from its age, material, structure type, size, region, and years since its last rehabilitation. Our target variable is 1 if a bridge’s current BCI is below 70 and 0 otherwise. The current BCI itself was excluded from the predictors, since the target is created from it. County was also dropped because it had many different values and many missing values. The data was split, with 70% for training and 30% for testing, stratified by the target so both sets have the same proportion of bridges needing rehabilitation. Exploratory data analysis (EDA) tables were made to summarize the training data and to check whether each predictor differs between bridges that do and do not need rehabilitation. Four EDA tables were made: class balance, averages by rehabilitation status (age, years since last major rehabilitation, width, and length), and the proportion needing rehabilitation by material and structure type (@tbl-class-balance, @tbl-characteristics, @tbl-material, @tbl-structure). The proportion needing rehabilitation by region is shown as a figure (@fig-region). The test set stayed untouched until the final evaluation.
 
 We compared three models. A dummy classifier that always predicts the most common class was used as the baseline. Logistic regression was used because it is a linear model that is fast and easy to interpret. A support vector classifier (SVC) with a radial basis function (RBF) kernel was used because it is a non-linear model that can capture interactions between features that logistic regression cannot. Comparing a linear and a non-linear model shows whether the extra flexibility of the RBF SVC leads to better results.
 
@@ -138,13 +138,6 @@ rehab_by_material
 rehab_by_structure
 ```
 
-```{python}
-#| label: tbl-region
-#| tbl-cap: "Number of bridges and proportion needing rehabilitation soon in the training data, by region."
-
-rehab_by_region
-```
-
 ![Distribution of Ontario bridge age by rehabilitation need in the training data.](../results/figures/bridge_age.png){#fig-age width=80%}
 
 ![Percentage of Ontario bridges requiring rehabilitation among the five most common construction materials in the training data.](../results/figures/material_rehab.png){#fig-material width=80%}
@@ -167,7 +160,7 @@ Rehabilitation rates varied across bridge materials (@tbl-material and @fig-mate
 
 Bridge length also differed between groups. Bridges requiring rehabilitation had a shorter average length (`{python} f"{length_yes:.1f}"` m) than those not requiring rehabilitation (`{python} f"{length_no:.1f}"` m), as shown in @tbl-characteristics. @fig-length further illustrates the distributions of bridge lengths by rehabilitation status.
 
-Regional differences were also observed (@tbl-region and @fig-region). The Northwestern and Eastern regions had the highest proportions requiring rehabilitation (`{python} f"{reg_northwestern:.0%}"` and `{python} f"{reg_eastern:.0%}"`, respectively), compared with `{python} f"{reg_central:.0%}"` in the Central region.
+Regional differences were also observed (@fig-region). The Northwestern and Eastern regions had the highest proportions requiring rehabilitation (`{python} f"{reg_northwestern:.0%}"` and `{python} f"{reg_eastern:.0%}"`, respectively), compared with `{python} f"{reg_central:.0%}"` in the Central region.
 
 Finally, @fig-bci shows that BCI values were concentrated primarily above the rehabilitation threshold of 70, consistent with the class imbalance observed in @tbl-class-balance.
 
