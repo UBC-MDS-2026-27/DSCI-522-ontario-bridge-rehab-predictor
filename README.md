@@ -85,7 +85,7 @@ docker compose run --rm analysis-env uv run quarto render src/bridge_health_repo
 The report shows the figures and tables in `results/`, and computes nothing itself. It is written to `src/bridge_health_report.html`, replacing the version in this repository.
 
 ## Contributing
-Want to change the analysis, add a package, or update the published report? See [CONTRIBUTING.md](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/blob/main/CONTRIBUTING.md).
+Want to change the analysis, add a package, or update the published report? See [CONTRIBUTING.md](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/blob/main/CONTRIBUTING.md). Please adhere to our [Code of Conduct](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/blob/main/CODE_OF_CONDUCT.md) when contributing.
 
 ## Dependencies
 - [Docker](https://www.docker.com/)
