@@ -18,6 +18,9 @@ Each entry should include the feedback received, who provided it, what was chang
 - **TA feedback — Link to Contributing and Code of Conduct:** `README.md` did not provide links to the Code of Conduct.
   - **Changes:** Link to Code of Conduct to allow contributors to access easier.
   - **Evidence:**: [PR #139](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/139), closes #114;
+- **TA, Milestone 1:** Two minor spelling and wording issues in the report.
+  - **Changes:** Corrected "depriciation" to "depreciation" in the Introduction, and reworded "the same Ministry of Transportation's public bridge condition data" to "the same public bridge condition data from the Ministry of Transportation" in the Discussion.
+  - **Evidence:** [PR #145](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/145), closes [#111](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/issues/111).
 
 ### Milestone 2 TA Feedback
 
