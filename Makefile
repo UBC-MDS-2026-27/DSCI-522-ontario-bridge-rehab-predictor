@@ -44,7 +44,8 @@ results/tables/rehab_by_region.csv \
 results/figures/bridge_age.png \
 results/figures/material_rehab.png \
 results/figures/bridge_length.png \
-results/figures/bci_distribution.png &: \
+results/figures/bci_distribution.png \
+results/figures/region_rehab.png &: \
 		data/processed/bridge_train.csv scripts/eda.py src/rehab_rate_by_group.py
 	uv run python scripts/eda.py \
 		--training-data data/processed/bridge_train.csv \
@@ -87,6 +88,7 @@ src/bridge_health_report.html: src/bridge_health_report.qmd \
 		results/figures/material_rehab.png \
 		results/figures/bridge_length.png \
 		results/figures/bci_distribution.png \
+		results/figures/region_rehab.png \
 		src/references.bib \
 		data/processed/bridge_train.csv \
 		data/processed/bridge_test.csv
