@@ -57,7 +57,7 @@ No grading deductions were received for Milestone 2.
   - **Changes:** `scripts/model.py` now saves the standard deviation of the validation F1 across the five folds, shown as a new column in Table 6. The Results now note that the gap between the RBF SVC and logistic regression is smaller than this variation, so the RBF SVC is not clearly better, and that logistic regression would be easier to interpret.
   - **Evidence:** [PR #136](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/136), closes #129; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7593752279).
 
-  - **Peer review (@barrysiu-connect):** Replace Table 5 with a visual representation to make regional rehabilitation proportions easier to interpret.
+- **Peer review (@barrysiu-connect):** Replace Table 5 with a visual representation to make regional rehabilitation proportions easier to interpret.
   - **Changes:** Replaced Table 5 with a bar chart of the proportion of bridges needing rehabilitation soon in each region (Figure 5), made in `scripts/eda.py` from the same data. Added axis labels, a caption, and a cross-reference in the report, and updated the Methods to describe it.
   - **Evidence:** [PR #144](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/144), closes #112; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7534769793).
 
@@ -67,6 +67,9 @@ No grading deductions were received for Milestone 2.
   - **Changes:** Extracted `extract_span_summary()` into a reusable function in `src/extract_span_summary.py`, improved its docstring, added input validation and five unit tests, and updated the Makefile dependency. Verified Black formatting and confirmed that all 18 tests passed inside Docker before merging the latest main.
   - **Evidence:** [PR #121](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/121).
   - **Responsible team member:** @rshanhluf16.
+- **Peer review (@barrysiu-connect):** Present the confusion matrix as a heatmap to improve readability and make the report less table-heavy.
+  - **Changes:** No change made. The confusion matrix only has four cells, each labelled with its count, and the Results text states all four values, so a heatmap would add little. To make the report less table-heavy, we replaced Table 5 with a figure instead (see the region chart entry above).
+  - **Evidence:** [PR #147](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/147), closes #113; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7534769793).
 
 ### Entry Format
 
