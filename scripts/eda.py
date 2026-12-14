@@ -245,6 +245,26 @@ def main(training_data, output_dir_tables, output_dir_figures):
     )
 
     bci_plot.save(str(output_dir_figures / "bci_distribution.png"))
+    # Figure 5: Rehabilitation rate by region
+    region_plot = (
+        alt.Chart(table_5.reset_index())
+        .mark_bar()
+        .encode(
+            x=alt.X(
+                "Proportion needing rehabilitation soon:Q",
+                title="Bridges Needing Rehabilitation",
+                axis=alt.Axis(format=".0%"),
+            ),
+            y=alt.Y("Region:N", title="Region", sort="-x"),
+        )
+        .properties(
+            title="Ontario Bridge Rehabilitation Needs by Region",
+            width=450,
+            height=200,
+        )
+    )
+
+    region_plot.save(str(output_dir_figures / "region_rehab.png"))
 
 
 if __name__ == "__main__":
