@@ -36,7 +36,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from src.extract_span_summary import extract_span_summary
 from src.years_since import years_since
 
-
 RENAME_MAP = {
     "ID (SITE Ndeg)": "site_id",
     "STRUCTURE NAME": "structure_name",

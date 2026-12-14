@@ -1,5 +1,6 @@
 import numpy as np
 import pandas as pd
+import pytest
 from pandas.testing import assert_series_equal
 
 from src.extract_span_summary import extract_span_summary
@@ -31,3 +32,9 @@ def test_invalid_span():
     result = extract_span_summary("invalid text")
     expected = pd.Series([np.nan, 0.0, np.nan, np.nan, np.nan])
     assert_series_equal(result, expected)
+
+
+def test_unsupported_input_raises_error():
+    """Test that unsupported input raises TypeError."""
+    with pytest.raises(TypeError):
+        extract_span_summary([10, 20])

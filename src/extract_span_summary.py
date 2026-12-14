@@ -37,6 +37,13 @@ def extract_span_summary(val):
     4     5.0
     dtype: float64
     """
+    if (
+        not isinstance(val, (str, int, float, np.integer, np.floating))
+        and val is not None
+        and val is not pd.NA
+    ):
+        raise TypeError("Expected a string, numeric span length, or missing value.")
+
     if pd.isna(val):
         return pd.Series([np.nan, 0.0, np.nan, np.nan, np.nan])
 
@@ -81,6 +88,4 @@ def extract_span_summary(val):
 
     except ValueError:
         total_val = float(t_match.group(1)) if t_match else np.nan
-        return pd.Series(
-            [total_val, 0.0, np.nan, np.nan, np.nan]
-        )
+        return pd.Series([total_val, 0.0, np.nan, np.nan, np.nan])
