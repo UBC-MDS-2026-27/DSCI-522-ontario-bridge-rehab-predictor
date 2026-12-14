@@ -49,47 +49,39 @@ docker compose pull
 ```
 
 ### 3. Run the analysis and render the report
-The analysis runs as a series of scripts, and they need to be run in the order below because each script uses the files saved by the one before it. Every command fits on one line, so it can be copied into any terminal on Mac, Windows or Linux. The `--rm` flag removes the container automatically once a command finishes.
-
-First, download the raw Ontario Bridge Conditions data (2020) from the Ontario Data Catalogue (you need an internet connection). The script saves the file as `data/raw/bridge_data_raw.csv`, which the cleaning script reads next.
+A `Makefile` runs the whole analysis with one command inside the container:
 
 ```bash
-docker compose run --rm analysis-env uv run python scripts/download_data.py --url https://data.ontario.ca/datastore/dump/703cdf01-ff09-4b86-b017-6e8d87b11fd2?bom=True --write-to data/raw/bridge_data_raw.csv
+docker compose run --rm analysis-env make all
 ```
 
-Next, clean the raw data and split it into training and test sets. This keeps only bridges, removes bridges with no current Bridge Condition Index (BCI), creates the target and the engineered features, and splits the data 70/30, stratified by the target, with a fixed seed so the split is the same every time. It reads `data/raw/bridge_data_raw.csv` and writes `bridge_train.csv` and `bridge_test.csv` to `data/processed/`. The script validates the raw, cleaned, and training data and stops with an error if a check fails.
+This downloads the raw Ontario Bridge Conditions data (2020) from the Ontario Data Catalogue (you need an internet connection). Saves the data as `data/raw/bridge_data_raw.csv`, cleans, validates, and splits them into training and test sets, makes the figures and tables, fits and evaluates the classifier, and renders the report to `src/bridge_health_report.html`. Finally publishes the report by copying the files to `docs/`, which GitHub Pages serves. Because of `--rm`, the container is removed by itself when the command finishes, so there is nothing to stop afterwards.
+
+Make only reruns the steps whose input data or scripts have changed. If you run `make all` again without changing anything, it says `Nothing to be done for 'all'`. If you edit `scripts/eda.py`, for example, it only makes the figure again, then renders and publishes the report.
+
+### 4. Start from fresh copy
+To delete everything the analysis made (the data, the results and the rendered report), run:
 
 ```bash
-docker compose run --rm analysis-env uv run python scripts/clean_validate_split.py --raw-data data/raw/bridge_data_raw.csv --data-to data/processed --seed 522
-```
-Then make the figures and tables for exploratory data analysis.
-```bash
-docker compose run --rm analysis-env uv run python scripts/eda.py --training-data data/processed/bridge_train.csv --output-dir-tables results/tables --output-dir-figures results/figures
+docker compose run --rm analysis-env make clean
 ```
 
-Fit the classifier on the training data:
-```bash
-docker compose run --rm analysis-env uv run python scripts/model.py --training-data data/processed/bridge_train.csv --columns-to-drop current_bci,county --model-to results/models --table-to results/tables
-```
-`--columns-to-drop` removes columns before fitting: `current_bci`, because the target is calculated from it (so it can never leak into the model), and `county`, because it is often missing and `region` is used instead.
+Then `make all` runs every step again, `make clean` keeps the published report in `docs/`, which the next `make all` replaces.
 
-Evaluate the classifier on the test data:
-```bash
-docker compose run --rm analysis-env uv run python scripts/evaluate_model.py --test-data data/processed/bridge_test.csv --model-from results/models/bridge_classifier.pickle --table-to results/tables
-```
-Finally, render the report:
+### 5. Run the tests
+The functions in `src/` that the scripts use are tested with pytest. To run the tests in the container, from the root of this repository, run:
 
 ```bash
-docker compose run --rm analysis-env uv run quarto render src/bridge_health_report.qmd
+docker compose run --rm analysis-env uv run python -m pytest
 ```
-The report shows the figures and tables in `results/`, and computes nothing itself. It is written to `src/bridge_health_report.html`, replacing the version in this repository.
+Each test file in `tests/` tests one function.
 
 ## Contributing
 Want to change the analysis, add a package, or update the published report? See [CONTRIBUTING.md](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/blob/main/CONTRIBUTING.md). Please adhere to our [Code of Conduct](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/blob/main/CODE_OF_CONDUCT.md) when contributing.
 
 ## Dependencies
 - [Docker](https://www.docker.com/)
-- [Git](https://git-scm.com/install/) (on Windows, this includes Git Bash, which you need to run the comands in this README)
+- [Git](https://git-scm.com/install/) (on Windows, this includes Git Bash, which you need to run the commands in this README)
 - The image is built from the [Dockerfile](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/blob/main/Dockerfile) in this repository. It installs Quarto, uv, and Python with the packages listed in [pyproject.toml](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/blob/main/pyproject.toml) (exact versions are locked in [uv.lock](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/blob/main/uv.lock)).
 
 ## AI use statement
