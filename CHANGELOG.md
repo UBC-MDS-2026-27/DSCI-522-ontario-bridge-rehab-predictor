@@ -61,6 +61,13 @@ No grading deductions were received for Milestone 2.
   - **Changes:** Replaced Table 5 with a bar chart of the proportion of bridges needing rehabilitation soon in each region (Figure 5), made in `scripts/eda.py` from the same data. Added axis labels, a caption, and a cross-reference in the report, and updated the Methods to describe it.
   - **Evidence:** [PR #144](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/144), closes #112; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7534769793).
 
+  ### Milestone 4 Code Refactoring and PR Feedback
+
+- **Feedback source:** Milestone 4 requirements and PR reviews.
+  - **Changes:** Extracted `extract_span_summary()` into a reusable function in `src/extract_span_summary.py`, improved its docstring, added input validation and five unit tests, and updated the Makefile dependency. Verified Black formatting and confirmed that all 18 tests passed inside Docker before merging the latest main.
+  - **Evidence:** [PR #121](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/121).
+  - **Responsible team member:** @rshanhluf16.
+
 ### Entry Format
 
 - **Feedback source:** Description of the feedback.
