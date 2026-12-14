@@ -10,6 +10,8 @@ import sys
 
 sys.path.append(os.path.join(os.path.dirname(__file__), ".."))
 from src.rehab_rate_by_group import rehab_rate_by_group
+from src.build_class_balance_table import build_class_balance_table
+from src.build_characteristics_table import build_characteristics_table
 
 
 @click.command()
@@ -39,31 +41,12 @@ def main(training_data, output_dir_tables, output_dir_figures):
     output_dir_figures = Path(output_dir_figures)
     output_dir_figures.mkdir(parents=True, exist_ok=True)
     # Table 1: Class balance
-    table_1 = train_df["rehab_soon"].value_counts().sort_index().to_frame()
-    table_1["Proportion"] = (table_1["count"] / len(train_df)).round(2)
-
-    table_1.index = ["No", "Yes"]
-    table_1.index.name = "Needs rehabilitation soon"
-    table_1.columns = ["Number of bridges", "Proportions"]
+    table_1 = build_class_balance_table(train_df)
 
     table_1.to_csv(output_dir_tables / "class_balance.csv")
-    # Table 2: Average bridge characteristics
-    table_2 = (
-        train_df.groupby("rehab_soon")[
-            ["age", "years_since_last_rehab_major", "width_m", "length_m"]
-        ]
-        .mean()
-        .round(1)
-    )
 
-    table_2.index = ["No", "Yes"]
-    table_2.index.name = "Needs rehabilitation soon"
-    table_2.columns = [
-        "Age (years)",
-        "Years since last major rehab",
-        "Width (m)",
-        "Length (m)",
-    ]
+    # Table 2: Average bridge characteristics
+    table_2 = build_characteristics_table(train_df)
 
     table_2.to_csv(output_dir_tables / "bridge_characteristics.csv")
 
