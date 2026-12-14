@@ -5,6 +5,11 @@ from pathlib import Path
 import altair as alt
 import click
 import pandas as pd
+import os
+import sys
+
+sys.path.append(os.path.join(os.path.dirname(__file__), ".."))
+from src.rehab_rate_by_group import rehab_rate_by_group
 
 
 @click.command()
@@ -61,40 +66,38 @@ def main(training_data, output_dir_tables, output_dir_figures):
     ]
 
     table_2.to_csv(output_dir_tables / "bridge_characteristics.csv")
-    # Table 3: Rehabilitation by material
-    table_3 = train_df.groupby("material")["rehab_soon"].agg(["count", "mean"]).round(2)
 
-    table_3.index.name = "Material"
-    table_3.columns = [
-        "Number of bridges",
-        "Proportion needing rehabilitation soon",
-    ]
-
+    # Tables 3-5: Rehabilitation by material, structure type and region
+    table_3 = rehab_rate_by_group(train_df, "material", label="Material")
     table_3.to_csv(output_dir_tables / "rehab_by_material.csv")
 
     # Table 4: Rehabilitation by structure type
-    table_4 = (
-        train_df.groupby("structure_type")["rehab_soon"].agg(["count", "mean"]).round(2)
+    # Types with fewer than
+    # MIN_BRIDGES_PER_TYPE bridges are grouped into one "Other" row.
+    MIN_BRIDGES_PER_TYPE = 20
+    type_counts = train_df["structure_type"].value_counts()
+    rare_types = type_counts[type_counts < MIN_BRIDGES_PER_TYPE].index
+    other_label = f"Other (fewer than {MIN_BRIDGES_PER_TYPE} bridges each)"
+    grouped_df = train_df.assign(
+        structure_type=train_df["structure_type"].where(
+            ~train_df["structure_type"].isin(rare_types), other_label
+        )
     )
 
-    table_4.index.name = "Structure type"
-    table_4.columns = [
-        "Number of bridges",
-        "Proportion needing rehabilitation soon",
-    ]
+    table_4 = rehab_rate_by_group(grouped_df, "structure_type", label="Structure type")
+    table_4 = table_4.sort_values("Number of bridges", ascending=False)
+
+    # move the grouped row to the bottom (only if any types were grouped)
+    if other_label in table_4.index:
+        table_4 = pd.concat(
+            [table_4.drop(index=other_label), table_4.loc[[other_label]]]
+        )
 
     table_4.to_csv(output_dir_tables / "rehab_by_structure.csv")
 
-    # Table 5: Rehabilitation by region
-    table_5 = train_df.groupby("region")["rehab_soon"].agg(["count", "mean"]).round(2)
-
-    table_5.index.name = "Region"
-    table_5.columns = [
-        "Number of bridges",
-        "Proportion needing rehabilitation soon",
-    ]
-
+    table_5 = rehab_rate_by_group(train_df, "region", label="Region")
     table_5.to_csv(output_dir_tables / "rehab_by_region.csv")
+
     # Figure 1: Bridge age by rehabilitation status
     age_plot = (
         alt.Chart(train_df)

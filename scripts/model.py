@@ -50,7 +50,12 @@ def main(training_data, columns_to_drop, model_to, table_to):
     # Load the train data
     train_df = pd.read_csv(training_data)
 
-    # Drop columns provided by argument in click (current_bci, county)
+    # The model only uses the features listed below, so these columns would be
+    # left out anyway. Dropping them here makes the choice explicit:
+    # - current_bci: the target is calculated from it, so it must never be a
+    #   feature; if it were added to the lists by mistake, fitting would fail
+    #   instead of leaking the target into the model
+    # - county: often missing and has many categories; region is used instead
     if columns_to_drop:
         train_df = train_df.drop(columns=columns_to_drop.split(","))
 
@@ -134,6 +139,7 @@ def main(training_data, columns_to_drop, model_to, table_to):
                 "Model": name,
                 "Mean train F1": search.cv_results_["mean_train_score"][best],
                 "Mean validation F1": search.cv_results_["mean_test_score"][best],
+                "SD validation F1": search.cv_results_["std_test_score"][best],
                 "Best settings": search.best_params_,
             }
         )
