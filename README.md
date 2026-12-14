@@ -57,7 +57,7 @@ docker compose run --rm analysis-env make all
 
 This downloads the raw Ontario Bridge Conditions data (2020) from the Ontario Data Catalogue (you need an internet connection). Saves the data as `data/raw/bridge_data_raw.csv`, cleans, validates, and splits them into training and test sets, makes the figures and tables, fits and evaluates the classifier, and renders the report to `src/bridge_health_report.html`. Finally publishes the report by copying the files to `docs/`, which Github Pages serves. Because of `--rm`, the container is removed by itself when the command finishes, so there is nothing to stop afterwards.
 
-Make only reruns the steps whose input data or scripts have changed. If you run `make all` again without changing anything, it says Nothing to be done for 'all'. If you edit `scripts/eda.py`, for example, it only makes the figure again, then renders and publishes the report.
+Make only reruns the steps whose input data or scripts have changed. If you run `make all` again without changing anything, it says `Nothing to be done for 'all'`. If you edit `scripts/eda.py`, for example, it only makes the figure again, then renders and publishes the report.
 
 ### 4. Start from fresh copy
 To delete everything the analysis made (the data, the results and the rendered report), run:
@@ -66,7 +66,7 @@ To delete everything the analysis made (the data, the results and the rendered r
 docker compose run --rm analysis-env make clean
 ```
 
-Then make all runs every step again. make clean keeps the published report in docs/, which the next make all replaces.
+Then `make all` runs every step again, `make clean` keeps the published report in `docs/`, which the next `make all` replaces.
 
 ### 5. Run the tests
 The functions in `src/` that the scripts use are tested with pytest. To run the tests in the container, from the root of this repository, run:
