@@ -61,10 +61,8 @@ No grading deductions were received for Milestone 2.
   - **Changes:** Replaced Table 5 with a bar chart of the proportion of bridges needing rehabilitation soon in each region (Figure 5), made in `scripts/eda.py` from the same data. Added axis labels, a caption, and a cross-reference in the report, and updated the Methods to describe it.
   - **Evidence:** [PR #144](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/144), closes #112; [review comment](https://github.com/UBC-MDS-2026-27/data-analysis-review-2026/issues/25#issuecomment-7534769793).
 
-  ### Milestone 4 Code Refactoring and PR Feedback
-
-- **Feedback source:** Milestone 4 requirements and PR reviews.
-  - **Changes:** Extracted `extract_span_summary()` into a reusable function in `src/extract_span_summary.py`, improved its docstring, added input validation and five unit tests, and updated the Makefile dependency. Verified Black formatting and confirmed that all 18 tests passed inside Docker before merging the latest main.
+- **Peer review (@harshil2sharma, point 2):** Improve the handling of missing span details.
+  - **Changes:** Extracted `extract_span_summary()` into a reusable function, corrected missing-value handling, added input validation and five unit tests, improved the docstring, and updated the Makefile dependency. Bridges with missing span details now have a span count of 0 and a missing standard deviation. All 18 tests pass, Black formatting passes, and the full pipeline runs successfully. The rounded CV scores, test scores, and confusion matrix remain unchanged.
   - **Evidence:** [PR #121](https://github.com/UBC-MDS-2026-27/DSCI-522-ontario-bridge-rehab-predictor/pull/121).
   - **Responsible team member:** @rshanhluf16.
 - **Peer review (@barrysiu-connect):** Present the confusion matrix as a heatmap to improve readability and make the report less table-heavy.
